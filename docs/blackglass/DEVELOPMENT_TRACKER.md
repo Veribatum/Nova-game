@@ -4,10 +4,10 @@ Updated 2026-12-03. Owner direction supersedes prior plans. This is a living pro
 | ID | Priority | Work | Status | Acceptance |
 |---|---|---|---|---|
 | M1-01 | P0 | Expand Mission One through unused gas/pump-room doorway | Assigned to Skippy | Substantial additional playable wing, meaningful exploration, alternative progression; never wall off doorway |
-| M1-02 | P0 | Reactor vent / stealth route | Open, assigned | Entire route playable; verify entry, traversal, exit and collision |
-| M1-03 | P0 | Escape gantry | Open, assigned | No visible mesh gaps, broken geometry or traversal issues |
-| M1-04 | P0 | Six original Megakit robots in human levels | Assigned | Locate two biped walkers, two quadruped walkers and two eye drones; use supplied animations; replace demo quad walkers; verify each archetype |
-| WPN-01 | P1 | Red variants from upgraded sci-fi add-on kit | Locate/catalog assigned | Verify exact asset paths and game compatibility |
+| M1-02 | P0 | Reactor vent / stealth route | Open; duct inspected but reported defect not identified | Entire route playable; verify entry, traversal, exit and collision |
+| M1-03 | P0 | Escape gantry | Repair reported; full route QA pending | No visible mesh gaps, broken geometry or traversal issues |
+| M1-04 | P0 | Six original Megakit robots in human levels | Six drop-in scenes prepared; swap pending | Locate two biped walkers, two quadruped walkers and two eye drones; use supplied animations; replace demo quad walkers; verify each archetype |
+| WPN-01 | P1 | Red variants from upgraded sci-fi add-on kit | Six guns and two ammo items cataloged; red textures restored; integration pending | Verify exact asset paths and game compatibility |
 | WPN-02 | P1 | Multiple weapons and inventory | Backlog | Selection, ownership, persistence, animation compatibility |
 | WPN-03 | P1 | Visual workbench customization | Backlog | 3D preview, visible interchangeable fictional attachments, inventory requirements, persistent loadout |
 | PROG-01 | P1 | Combat, Tech, Stealth trees | Design pending | Meaningful unlocks, progression and persistence; owner approval before final design |
@@ -32,3 +32,6 @@ One focused test at a time: Nova movement; weapon visuals and transitions; paire
  
 ## Evidence and update policy
 Source: owner instructions and Skippy reports dated Dec 2–3, 2026. Latest asset report: BLACKGLASS Asset Library — Conversion Report & Mission Two Proposal (Dec 2). Update this same file after every assignment or QA session. Do not create dated duplicates. Distinguish reported implementation, automated tests and owner acceptance.
+
+## Dec 3 — Mission One report
+Backup: backups/m1_dev_20261203_pre/. Gantry: two stray demo slabs hidden, 14 floating railings lowered, visible east deck replaced with Megakit decking, north railing completed; south bypass opening retained. Full route retest pending. ReactorDataCenter/StealthDuct inspected, exterior bare boxes identified; original defect still unconfirmed. Door_Frame_Square9 opens into empty space; proposed seven-space, two-level Coolant Reclamation Annex, not built. Robot scenes: Raptor, QuadShell, QuadOrb, EyeDrone passed reported acquisition test; Trilobite and GunDrone need retest; no campaign swap yet. Red weapon textures restored; no loadout integration yet. Source: Skippy Dec 3 check-in. No owner QA yet.
