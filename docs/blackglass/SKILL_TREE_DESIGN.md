@@ -25,3 +25,19 @@ Proposed ultimate: slow time, select several eligible reachable enemies, enhance
 - Unlocks should grant new verbs; minor tuning nodes only where meaningful. Currency/XP, respec, simultaneous ultimate equip limits, cooldowns, exact unlock requirements and HUD remain undecided.
 - Build persistent inventory, weapon definitions and attachment/workbench foundations first. Then reusable ability, unlock and save-state architecture; prototype one basic ability per tree; test drone and cloak; then cinematic ultimate implementations.
 - Do not task Skippy to implement the full trees before owner approval.
+
+
+## Dec 7 — Owner progression revision (supersedes conflicting earlier tier proposals)
+Confirmed direction: money is the sole purchasing/progression currency, including weapons, components and skill upgrades. Progression and loadout preparation take place aboard Rapscallion, not in missions. Armory vs Nova quarters allocation remains open. Only one ultimate equipped at a time and one charge meter displayed; investments across trees remain possible. Unlock ultimates relatively early and improve them through later upgrades, rather than gating them behind final tiers. Mission death/failure returns Nova to the ship before deployment, allowing another loadout and approach. Exact refund/respec and persistence rules remain open; proposed restore pre-deployment money/inventory on failure to prevent loss or farming, with deliberate respec separate.
+
+### Deadeye
+Owner direction: longer-range selectable cinematic precision elimination, including targets at different elevations where eligible. Begin with one or possibly two selections; later increase to three or four and improve recharge. Exact counts, range, costs, boss behavior and charge generation undecided.
+
+### Ghost Protocol
+Owner direction: shorter-range targeted cinematic takedown inspired by Ash from Warframe, initially one target. Unlike Deadeye, the reward is enhanced active camouflage after the takedown; subsequent stealth takedowns extend its duration. Vertical separation and inaccessible targets constrain eligibility; no actual supernatural teleportation is established. Proposed implementation: rapid concealed movement/cinematic transition along validated reachable space. Proposed cap on accumulated cloak duration. Whether later upgrades allow multiple initial targets remains open. Active camouflage remains a separate normal ability. Exact name, range, duration and charge rules open.
+
+### Tech drone and ultimate
+Owner direction: acquired Unreal quadcopter is an early candidate companion; capability and conversion feasibility unverified. Enhanced radar reveals enemies through walls in contrast to existing LOS-limited radar. Drone never initiates combat while Nova is undetected; when Nova is not sneaking and enemies actively attack her, it can return fire. Preserve stealth even during drone deployment. Remote hacking is a candidate upgrade/capability, whereas baseline terminal interaction requires proximity; exact availability and mode rules open. Temporary hacked enemy robots fight for Nova then self-destruct. Area-wide System Override remains a candidate, not approved final ultimate; concern about excessive power and dependence on machines. Proposed alternatives: limited target budget and short duration, or drone-centered temporary sensor/control overclock that remains useful without hostile robots. Inspect acquired asset before committing to drone implementation; no purchase or recreation authorized.
+
+### Next design decisions
+Tech ultimate identity and eligibility; drone actual functionality; purchase prices and refund/respec rules; charge generation; ability tuning; exact ship station allocation. No full skill-tree implementation authorized yet.
