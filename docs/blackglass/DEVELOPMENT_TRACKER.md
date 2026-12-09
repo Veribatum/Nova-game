@@ -22,7 +22,7 @@ Updated 2026-12-09. Owner direction supersedes prior plans. This is a living pro
 | AUDIO-01 | Parallel | Free Sonniss audio | Download not confirmed | Preserve license, catalog and assess gaps |
  
 ## Current execution order — Dec 9
-Skippy (Godot) on standby at 99% weekly usage; resume existing Ghost Protocol conversation on Sunday Dec 13 when allowance resets, not a new assignment. Riggs (Blender) completed Assignment 003 export validation and standing-to-running proof in Blender; Assignment 004 locomotion library delivered; owner and headquarters visual review underway, Godot connection pending. Headquarters owns design documentation. Mission One remains frozen pending owner manual acceptance; original vent defect remains open. Do not require owner playthrough before independent development. Preserve approved camouflage visuals. Audit asset conversion manifest before reporting totals.
+Skippy (Godot) on standby at 99% weekly usage; resume existing Ghost Protocol conversation on Sunday Dec 13 when allowance resets, not a new assignment. Riggs (Blender) completed Assignment 003 export validation and standing-to-running proof in Blender; Assignment 004 locomotion library rejected by owner on animation quality; corrective scope pending discussion, Godot connection pending. Headquarters owns design documentation. Mission One remains frozen pending owner manual acceptance; original vent defect remains open. Do not require owner playthrough before independent development. Preserve approved camouflage visuals. Audit asset conversion manifest before reporting totals.
  
 | ID | Priority | Work | Status | Acceptance |
 |---|---|---|---|---|
@@ -115,3 +115,7 @@ Owner supplied screenshot at 0.46 s (Balanced idle) from Blender review. Both sh
 
 ## Dec 9 — Riggs Assignment 004 delivery / review pending
 Owner supplied AAR 004 and 103-second consolidated MP4. Riggs reports 69 named unarmed locomotion clips covering idle, eight-way walk/run/crouch, sprint, starts/stops, gait transitions and turning; 0.30–0.43 s starts designed for interruption; 1989 authored frames checked and 207 reimport pose comparisons passed. Corrected character, seven morphs, two twist helpers and prior milestones reportedly preserved. No Godot changes or production overwrite. Headquarters inspected sequential video frames across the full duration (not continuous playback): idle shrug appears reduced but residual tension, stiff walking poses, exaggerated directional running and elbow positions, squat-like crouch and rigid head/neck remain concerns; forward running comparatively promising. Technical consistency is not artistic acceptance. Owner assessment pending; no new assignment issued. Godot integration, responsiveness, actual foot sliding and runtime deformation remain unverified.
+
+
+## Dec 9 — Assignment 004 owner rejection
+Owner reviewed motion and explicitly rejects quality: intermittent leg spasms, rigid upright posture, unnatural movement. Headquarters sampled-frame review was insufficient to verify temporal artifacts; do not imply continuous playback verification. Technical/export checks do not establish motion quality. Preserve all milestones; do not integrate rejected locomotion library or expand it. Next corrective scope pending owner discussion; establish a small visually accepted animation benchmark before scaling. No new orders issued.
