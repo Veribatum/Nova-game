@@ -1,5 +1,5 @@
 # BLACKGLASS — Asset and world plan
-Updated 2026-12-03. Proposed assignments are not story canon.
+Updated 2026-12-09. Proposed assignments are not story canon.
  
 ## Asset inventory beyond the 60-pack bundle
 | Collection | Status | Intended use |
@@ -24,3 +24,69 @@ Combat, Tech and Stealth are the three proposed trees; meaningful ability unlock
  
 ## Source and reconciliation
 The 60-pack roster is recovered from https://gamedev.deals/index.php/bundle/end-of-year-unreal-engine-bundle and the owner's confirmed redemption. Local converted names and defects derive from Skippy's Dec 2 report. Storefront-to-local aliases require confirmation, especially Red_Echo. The previous full asset inventory and canonical Design Bible have not been recovered; this file supplements them and must not be treated as a replacement. No purchased raw assets or secret story material are stored here.
+
+
+## Dec 9 — Owner-supplied visual library and campaign allocation (proposals)
+Owner directs headquarters to plan uses for the entire library, not arbitrary conversion batches. Owner proposes persistent black market destination unlocked after Mission Three, freely revisitable between contracts, for information, upgrades and black market services. Exact name and setting remain undecided. Owner identifies Dam City as Cloud City/Jedi-temple-like, not merely industrial; Shipwreck Underwater depicts a historical sailing ship, not a spacecraft. Do not prioritize the latter unless a credible setting warrants it. All allocations below are candidates, not canon or authorization to build.
+
+### Near-term development
+M1 existing human facility and M2 existing Kharuun mission remain unchanged. Proposed M3: luxury passenger spacecraft contract, using converted Luxury Spaceship and Spaceship Kit; social exploration, civilian areas, restricted spaces, a recovery or investigation objective and introduction to a broker who unlocks independent freeport. Alternative: open-air crystal-world recovery contract or asteroid salvage. No mandatory story revelation or species assignment decided. Proposed freeport: Space Cantina exterior/interior as station core, Cyberpunk City commercial concourses, Asteroid Base freight modules, Spaceship Kit docking, Luxury Spaceship premium venues, Sewers and Modular Subway Tunnels lower service areas. Reuse existing assets first; validate Space_cantina conversion completeness. Black market offers intel, specialized upgrades, rare equipment, paid full respec, optional contracts; Rapscallion remains home. No final name approved.
+
+### Full 60-pack allocation (inventory IDs)
+| IDs / packs | Candidate use |
+|---|---|
+| 1 Alien Biomass; 27 Alien Cave Biome; 23 Evil Planet | Kharuun research, organic growth and hazardous habitat; preserve established custom purple/bone language, recolor where appropriate |
+| 2 Data Center; 7 Bunker; 8 Mountain Base | Human UFD facilities, highland installations, revisits |
+| 3 Space Cantina; 4 Asteroid Base; 5 Spaceship Kit; 6 Luxury Spaceship | Independent freeport; freight, boarding, luxury passenger contract, ship interiors |
+| 9 Snow Station | Remote frozen research/rescue contract |
+| 10 Alien Desert Station; 29 Red Canyon Desert Biome | Remote frontier outpost and red-rock wilderness |
+| 11 Science Fiction Dam City | Elevated golden domed city, ceremonial or diplomatic setting; Cloud City-like visual direction (owner observation), possible Vyraen candidate but not fixed |
+| 12 Sewers; 16 Cyberpunk City | Freeport service areas and commercial concourses; urban side contracts |
+| 13 Science Fiction City; 24 Science Fiction Planet Kit; 25 Science Fiction Crystal Planet | Rounded pale futuristic architecture; visually compare as coherent planetary district family; Crystal Planet white terrain/red growth, not the blue Crystal Cave |
+| 14 Tropical Science Fiction City; 15 Science Fiction Valley Town | Warm climate or canyon settlements, trade and salvage communities; species unassigned |
+| 17 Synthwave City | Neon entertainment backdrop, virtual simulation or stylized nightlife; not default realism |
+| 18 City of Heights; 21 Sci-Fi Brutalist Palace; 34 City of Gods; 46 Citadel City | Monumental vertical city, diplomatic administration, ceremonial capital, high-status districts; evaluate Vyraen visual consistency |
+| 19 Fallen City; 20 Alien Modular Sci-Fi World; 31 Monolith Megastructure; 35 Monolith Sanctuary | Abandoned megastructures and mysterious technological archaeology; avoid declaring origins prematurely |
+| 22 Abandoned Brutalist; 37 Fantasy Ruins; 39 Abandoned Temple; 43 Jungle Ruins | Overgrown ruins and lost settlements; jungle reclamation or archaeological contracts |
+| 26 Sci-Fi Grassland; 28 Crystal Cave; 33 Alien Portal | Open habitable world, crystal research/exploration, monumental technological structures; compare Vyraen palette |
+| 30 Shipwreck Underwater | Traditional sailing wreck; defer; possible historical alien maritime relic or use reef assets only if appropriate, no underwater gameplay assumed |
+| 32 Sun Temple; 38 Ancient Temple Fantasy; 40 Desert Temple; 41 Ancient Desert City; 42 Egyptian Temple | Distinct ancient/ceremonial districts; remove unmistakably Earth-specific iconography where alien; avoid magical lore by default |
+| 36 Fantasy Portal; 44 Runestone Forest | Archaeological landmarks, interpret as technology or cultural monuments, not supernatural portals |
+| 45 Legendary Forge | Industrial foundry or alien craft heritage, volcanic setting |
+| 47 Fantasy Kingdom Capital; 48 Castle | Older cultural architecture, remote settlement/fortress, optional nonindustrial world |
+| 49 Medieval Fantasy City; 50 Forest Village; 51 Cave Camp | Low-tech rural communities or isolated settlements; no need to force into main campaign |
+| 52 Tropical Island; 53 Waterfront Baywalk; 54 Beach House; 56 Modern Villa | Resort, elite retreat, coastal investigations and civilian settings |
+| 55 Alpine Mountains Villa | Mountain retreat or private research residence |
+| 57 Asian Rice Terrace; 58 Old Windmills | Agricultural colony landscape and heritage districts; adapt Earth-specific assets |
+| 59 Martial Art Training School | Cultural training hall or practice venue, optional |
+| 60 Gas Station Road 66 | Remote human frontier service stop, adapted signage; low priority |
+
+### Other acquired assets
+NatureManufacture Ice World and Winter Ground Pack support Snow Station; Landscape Ground Pack, Nature Set, Environment Set, Mountain, Forest and Meadow provide terrain dressing for multiple biomes; Park Photo Scanned Assets for inhabited city parks; Graveyard and Nature Set for abandoned settlement/heritage terrain. Plant Monster, Mushroom Monster, Treant: alien flora/fauna candidates for forest or crystal ecosystems, adapt fantasy presentation. Rock Monster: mineral wildlife candidate for Crystal Planet; Scorpion and Giant Worm: desert or mining fauna; Spiders: caves or industrial infestation; Young Dragons: alien flying fauna candidate; Bone Dragon: reserve for suitable biological/mechanical reinterpretation, avoid automatic fantasy boss; Fish Man: aquatic species candidate only if compatible with established lore, not a substitute for Keshar; Goblins: separate NPC/creature candidates, no species canon. Post-Apocalyptic Factory: derelict industrial exploration; Toy Maker's Workshop: civilian artisan props, possible vendor workshop; Modular Subway Tunnels: freeport service or urban transit; NPC Eyes Sight System PRO: reference for fictional detection design, Unreal logic not directly portable; Absorption FX: visual reference, Niagara not directly portable; Aeris drone already converted and gameplay implemented. Creature packs require rig/clip/material verification. Do not convert every pack before its use is established.
+
+### Suggested conversion queue, pending owner approval
+1. Science Fiction Crystal Planet (Macbry, actual thumbnail shows white landscape/red flora/rounded architecture).
+2. Modular Subway Tunnels (freeport and reusable urban interiors).
+3. Science Fiction Dam City (golden domed elevated city, preserve spectacular visual potential).
+4. Rock Monster Pack (optional crystalline fauna; inspect variants and existing clips).
+5. Tropical Science Fiction City or City of Heights once next world design selected.
+Defer traditional Shipwreck Underwater. Confirm actual local download/converted status before assigning; do not re-export verified packs. Skippy resumes Ghost Protocol first on Sunday; conversion queue is planning only.
+
+### Original Fab visual reference index
+Dec 9 owner resupplied 15 screenshots. The following original attachment filenames map to visible listings (left-to-right row order). They are pointers to conversation uploads, not copies in GitHub. Preserve originals privately; do not publish photographs of owner's desktop to public repository.
+- IMG_AA715DD1-3AC7-44D8-B446-256F5DE8FC0C.jpeg: Subway, NPC Eyes, Toy Workshop, Factory, Aeris, Absorption FX.
+- IMG_97F960C0-06D4-4D2E-B3BD-7CA85F59F7D0.jpeg: Desert Temple, City of Gods, Valley Town, Ancient Temple, Shipwreck, Fantasy Ruins.
+- IMG_0DBF26E9-826E-4613-8DA1-CE7F42F683B6.jpeg: Crystal Planet, Ancient Desert City, Synthwave, Egyptian Temple, Grassland, Crystal Cave.
+- IMG_52D27765-BA13-444B-AE27-71719F7D905B.jpeg: Tropical Island, Modern Villa, Red Canyon, Alien Portal, Abandoned Brutalist, Spaceship.
+- IMG_3A4CCFE9-2454-4797-B402-99C2D1722E8D.jpeg: Citadel, Beach House, Forge, Alien Cave, Cave Camp, Dam City.
+- IMG_CEE7E11D-1184-4B47-AE44-91D5101F24D7.jpeg: Forest Village, Tropical Sci-Fi City, Jungle Ruins, Windmills, Luxury Spaceship, Kingdom Capital.
+- IMG_83A01867-CE3C-4AC0-825D-8A9793376964.jpeg: Bunker, City of Heights, Abandoned Temple, Evil Planet, Alien Biomass, Sci-Fi Planet.
+- IMG_615A3F77-82B1-4345-B3AB-003F114AC451.jpeg: Data Center, Sun Temple, Monolith Megastructure, Mountain Base, Martial Arts, Runestone Forest.
+- IMG_9DFC6272-D463-4BEA-A1C4-6645757D543E.jpeg: Medieval City, Alien Desert Station, Rice Terrace, Gas Station, Fallen City, Fantasy Portal.
+- IMG_B5B1FCBD-3BAA-4BC2-8F38-EA761218525D.jpeg: Mountain Villa, Baywalk, Brutalist Palace, Space Cantina, Snow Station, Monolith Sanctuary.
+- IMG_36581956-5BED-4FC6-BC70-AE79FAD504C3.jpeg: Asteroid Base, Cyberpunk, Sci-Fi City, Alien Megastructure, Castle, Plant Monster.
+- IMG_1FB2518D-6469-4D18-8EC7-2766F29182F3.jpeg: Mushroom Monster, Ice World, Winter Ground, Landscape Ground, Nature Set, Park.
+- IMG_72F82464-21C0-4EE0-B478-15DBEB2907F8.jpeg: Fish Man, Rock Monster, Goblins, Graveyard, Mountain, Forest.
+- IMG_1A33E55D-C79C-4635-9058-239258A6CDF0.jpeg: Meadow, Bone Dragon, Young Dragons, Scorpion, Spiders, Treant.
+- IMG_389BB0CA-8BB5-495D-88DD-8731E9304CF9.jpeg: Scorpion, Spiders, Treant (repeat), Environment Set, Giant Worm, Sewers.
+Photos establish library presence and thumbnail appearance, not complete geometry, licensing or conversion validation.
