@@ -5355,3 +5355,7 @@ Owner wants multiple approaches beginning around Mission Two or Three: select in
 
 ### Luxury star cruiser mission
 Owner explicitly wants at least one espionage-oriented mission aboard the luxury star cruiser, inspired by Mass Effect social infiltration: arrival among civilians, exploration and intrigue, with a distinct gameplay identity from military facility contracts. The converted Luxury Spaceship Kit is a candidate foundation. Mission Three is a possible placement but not confirmed; exact client, objective, species present, narrative events and relation to city unlock remain open.
+
+
+## December 10 — Ophenpop visual reference revision
+Ten original owner-supplied realistic rabbit-humanoid T-pose reference images have been embedded in the illustrated Word Design Bible, BLACKGLASS_Design_Bible(1).docx, in the Ophenpop species section across five pages. Earlier artwork and lore preserved. Variants include brown and tan field personnel, patterned scouts, gray field personnel, white/red light gear, black/white armored personnel, burgundy and blue civilian clothing and cream/burgundy formal attire. These are visual references, not proof of rigged production assets. The Markdown edition records the revision; the actual image binaries and updated Word file are not yet uploaded to this repository.
