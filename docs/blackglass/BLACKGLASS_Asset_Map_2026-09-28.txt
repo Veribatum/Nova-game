@@ -1,0 +1,187 @@
+# BLACKGLASS asset map
+
+Inventory source: `BLACKGLASS_file_inventory_2026-09-27.txt`, received September 27, 2026, compared with `BLACKGLASS_file_inventory(1).txt`, plus Jamean's visual comparison of Standard and Source/Pro kit images. This is a filename and path inventory, not an inspection of scene dependencies, animation playback, or asset quality. Paths are on Jamean's Mac. No files were moved by this mapping pass.
+
+## Latest inventory checkpoint — September 27 evening
+
+The new export has **13,057 unique paths**, up from 12,678: **379 added, zero removed**. The additions are 159 paths in `GAME/Community extras/`, 78 in `GAME/assets/`, and 142 in the active Godot project. The active project now has **2,867 listed files**, including 135 under `res://levels/` and `res://scenes/mission_01_blockout.tscn`. These totals count textures and Godot import sidecars as files; they are not asset counts. The older counts and “not yet downloaded” statements below describe earlier checkpoints; use this section for current path availability. The project root and MCP path remain unchanged.
+
+**Custom source characters, outside `res://`:** `GAME/assets/models/enemies/Human/` now has named civilian, pilot, flight crew, mechanic, medic, scientist, marine, soldier, and BLACKGLASS soldier files. Other new source groups are `Keshar/keshar_soldier.glb` and `keshar_warden.glb`; `Velari/velari_diplomat.glb`, `velari_engineer.glb`, and `velari_soldier.glb`; `Vyraen/vyraen_base.glb`, `vyraen_soldier.glb`, `vyraen_spdecial.glb` (source spelling), and four drone filenames; and `Ophenpop/ophenpop.glb`, `ophenpop_bun.glb`, and `Meshy_AI_Luna_Bloom_quadruped_Character_output.glb`. New Kharuun source files include `Kharuun_baby.glb`, `Kharuun_failed_bi.glb`, `Kharuun_melee.glb`, and `Meshy_AI_quadruped_Character_output.glb`. The `human_flightcrew_male` source also has `.blend`, `.fbx`, `.glb`, and `.zip` versions. Filenames establish local downloads only; rig, animation, and production suitability still require inspection. `Human/Kharuun_ufd.glb` is filed under Human, but its name is ambiguous: inspect before assigning a faction.
+
+**Custom source weapons and environment, outside `res://`:** `GAME/assets/models/guns/` now includes `ophenpop gun.glb`, `plasma storm.glb`, `blue energy gun.glb`, plus `Meshy_AI_Aurora_Lance_0928012243_texture.glb` and `Meshy_AI_Voidlance_0928012152_texture.glb` with separate `_generate` files. Do not infer the faction of the generically named models or assume the two untextured SMGs have been located from these names. `GAME/assets/models/Vyraen levels/` has textured/downloaded Aether Lantern, Aether Prism, Celestial Gyroscope, and Crystal Spire Reactor files, plus several `_generate` versions and an ambiguous `Meshy_AI__0928012901_texture.glb`. `GAME/assets/models/Kharuun levels/` has new Voidbone Bastion and other bastion/gate files. `GAME/assets/models/boxes/` and `GAME/assets/models/mantis guys/` contain additional Meshy files. These are source downloads; no corresponding Godot import or visual quality check is established by the list.
+
+**Community source pool:** `GAME/Community extras/` now lists **174 paths, including 170 `.glb` files**, grouped as `Characters/`, `flying drones/`, `Mechs/`, `Props/`, `robots/`, `ships/`, `walls:doors/`, `weapons/`, and `planets/`. Useful exact lookup examples: `weapons/Meshy_AI_Rustbound_Drumgun_0928010915_texture.glb`, `weapons/Meshy_AI_Rusty_Sawgun_0927061329_texture.glb`, `Props/Meshy_AI_Maintenance_Terminal_0928005110_texture.glb`, and `ships/Meshy_AI_Spirit_of_Fire_0928003231_texture.glb`. These are available source candidates, not selected game assets. Several truncated `Meshy_AI_...` filenames need visual identification before use. Nothing from this pool is shown as imported into the active project.
+
+**Inside the active project:** the copied Kharuun kit is now present at `res://levels/Kharuun levels/`, including `Floor/Kharuun floor 1.glb`, `Floor/Kharuun floor 2.glb`, `Walls/Kharuun_Wall_1_Ready.tscn`, door and wall GLBs, ceiling and props. There are also `Barricade/barricade_corner.glb` and `Barricade/barricade_low.glb`. Their presence supersedes the earlier concept-only status, but collision, scale, cover marker placement, and Soldier AI behavior are untested by this inventory. `res://enemies/Human/human_civ_female/` has an FBX and four texture PNGs. No other new source characters above are shown as imported into the active project.
+
+## Anchors
+
+`GAME = /Users/jameanberry/Desktop/Nova Game`
+
+`PROJECT = /Users/jameanberry/Desktop/Nova Game/Test/Engine Projects/Godot/modular-sci-fi-megakit` — the active BLACKGLASS Godot project; its `res://` begins here. Do not switch the Godot MCP project path to the kit's separate example project.
+
+`SOURCE = /Users/jameanberry/Desktop/Nova Game/Sci-Fi Essentials Kit[Source]` — the upgraded Essentials source pack placed parallel to `Test`; it includes a separate example Godot project at `Engine Projects/Godot/sci-fi-essentials/project.godot`. It is not the BLACKGLASS project.
+
+The previous `BLACKGLASS_file_inventory(1).txt` had 12,678 paths: 2,725 under PROJECT and 9,953 outside it. Its 1,746 additions over the initial export comprised 1,745 files under SOURCE and the asset-map copy downloaded to GAME. For current totals, use the latest inventory checkpoint above. Both exports exclude `.godot`, `.git`, and `node_modules` directories, but include Godot `.import` and `.uid` sidecars. Most paths outside PROJECT are complete source packs and alternate formats, not individually selected gameplay assets.
+
+## Quick lookup
+
+| Item | Exact path relative to PROJECT unless marked GAME |
+| --- | --- |
+| Current Nova scene | `addons/quaternius/modularscifimegakit/Nova_Pistol.tscn` |
+| Nova model in Godot | `Nova/Nova fixed hand and rigged.glb` |
+| Nova controller | `Nova/nova_player.gd` |
+| Nova animation imports | `animations/` and `Nova/animations/blender/` |
+| Nova animation test scenes | `Nova/animation_tests/` |
+| Nova Blender base | GAME `assets/models/Nova/Nova fixed hand and rigged.blend` |
+| Nova animation workbench | GAME `Test/Engine Projects/Blender/BLACKGLASS/Nova_Animation_Workbench.blend` |
+| Nova holster candidates | `Nova/Holster.glb`, `Nova/Nova_Holster_Fixed.glb`, `Nova/animations/blender/Nova_fixed_hand_rigged_holster.glb` |
+| Soldier animated model | `enemies/Kharuun/Kharuun soldier rigged animated.glb` |
+| Other Soldier animated import | `enemies/Kharuun/Kharuun_Soldier_Rigged_Anim.glb` |
+| Soldier Blender source candidate | GAME `Test/Engine Projects/Blender/BLACKGLASS/Kharuun_soldire_anim.blend` |
+| Soldier AI | `scripts/kharuun_soldier_ai.gd`, `scripts/enemies/ranged_enemy_ai.gd` |
+| Soldier test scenes | `enemies/Kharuun/Kharuun_Soldier_Test.tscn`, `kharuun_cover_ai_test.tscn` |
+| Heavy model | `enemies/Kharuun/Kharuun_Heavy_Rigged.glb` |
+| Heavy Blender source | GAME `Test/Engine Projects/Blender/BLACKGLASS/Kharuun_Heavy.blend` |
+| Heavy weapon | `weapons/Kharuun _heavy_rifle.glb` |
+| Kharuun rifle | `weapons/Kharuun_rifle.glb` |
+| Eye drone scene and AI | `eye_drone.tscn`, `scripts/enemies/eye_drone_ai.gd` |
+| Drone test | `robot_observation_test.tscn` |
+| Pickup scenes | `scenes/pickups/ammo_pickup.tscn`, `scenes/pickups/health_pickup.tscn` |
+| Weapon scripts | `scripts/weapon_base.gd`, `scripts/pistol_weapon.gd`, `scripts/rifle_weapon.gd` |
+
+The two Soldier GLBs are distinct paths. Prior gameplay notes identify `Kharuun soldier rigged animated.glb` as a validated keeper, while the 30-clip dropdown was recorded against `Kharuun_Soldier_Rigged_Anim.glb`. Do not collapse or delete either until the actual scene references and animation libraries are checked in Godot.
+
+## Current layout
+
+- GAME `assets/` (57 files) includes Kharuun models, Kharuun environment GLBs, weapon GLBs, and Nova Blender sources. These are one or more levels above PROJECT, so they are not available by `res://` unless copied/imported into PROJECT.
+- GAME `character assets/` (70 files) contains older Nova `.blend`, `.glb`, FBX, and other character sources. Treat their production status as unknown.
+- GAME `Level assets/` (1,172 files) contains a Standard MegaKit source pack and kit archives.
+- GAME `Modular SciFi MegaKit[Pro]/` (2,322 files) is an outside-project Pro source pack with `glTF (Godot)`, `glTF`, FBX, Unity FBX, OBJ, and textures. It is not yet integrated wholesale into PROJECT.
+- GAME `Test/` (7,290 files) holds the Godot project, Blender workbench folder, Unity and Unreal examples, and several alternate-format kit exports. This parent folder is a mixed staging area.
+- SOURCE (1,745 files) is the upgraded Essentials pack, including `.blend` model sources, Godot example content, FBX, OBJ, glTF, textures, and planet textures. It stays parallel to `Test` and outside the active Godot project. Jamean visually compared the Eye Drone in the Standard and upgraded pack and reports that its textures are the same; the upgrade adds other assets.
+- PROJECT `addons/` (1,720 files) holds Quaternius material/content and the Godot MCP toolkit. The current Nova scene is inside Quaternius content rather than a game-owned scene folder.
+- PROJECT `Sci-Fi Essentials Kit[Standard]/` (510 files) contains multiple formats of the same assets, including a Godot-useful `glTF/` tree.
+- PROJECT `animations/` (167 files), `Nova/` (99), `enemies/` (130), `scripts/` (24), `weapons/` (17), and `Extra Props/` (40) hold game work but have mixed ownership and inconsistent naming.
+- PROJECT root contains `Test.tscn`, `kharuun_cover_ai_test.tscn`, `robot_observation_test.tscn`, and `eye_drone.tscn`; test and gameplay scenes are currently mixed at root.
+
+## New kit check
+
+The Standard kit already imported in PROJECT has pistol, revolver, rifle, and sniper models; its `Gun_SMG_Ammo.gltf` is ammunition, not the SMG itself. The upgraded SOURCE `glTF/` folder adds `Gun_SMG.gltf`, `Gun_Shotgun.gltf`, and red variants of all six named weapons. Exact upgraded paths include `SOURCE/glTF/Gun_Pistol_Red.gltf`, `Gun_Revolver_Red.gltf`, `Gun_Rifle_Red.gltf`, `Gun_Shotgun_Red.gltf`, `Gun_SMG_Red.gltf`, and `Gun_Sniper_Red.gltf`; each also has a non-red counterpart. The source example Godot project carries the same named weapons under `SOURCE/Engine Projects/Godot/sci-fi-essentials/addons/quaternius/Sci-FiEssentials/Guns/`. The Pro preview image shows these red/black weapon variants. Jamean saw a short gun that resembled another pistol; `Gun_Shotgun` is a plausible match by inventory and image, but verify that exact model visually before assigning it a role. The upgraded weapons have not been imported into PROJECT yet.
+
+## Proposed organization
+
+Keep source packs outside PROJECT as read-only libraries. Import only chosen Godot-compatible source assets and their required textures into the game project. Do not copy every FBX, OBJ, Unity, Unreal, and glTF variant into `res://`.
+
+Future game-owned layout under PROJECT:
+
+```text
+game/
+  characters/nova/        scene, controller, selected model, animation libraries, attachments
+  enemies/kharuun/        Soldier and Heavy scenes, scripts, selected models, animations
+  enemies/robots/         drone scenes and behavior
+  weapons/nova/           chosen player weapon scenes and assets
+  weapons/kharuun/        enemy weapon scenes and assets
+  levels/                 production mission scenes
+  props/                  selected level props
+  pickups/                reusable pickups
+tests/                    cover, animation, robot, and other test scenes
+third_party/              selected imported vendor assets kept by kit and license
+addons/                   actual editor plugins and their required content
+```
+
+This is a target, **not an instruction to move files today**. Existing `.tscn`, `.tres`, `.gd`, and import metadata may point to the current `res://` paths. Before migration, back up or commit the project, inspect actual references in the Godot editor, choose one small group, move it within Godot when appropriate, then open affected scenes and test. Preserve the working Nova scene and Soldier setup throughout. Do not delete alternate models from filenames alone.
+
+## Next maintenance step
+
+Keep this map and the latest inventory as the lookup for source paths. Do not equate matching names with verified production use. Jamean has deferred project reorganization until a later packaging pass; do not start a migration or change the MCP root during current Soldier AI and level work. Record verified keepers, their Blender sources, and scene references as each is actually checked.
+
+## September 27 level-build update (after inventory export)
+
+- Keep the active project root and MCP bridge unchanged. Jamean decided against moving or renaming folders during active development; revisit packaging/restructure later, not now. The proposed organization above is deferred.
+- The entire `Kharuun levels` source folder was copied into PROJECT at `res://levels/Kharuun levels/`; the original remains at GAME `assets/models/Kharuun levels/`. This happened after the path inventory, so its project-relative entries are not in that export.
+- `res://scenes/mission_01_blockout.tscn`: four instances of `Kharuun floor 1.glb` form a 2×2 patch. The scene also has four instances of the reusable `KharuunWall1` wall scene, two on each opposite side. The hidden `CSGBox3D` is temporary floor/collision backing. Visual placements were checked in Godot screenshots; the scene's final saved state and runtime collision have not been independently verified here.
+- `res://levels/Kharuun levels/Walls/Kharuun_Wall_1_Ready.tscn` wraps `Kharuun wall 1.glb` with an adjusted child transform for repeatable alignment to `Kharuun floor 1.glb`. Its temporary measuring-floor child was removed before use in the mission scene.
+- `res://levels/Kharuun levels/Walls/Kharuun door frame.glb` and `Kharuun door.glb` are imported candidates. Door-frame placement was suggested but **not confirmed**.
+- `Kharuun floor 1.glb` has visible through-holes. An opaque backing under the floor is a future fix; no per-tile solution has been implemented or verified.
+- Kharuun environment source inventory includes two floors, three walls, a door frame and door, ceiling, consoles, crate, and light. These existing assets should be checked before commissioning duplicates. For additional exact modular angles/corners, the current decision is to use/retexture selected Quaternius MegaKit geometry, not spend Meshy credits on wall modules.
+- Kharuun low-cover barricade: **concept image generated September 27**, intended as input to Meshy, not yet a 3D model, not imported to Godot, and not tested as soldier cover. Generated reference image was shown in the conversation. If a Meshy result is selected, record its exact downloaded source path and final `res://` path here before calling it a usable asset.
+- Kharuun tall corner-cover buttress: **concept image generated September 27**, a compact standing-height pillar with a short side wing and sheltered inside corner. The second, narrower image is the selected reference; the first looked too much like two existing wall tiles joined at 90 degrees. It is not yet a Meshy model, not imported, and not gameplay-tested. Keep this distinct from the low barricade and from the existing straight wall tiles.
+- Kharuun egg-chamber props: **five separate concept images generated September 27** for (1) an empty incubation cradle intended to hold the existing egg cluster, (2) a lockable quadruped pen gate, (3) a broken shell fragment cluster, (4) an organic nest pad, and (5) a low quadruped care/feed station. Each image is one distinct proposed asset for Meshy; none is an actual downloaded 3D model, imported Godot asset, or validated scene prop. The existing egg cluster, quadruped and baby models, consoles, and Ascension chamber were reported as already made; avoid generating duplicates. Per lore, eggs hatch naturally as quadrupeds and Ascension occurs later, so compose breeding and Ascension as related but separate spaces.
+
+## September 27 midday production handoff
+
+Jamean reported doing a rapid Meshy rigging/download pass before leaving for the zoo. His Meshy rig selection was “Mimo,” which worked for some earlier characters, but the newly rigged files have not been inspected in Blender or Godot. Some quadruped rigs look poor. Several robots have an auto-rig/skeleton but **no baked animations**; possible reuse of existing robot animations or rig repair is an investigation for later, not a completed capability. Do not infer animation readiness from the existence of bones. Exact filenames, counts, download paths, and imported status are **unknown until the next terminal inventory**. Naming convention reported: species or human name, role, and male/female where applicable (e.g. `human_pilot_male`); alien names omit sex where not used. Record exact filenames rather than normalizing them from this example.
+
+The Kharuun incubation cradle reportedly came out well in Meshy but **has not yet been downloaded**. No other concept image above should be marked as a successful Meshy 3D result without a user report or file check. New community assets are being downloaded rapidly and intentionally left for later sorting; do not mix them with custom keeper/rigged/verified rows.
+
+When Jamean returns, run the same terminal path-inventory export again, compare it with `BLACKGLASS_file_inventory(1).txt`, and reconcile only newly added custom/rigged source files first. For each asset track: species/faction; exact source path; image concept vs Meshy generation vs downloaded source vs rigged source vs Godot import vs animation-tested; known caveats. Do not move the active Godot project or MCP root. Community-pack organization can wait.
+
+Confirmed pre-inventory Kharuun source examples under GAME `assets/models/Kharuun levels/Props/`: `Kharuun ascention chamber.glb` (source spelling), `Kharuun command pillar.glb`, `Kharuun Pillar.glb`, `Kharuun console.glb`, `Kharuun console large.glb`, `Kharuun chest.glb`, and `Kharuun light bar.glb`. Egg source: GAME `assets/models/enemies/Kharuun/Kharuun eggs.glb`. This older export does not reflect today's rapid Meshy pass.
+
+### Lore-led future prop queue — proposals, not owned assets
+
+- **Vyraen:** start with a faction-specific signal-analysis console and suspended harmonic/sensor projector, then a slim symbol/recording insert and hanging low-noise light. Their established strengths are sensing, signal interpretation, navigation, and resonance archives. Use the MegaKit corridor structure and selected retextures; do not generate generic walls. Check actual downloads before marking any of these missing.
+- **Keshar:** most interiors reuse reclaimed hardware. Their signature gap is a conversion/adapter interface that visibly joins incompatible technologies, plus a portable salvage/cataloguing rig or repair-weaver station. Reuse MegaKit machinery and other faction pieces around these. A Relic Keeper is rare and its organic modules should not become a general Keshar tile set.
+
+### September 27 Meshy concept queue — image references only
+
+These four single-object reference images were generated for separate Meshy image-to-3D attempts. None is yet a confirmed Meshy model, downloaded source asset, Godot import, or tested prop. In credit priority order:
+
+1. **Vyraen signal-analysis console** — pale ceramic/graphite with cool cyan display fins. Concept: `generated_images/exec-9276a7f3-8546-40e2-afae-883cd4ae212c.png`.
+2. **Vyraen harmonic projector** — tall pale oval instrument with a supported crystal and cool blue energy. Concept: `generated_images/exec-846f90e8-5e6a-4687-9a8a-507341189a88.png`.
+3. **Keshar conversion interface** — heavy dark connector, amber converter core, curved pale conduit; use the corrected **single-object** concept `generated_images/exec-ac8396bc-38d4-4a7e-8817-534ff2b6dbb1.png`. Earlier four-panel `exec-8323b0ab-98ea-49ec-8f60-a74a8e2791fd.png` is not suitable as a single-image Meshy input.
+4. **Keshar portable salvage/cataloguing station** — folding scanner tray with clamp arms, adapter sockets, repaired dark metal/bronze, amber indicators. Concept: `generated_images/exec-e2238e63-847c-415d-843e-9ca68637a9b2.png`.
+
+At the user-reported 15 credits per generation, first attempts at these four cost 60 credits. Evaluate each Meshy mesh before spending on optional Vyraen archive/light or Keshar repair equipment; allow room for reruns. Reconcile any actual models in the next source-file inventory.
+
+Jamean reports the first four concepts are currently processing in Meshy and had **171 credits remaining** before the next batch below. Processing is not proof of a usable mesh; await results. Four more individual concept images were generated, in suggested priority order:
+
+5. **Vyraen resonance archive rack** — tall narrow stand with mounted cyan recording crystals. Concept: `generated_images/exec-6586b699-fab2-485e-b6f2-9d46cfdd0659.png`.
+6. **Keshar repair-weaver workbench** — low repair bed with two attached precision tool arms. Concept: `generated_images/exec-c544851d-15fa-4237-ae9d-bd3914cef9f9.png`.
+7. **Vyraen hanging light** — repeated corridor luminaire with a cyan core and ceramic ribs. Concept: `generated_images/exec-53e65396-1759-4d61-8372-4aef14f7ad37.png`.
+8. **Keshar salvage power junction** — freestanding adapter spine with multiple sockets and an amber core. Concept: `generated_images/exec-6431deaa-cea9-4cd5-8c7b-4326c288ec78.png`.
+
+These four new references are **images only**, not yet sent to Meshy or verified as models. If all four are generated at the reported 15-credit rate, they would use 60 of the reported 171 credits; reserve the rest for failed-mesh reruns or later needs. Do not infer a current balance from this arithmetic, since actual attempts/spend may differ.
+
+Jamean then reported an actual Meshy balance of **101 credits**; this supersedes the earlier 171-credit checkpoint. Do not estimate live balance from the prior batch. Two further **image concepts only** were generated, with Meshy submission/model quality unconfirmed:
+
+9. **Vyraen navigation calibration instrument** — freestanding circular gimbal and mounted cyan sensor core, concept `generated_images/exec-ca0222d0-057d-41aa-9b6b-365cddc3834d.png`.
+10. **Keshar salvage containment vault** — closed heavy cabinet with mismatched latches and amber inspection window, concept `generated_images/exec-4b3747f5-42e8-4bd5-8fb9-9286fba9b617.png`.
+
+Pause additional concept queue after these two until the in-flight Meshy results can be assessed; preserve credits for reruns. Obtain the user's next actual balance rather than assuming the nominal 15-credit cost has applied to every attempt.
+
+### Faction weapons — September 27 concepts
+
+Jamean noted that current confirmed faction weapons are human and Kharuun; he has community weapons with a cobbled-together look that may suit pirates. Pirate character models and faction-specific Keshar weapons can come later. Two **Vyraen weapon reference images** were generated separately for Meshy, matching their pale ceramic / graphite / cyan identity:
+
+- **Vyraen signal rifle** — two-handed primary with shoulder stock, visible grip/trigger, cyan emitter channel and energy-cell housing. Image concept: `generated_images/exec-6684749e-4503-498d-8540-2eaf24231141.png`.
+- **Vyraen signal sidearm** — compact holsterable pistol with matching ceramic shell and cyan cell in the grip. Image concept: `generated_images/exec-7f07ec29-bc6a-444b-95b2-843034dd20ed.png`.
+
+Both are concepts only. Meshy generation, downloaded model, rig attachment, Godot import and in-game testing remain unconfirmed. Do not record weapon stats or behavior as implemented. The 101-credit balance was reported before these two images; no subsequent live balance has been provided.
+
+Jamean clarified that **Keshar weapons need not have a bespoke manufactured line**: their salvage/reuse culture permits found weapons and Blender mashups. His community weapons may cover pirates; pirate character models are a later task. Other named species needing at least one visual weapon are the plasma-pressure people (Velari is a working name) and Ophenpop. New concept images:
+
+- **Plasma-pressure species sealed projector** — bulky two-handed pressure vessel/projector with violet core and protected conduits. Image concept: `generated_images/exec-99245389-7fa1-42e1-96c1-d479b9e6ca09.png`.
+- **Ophenpop compact defensive pulse carbine** — short rounded loop-frame weapon in provisional moss-green/ochre/charcoal with amber emitter, selected reference: `generated_images/exec-7450cf51-b5f2-42f4-a6bd-69b745e01e94.png`. Earlier cream/cyan draft `generated_images/exec-420bf4a0-3150-4595-a265-e63ca0560121.png` resembles the Vyraen rifle too closely; do not use it as the selected Meshy input.
+
+These remain image concepts, not confirmed Meshy models or equipped assets. Based on the currently tracked roster, human/Kharuun weapons exist, Vyraen now have two concept images, Keshar can use salvaged weapons, pirates may use community assets, and these two supporting species now have one concept each. Exact species weapon implementation and final color choices remain open.
+
+Additional plasma-pressure species option generated at Jamean's request: **standard Velari pressure-stabilized plasma carbine**, slimmer than the earlier heavy sealed projector, with gunmetal housing and a protected violet containment tube. Concept image: `generated_images/exec-6734b49c-e6ab-441a-82e2-5ee8c6759e00.png`. This is an image only; Meshy submission and model quality are unconfirmed. Treat Velari as a working species name.
+
+### Meshy preview checkpoint, September 27 afternoon
+
+Jamean supplied `IMG_7676.png`, a Meshy Assets grid screenshot showing **26 credits remaining**. Visible page 1 thumbnails include the purple plasma projector, Vyraen pistol and rifle, Keshar salvage vault and power junction, Vyraen navigation instrument, hanging light and archive rack, and Keshar repair station, with further thumbnails partially visible. These are **Meshy-generated preview entries with four variants indicated**, not inspected final meshes. The screenshot is page 1 of 6 and does not prove whether the Ophenpop carbine or later slimmer plasma carbine was generated. Download, geometry, texture quality, scale and Godot integration remain unverified. Credit-cost options reported by Jamean: textured generation around 15 credits and untextured generation around 5; actual interface cost should govern.
+Jamean rejected the green-and-ochre Ophenpop carbine as too militaristic for the cute Ophenpop. **Do not submit that prior image to Meshy.** A revised small, rounded Ophenpop defensive blaster concept in creamy apricot, soft lavender and rose-gold with a flower-bud-like teal emitter was generated: `generated_images/exec-e0dc1c97-64b6-4387-a0c8-1cff63b8bccb.png`. Jamean subsequently confirmed the Ophenpop weapon was generated fully textured in Meshy; its gray and colored thumbnails are versions of the same generation. Selection, download, and Godot fit remain to be checked.
+
+### Meshy correction from Jamean, September 27 evening
+
+The **Ophenpop blaster was already generated fully textured**. Meshy presents both an untextured and a textured version of that same generation; do not count those thumbnails as separate untextured jobs or queue another Ophenpop weapon. The earlier military green Ophenpop reference remains rejected. Jamean reports that the two additional **untextured SMGs** are a **plasma-pressure/Velari SMG** and the **pale white-and-blue Vyraen SMG**. Screenshot `IMG_7680.png` shows these gray meshes and the Ophenpop colored/gray pair, and the account balance at **1 credit**. Their exact downloaded filenames, texture/UV layout, and Godot status have not been verified.
+
+The two SMGs require **manual material/texture work after download**. Jamean does not plan to buy Meshy credits for AI texturing. If more credits are needed later, he prefers Tripo, where he reports stronger Ophenpop models waiting in his repository but locked behind a paid download. Do not claim those Tripo models are owned locally. When the two SMG source files arrive, inspect UVs/material slots and reference images, then build faction-matched textures/materials and test them in Blender/Godot. Do not commission more Ophenpop or Velari weapon generations from the stale 11-credit recommendation.
+
+- **Ophenpop and plasma-pressure supporting species:** no dedicated tile set required by current lore. Do not commission species-specific consoles or architecture without a concrete scene need.
+
+### Meshy Community sourcing rule
+
+Jamean is actively downloading a broad pool of Meshy Community models for future BLACKGLASS use. Published Community 3D models are CC0 according to Meshy's Community guidance. Treat these as a **community source pool** whose filenames and usefulness will be sorted later, not as custom Meshy generations or confirmed Godot assets. Do not repeatedly demand individual license checks as a prerequisite for recommending Community downloads. Screenshots `IMG_7681.jpeg` and `IMG_7682.jpeg` show examples: green multi-emitter gun, blue rifle, blue/pink cylindrical device, and red weapon. These are examples seen in the catalog; screenshot visibility alone does not establish that exact model was downloaded. Recommend searches for salvage weapons, pirate weapons, utility devices, room dressing, and ship props before commissioning analogous custom models. Track exact downloaded files in the next path inventory.
