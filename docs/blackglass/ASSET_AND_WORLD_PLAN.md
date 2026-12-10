@@ -90,3 +90,7 @@ Dec 9 owner resupplied 15 screenshots. The following original attachment filenam
 - IMG_1A33E55D-C79C-4635-9058-239258A6CDF0.jpeg: Meadow, Bone Dragon, Young Dragons, Scorpion, Spiders, Treant.
 - IMG_389BB0CA-8BB5-495D-88DD-8731E9304CF9.jpeg: Scorpion, Spiders, Treant (repeat), Environment Set, Giant Worm, Sewers.
 Photos establish library presence and thumbnail appearance, not complete geometry, licensing or conversion validation.
+
+
+## Dec 9 — Owner city and mission design revision
+Permanent connected city hub unlocks after Mission Three; not necessarily orbital. Include legitimate and illegal commerce, bars, intelligence brokers, factions, cosmetic Rapscallion decorations, and side-contract contacts; minimize compulsory loading doors and tram transfers. Existing freeport asset mix remains a candidate, not a finalized location. Luxury star cruiser espionage mission explicitly desired; Mission Three placement remains undecided. Prioritize distinct social/civilian exploration and varied mission objectives. Returning contracts should reuse prior environments with outcome-sensitive variants rather than reset identical levels. Reserve space and modular expansion for gangs, vendors, news displays and evolving NPC activity. See Design Bible December 9 reactive campaign revision for details. Asset conversion priorities remain proposals until city visual direction and Mission Three are decided.
