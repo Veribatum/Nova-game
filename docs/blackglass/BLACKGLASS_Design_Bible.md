@@ -5358,4 +5358,26 @@ Owner explicitly wants at least one espionage-oriented mission aboard the luxury
 
 
 ## December 10 — Ophenpop visual reference revision
-Ten original owner-supplied realistic rabbit-humanoid T-pose reference images have been embedded in the illustrated Word Design Bible, BLACKGLASS_Design_Bible(1).docx, in the Ophenpop species section across five pages. Earlier artwork and lore preserved. Variants include brown and tan field personnel, patterned scouts, gray field personnel, white/red light gear, black/white armored personnel, burgundy and blue civilian clothing and cream/burgundy formal attire. These are visual references, not proof of rigged production assets. The Markdown edition records the revision; the actual image binaries and updated Word file are not yet uploaded to this repository.
+Ten original owner-supplied realistic rabbit-humanoid T-pose reference images have been embedded in the illustrated Word Design Bible, BLACKGLASS_Design_Bible(1).docx, in the Ophenpop species section across five pages. Earlier artwork and lore preserved. Variants include brown and tan field personnel, patterned scouts, gray field personnel, white/red light gear, black/white armored personnel, burgundy and blue civilian clothing and cream/burgundy formal attire. These are visual references, not proof of rigged production assets. The ten image binaries are present in this repository, verified in owner upload commit `b80e2138fe9467863acd44bec3fe259da6b63577`. The illustrated Word copy was delivered separately; its repository upload is not verified.
+
+### Ophenpop visual reference gallery
+
+![Ophenpop character reference 1](./7777A17B-81E9-40EA-A3B3-975F3CAAD5C6.png)
+
+![Ophenpop character reference 2](./B9DB60C0-B997-41E5-A2ED-3E1ED161AEA3.png)
+
+![Ophenpop character reference 3](./31E0D9B7-1AE9-4AD6-9C68-60E613B9A15A.png)
+
+![Ophenpop character reference 4](./077A4EA1-F302-4E51-AEF5-F5D20D81846B.png)
+
+![Ophenpop character reference 5](./F1653767-1EBA-400D-ADA5-A4CAF1D158CB.png)
+
+![Ophenpop character reference 6](./A4EC0CBA-CA07-4927-99CA-2AECF50713BE.png)
+
+![Ophenpop character reference 7](./7B9FDE45-D181-4EC0-85E3-D7F8D6E66BCD.png)
+
+![Ophenpop character reference 8](./7541D3C8-5339-4506-BD77-1B9FBEBC73D0.png)
+
+![Ophenpop character reference 9](./5FCF36F7-10F2-48FA-9AC9-42C9EBBAEA4E.png)
+
+![Ophenpop character reference 10](./F7861706-0370-434F-9DF0-EFD2A10513A7.png)
