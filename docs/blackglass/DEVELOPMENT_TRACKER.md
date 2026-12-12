@@ -248,3 +248,7 @@ Owner authorizes Riggs to FIX and finish Level One, not merely audit it, followi
 
 ## December 11 — 016 immediate priority / Godot blocker
 015 suspended by revised direction; animation checkpoints reportedly preserved. 016 takes immediate priority. Riggs identified main campaign Level One as `res://blackglass_cargo_bay_opening.tscn`, reports backup of scene, 339 editable dependency files and available save/config files; all 339 source files reportedly unchanged. Godot initially connected but bridge stopped responding during scene opening. No environmental construction or walkthrough completed. Recovery: reopen Godot, open confirmed campaign scene and leave editor idle; resume 016 after verifying connectivity, saving incremental checkpoints. Backup archive not independently inspected. No completion or visual acceptance claimed.
+
+
+## December 11 — Riggs conversation rollover
+Owner restored Godot and sent resume order; screenshot confirms previous Work conversation reached maximum length and stopped. No subsequent construction or connectivity verification confirmed. New Work conversation handoff retains assignment 016 immediate priority, suspended 015, existing reported backups and canonical campaign scene res://blackglass_cargo_bay_opening.tscn. Resume actual environmental construction after locating backups and verifying connection, preserve mission functionality and saves, checkpoint incrementally. No restart of completed diagnostics or new audit assignment. Local backup integrity remains independently unverified.
