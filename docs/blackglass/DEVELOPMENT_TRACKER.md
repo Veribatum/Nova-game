@@ -310,3 +310,17 @@ Recovery: /Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/BLACKGLASS_016B/che
 ## Standing reporting order — reaffirmed December 12
 
 Captain reports Riggs again delivered substantive report material in Markdown attachments, requiring manual copying and duplicated sections. Effective for all development personnel and HQ handoffs: final chat response itself must contain ONE complete, concise, plain-text copyable after-action report, including assignment outcome, changes, verification, known limits, exact modified production files, recovery locations, connection changes and next action. Include essential connection/continuity details once, with optional files as supplemental artifacts; a Markdown attachment or ZIP alone does not satisfy reporting. Video and image evidence remain separate downloadable deliverables. Avoid duplicate report/procedure blocks. Proactively warn Captain about long threads and maintain rolling handoff checkpoints; explicitly state handoff readiness when nearing limits. HQ applies the same continuity order. Do not initiate additional substantial work without a safe handoff if context is constrained. Exact remaining context counter may not be exposed.
+
+
+## December 13 — Audio acquisition shortlist (owner deferred review)
+
+Owner requests retaining these candidates for later review; no purchase authorized or confirmed. Prioritize music inclusion/replacement, game sound effects, stealth audio, robotics, UI and environmental ambience; assess existing library overlap and commercial license before spending. Previously quoted prices/availability are not guaranteed and must be rechecked at purchase time.
+
+- Ovani Stellar Sci-Fi bundle, $34.99 quoted: https://ovanisound.com/products/black-friday-mega-bundle-2026?variant=67980177899835 — strongest initial budget candidate; electronic music and dedicated stealth collection.
+- Ovani full Mega Bundle, $69.99 quoted: same product page; additional horror/creature and fantasy collections, lower priority given budget.
+- Humble Gigantic Game Audio Bundle, $20 quoted: https://gamedev.deals/bundle/gigantic-game-audio-bundle-access-300-000-premium-music-and-sound-effects — supplementary candidate; checkout availability, redemption restrictions and license scope unconfirmed.
+- Sonniss GDC free professional audio library: https://sonniss.com/gameaudiogdc/ — inventory/download status unconfirmed.
+- Blackcat Forge Sci-Fi Audio Complete, $39.99 quoted: https://itch.io/s/228323/sci-fi-audio-complete-the-full-sound-library — spaceship, robotic and interface sound coverage.
+- Magic Sound Effects Sci-Fi Collection, $99 quoted: https://itch.io/s/103640/sci-fi-game-sound-effects-bundle — lower priority due to price.
+
+Audio quality not independently auditioned. Candidate combination Ovani Sci-Fi + Humble quoted $54.99; owner has deferred decision. Recheck availability, actual contents and duplication before recommending acquisition.
