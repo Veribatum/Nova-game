@@ -33,6 +33,9 @@ const artGroups={
 'Nova':['General','Gameplay','Character concept'],
 'Technology':['General','Robot / frame','Legion frame','Equipment'],
 };
+for(const [group,roles] of Object.entries(artGroups)){if(group!=='Technology')roles.push('Weapons','Environment / Level Design')}
+artGroups.Nova.push('Armor / outfit','Portrait');
+artGroups['Exclude']=['Duplicate','Not needed'];
 const archiveId='unclassified-uploaded-artwork';
 let manualPool=[];
 function applyManualArt(){
@@ -42,6 +45,7 @@ function applyManualArt(){
  let remaining=[];
  for(const p of manualPool){
   const a=artAssignments[p.path];
+  if(a&&a.group==='Exclude'&&artGroups.Exclude.includes(a.role))continue;
   const target=a&&Object.hasOwn(artGroups,a.group)&&artGroups[a.group].includes(a.role)&&records.find(r=>r.name===a.group&&(r.cat==='Species'||r.cat==='Rapscallion crew'));
   if(a&&Object.hasOwn(artGroups,a.group)&&artGroups[a.group].includes(a.role)&&(target||a.group==='Technology')){
    let dest=target;
@@ -51,7 +55,7 @@ function applyManualArt(){
   }else remaining.push(p);
  }
  archive.body='Choose a species and subtype below each image. Selections are saved on this device and can be changed in the classification manager.\n\n'+remaining.map(p=>'!['+p.alt+']('+p.path+')').join('\n\n');
- archive.subtitle=remaining.length+' unclassified · '+(manualPool.length-remaining.length)+' manually assigned';
+ archive.subtitle=remaining.length+' unclassified · '+(manualPool.length-remaining.length)+' reviewed';
  archive.image=images(archive.body)[0];
 }
 function artSelect(p){
