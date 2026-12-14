@@ -378,3 +378,8 @@ Use one active operator at a time on the shared BLACKGLASS Godot project and liv
 Captain reports the prior Level Two and Rapscallion playthrough fell short of the expected redesign, including insufficient use of newly acquired assets. Keep both redesigns open. Use purchased assets where they materially improve architecture, room identity, and the playable experience; verify scope through actual gameplay evidence. Captain has deferred trying Riggs's redesign to avoid interrupting active work, so his acceptance remains pending. No new production order issued.
 
 Standing continuity order reaffirmed for HQ, Riggs, and Skippy: proactively warn the Captain as a thread grows long, maintain rolling checkpoints, and prepare an orderly handoff while the thread remains usable. Record active work, exact files and recovery locations, evidence, open defects, and the next action.
+
+
+## Sonniss acquisition — Captain progress update
+
+Captain reports starting with the 2026 collection and working backward, now approximately halfway through downloading the 2018 collection and extracting ZIPs as downloads progress. Captain intends to delete ZIPs after extraction to reclaim space. Treat this as owner-reported progress; completeness and integrity have not been independently verified. Preserve license and source records with the extracted collections. After acquisition, inventory and deduplicate the extracted audio, filter by metadata and filenames, then audition shortlisted assets by level and sound-effect need. Captain expects the free collection may cover most needs aside from project-specific voice lines; verify coverage before proposing paid audio.
