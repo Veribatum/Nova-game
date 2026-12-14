@@ -106,8 +106,8 @@ Use owned creature packs selectively across BLACKGLASS as local wildlife, suppor
 | Giant Worm Pack PBR | Burrowing wildlife on a mining or desert route; surface disturbances can signal a crossing hazard. The converted rig has isolated Godot checks. |
 | Scorpion | Territorial wildlife on rocky desert routes; an optional encounter around shelter or salvage. |
 | Bone Dragon | Rare distant flyover or a skeleton landmark where its silhouette fits the biome; consider a full encounter only if a mission earns it. |
-| Goblins | Supporting salvage crews, dockworkers or settlement locals; use as stand-ins for body scale and animation during prototyping. |
-| Fish Man | Supporting waterfront or flooded-outpost locals such as divers, mechanics or traders; friendly, neutral or hostile roles can follow the scene. |
+| Goblins | Captain sees a visual match with an existing canon alien race. Evaluate the pack as visual variants of that race, including salvage crews, dockworkers or settlement locals. Confirm the exact race and fit before assigning it. |
+| Fish Man | BLACKGLASS currently has no established fish-folk race. Keep the pack available for future story brainstorming. Waterfront or flooded-outpost locals, such as divers, mechanics or traders, are possible roles. |
 | Mushroom Monster Pack PBR | Cave or forest wildlife; clusters can serve as passive ambient life or react when approached. |
 | Plant Monster Pack | Territorial flora in overgrown ruins or a research enclosure; reserve active encounters for spaces where players can read the threat. |
 
