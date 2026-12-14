@@ -448,3 +448,10 @@ A complete, separately copyable handoff must identify the destination thread, as
 
 
 Rollover uses the established Riggs 2 setup recorded in the December 12 recovery entry and BLACKGLASS_017B/DIRECT_MCP.md. Keep the existing Nova and Sylvanas project with BLACKGLASS as its primary local source. For Blender, verify the native MCP against the live scene with a read-only check. For Godot, use BLACKGLASS_017/tools/godot_mcp.mjs with subprocess cwd and GODOT_MCP_PROJECT_PATH both set to /Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/Godot/modular-sci-fi-megakit and send [{"name":"project_get_settings","arguments":{"prefix":"application"}}] on stdin. Record the actual responses for host, drive, filesystem write probe, Blender and Godot before entrusting a successor with the shared editor. The earlier terminal Codex trusted-project entry is part of documented recovery if the existing configuration is missing.
+
+
+## December 14 — Captain clarifies order routing and footage review
+
+Captain reports Riggs 2 now opens in the native phone app again. Riggs 2 has the 017C execution and Godot clearance already; Riggs 3 stays idle. In HQ messages, name the exact destination chat above a separate copyable order block (e.g., Give this to Riggs 2). Address the copyable orders to Riggs inside the block. Avoid duplicate relay commands when the active assignment and editor clearance are already delivered. Use the established Mac workspace and Blender/Godot setup before handing execution to any replacement.
+
+HQ owns evidence review when the Captain is at work. Review delivered footage end to end and step frame by frame through the target sequences, including transitions, with exact frame/time findings and gameplay-speed context. If the normal player or decoder fails, try another decoder or use the matching numbered source PNGs and sequence manifest before reporting a visual limitation. Compare baseline and corrected sequences and independently assess the stated acceptance criteria. Return the findings, disposition, and any follow-up orders in clearly labeled copyable form.
