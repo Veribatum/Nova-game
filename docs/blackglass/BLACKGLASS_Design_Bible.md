@@ -5518,3 +5518,46 @@ Allow owned modifications to be selected aboard Rapscallion as part of ultimate 
 ### Production and continuity
 
 The roster and Deadeye direction are design records, not claims of finished implementation. Preserve ongoing 017C work and shared editor ownership. Later Legion implementation should use shared data-driven frame definitions, recoverable milestones and distinct model/animation/effect validation. Confirm all Meshy exports and source locations before publishing a completed inventory count. Retain all original concept artwork.
+
+
+## December 14, 2026 — Galactic criminal underworld and the Broker
+
+Owner-directed development of the multispecies criminal underworld. The following five organizations are the current working faction concepts; leadership, precise territories, historical chronology, faction symbols and individual membership remain open. Founding cultures inform organizational identity, not the morality or allegiance of an entire species.
+
+### Void Corsairs
+A loose multispecies association of independent pirate crews, smugglers, salvagers and mercenaries. Their shared identity centers on independence, competence, loyalty and a working code of honor rather than a common ancestry or centralized government. Weathered equipment, mismatched armor, burgundy and brass accents are candidate visual motifs. Nova may encounter former associates, rivals or business partners; her exact history with the Corsairs is not established. They can provide salvage contracts, independent frontier contacts and recurring pirate personalities. A Velari pirate captain with a distinctive modified containment suit is a proposed character, not yet approved.
+
+### Obsidian Syndicate
+A V’Zari-founded, multispecies criminal organization emphasizing commercial influence, elite social connections and political intrigue. Its identity is sophisticated and institutionally organized rather than that of a conventional street gang. Candidate visual language: refined dark tailoring, restrained gold accents and expensive technology. Its relationship with Nova is potentially transactional, supporting social encounters, espionage contracts and high-end illicit commerce. Do not equate V’Zari culture as a whole with the Syndicate. Leadership and relationships to established V’Zari Houses remain open.
+
+### Iron Jackals
+A Keshar- and Grinthrel-founded industrial criminal organization associated with salvage, ship modification, underground technology markets and illegal cybernetic services. Its multispecies membership reflects the frontier industrial communities in which it operates. Candidate visual identity: reclaimed components, industrial clothing, exposed mechanical augmentations, rust and orange accents. It could appear in workshops, freight districts and scrapyards. Nova’s relationship may be volatile or commercially useful. Preserve the distinction between this organization and ordinary Keshar and Grinthrel engineers and salvage workers.
+
+### Whisper Network
+A Vyraen-founded decentralized intelligence organization whose influence comes from information and connections rather than territorial control. Membership can span species and include intelligence brokers, independent technology dealers and intermediaries. Candidate visual identity: understated cybernetics, subtle purple accents and specialist communication equipment. It supports the established intelligence economy, information purchases and optional contracts. The Broker may have independent business relationships with the Network, but formal affiliation is not established. Do not imply that all Vyraen are involved in its activities.
+
+### Ascended Exiles
+A Kharuun-founded organization of disgraced warriors, deserters and independent mercenaries operating outside traditional Kharuun institutions. It provides a possible alternative perspective on Kharuun society without altering established Ascension biology or lore. Its members may become rivals, temporary partners or contract contacts. Its leadership, equipment identity, reasons for exile and internal disagreements require further design. Avoid presenting every exile as morally identical or assuming a universal opposition to Nova.
+
+### Faction reputation and city-hub gameplay
+The preferred design is independent relationships with each organization rather than one universal good/evil score. Candidate consequences include dialogue, merchant availability, prices, intelligence, optional contracts and encounter variations. Preserve the December 9 reactive-city direction: responses should follow established mission facts and information actually available to factions. Use the existing species models, commercially cleared community assets, modular clothing and faction-specific materials before commissioning unnecessary duplicate characters. The organizations are potential recurring participants in the post-Mission-Three city hub and revisitable contracts; exact locations and mission assignments remain open.
+
+## December 14, 2026 — The Broker: black market character dossier
+
+The Captain approved the visual concept of a human female black market broker and requested a single front-facing T-pose for Meshy. Her personal name remains undecided. “The Broker” is a working designation. Both owner-uploaded Broker reference images are retained below; they comprise the character concept and isolated modeling reference.
+
+![The Broker — uploaded character artwork 1](./05ECF754-CCFC-43E3-B0C8-80ECF0920621.png)
+
+![The Broker — uploaded character artwork 2](./2B313948-A0A4-44AA-8F5E-2AC07D160812.png)
+
+### Visual identity
+Adult human woman with dark hair and vivid purple streaks, an asymmetrical undercut, tattoos, dark fitted leather clothing, tall purple-lined collar, rugged trousers, utility belts, fingerless gloves, armored boots, metallic jewelry, purple-lit technology canisters and distressed hanging coat panels. Preserve the selected face, silhouette and distinctive color palette. The purple skull motif is a candidate personal business emblem, not an established faction insignia.
+
+### Personality and role
+The concept establishes a cunning, charismatic and opportunistic independent merchant who values profit and personal autonomy rather than unconditional faction loyalty. Her recurring presence should make black-market visits memorable. Her name, personal history, specific loyalties, voice and relationship with Nova remain open. Possible Whisper Network association is not confirmed membership.
+
+### Gameplay function
+A recurring vendor in the revisitable city hub, specializing in illegal ultimate modifications, restricted equipment, rare technology and experimental gear. Candidate stock includes the five black market Legion frames (Bruiser, Specter, Overseer, Phantom and tentatively Revenant), Deadeye modifications (Bloodlust, Timebreaker, Aftershock, Second Chance and Overkill), and future Ghost Protocol modifications once designed. The established paid skill-respec service may also be available through this market, with precise vendor assignment open. Purchases and Rapscallion loadout selection remain distinct actions. Prices, unlock prerequisites, reputation restrictions and exact inventory are undecided.
+
+### Production
+Use the single front-facing T-pose as the modeling input, not the multi-view character board. Preserve original source artwork and record Meshy export location, licensing, rig and validation separately. Model generation and rig completion have not been confirmed for this character. No construction assignment or production integration authorized by this entry.
