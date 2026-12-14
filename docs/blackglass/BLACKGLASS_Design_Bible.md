@@ -5381,3 +5381,49 @@ Ten original owner-supplied realistic rabbit-humanoid T-pose reference images ha
 ![Ophenpop character reference 9](./5FCF36F7-10F2-48FA-9AC9-42C9EBBAEA4E.png)
 
 ![Ophenpop character reference 10](./F7861706-0370-434F-9DF0-EFD2A10513A7.png)
+
+
+## December 14, 2026 — Major Bunny: approved character and personality profile
+
+Owner approved the male Major Bunny concept, single front T-pose visual reference, and personality write-up on December 14. This entry establishes his perceived humanoid shipboard persona; the existing Ophenpop true-form lore, observer coupling, reveal timing and unresolved questions about specific memories remain intact. Funny first, mysterious second.
+
+**Species:** Ophenpop. **Gender:** Male. **Rank:** Major. **Role:** Ship Operations and Intelligence Officer aboard Rapscallion. **Alignment:** Loyal, pragmatic, honorable.
+
+### Appearance
+Approved concept: realistic brown patterned rabbit features, upright expressive ears, distinguished mature expression, burgundy-and-cream long trench coat with gold trim, dark fitted field clothing, gloves, boots, utility pouches and subtle blue technology accents. The approved front T-pose is a visual development reference, not a completed 3D asset. Image binaries have not been included in this text update.
+
+### Personality
+Major Bunny is a seasoned military officer with an aristocratic demeanor, exceptional intelligence and wickedly dry humor. He carries himself with tremendous dignity despite his diminutive stature and commands respect through competence rather than intimidation. Rarely visibly rattled, he remains composed when everyone around him is panicking and delivers sarcastic observations with a straight face.
+
+Despite his distinguished appearance, he enjoys profanity, questionable jokes, fine rum, gambling and off-duty crew shenanigans. Beneath his military professionalism lies a mischievous personality that occasionally instigates considerable trouble.
+
+### Leadership and loyalty
+He believes leadership is earned through responsibility, competence and loyalty. He respects integrity and initiative regardless of rank or species. Fiercely protective of his crew, he regards their welfare as a personal responsibility. He respectfully challenges the Captain in private and remains steadfastly loyal in public. He expresses affection through humor, practical assistance and subtle gestures rather than emotional speeches; concern is often disguised beneath sarcasm.
+
+### Habits and quirks
+- Maintains a private collection of exceptionally fine rum.
+- Takes his distinguished wardrobe surprisingly seriously.
+- Occasionally calls himself Admiral despite holding the rank of Major.
+- Enjoys card games, intellectual debates and elaborate practical jokes.
+- His expressive ears sometimes betray his emotions.
+- Becomes particularly irritated when called adorable.
+- Insists carrots are a culinary stereotype despite secretly enjoying them.
+- Occasionally volunteers for bartender duty, primarily to inspect the liquor inventory. A rotating shipboard duty schedule is a separate owner idea, not a finalized gameplay system.
+
+### Voice and mannerisms
+Refined, mature British accent; rich, measured, authoritative voice with excellent comedic timing. Frequently adjusts cuffs, clasps hands behind his back and raises one eyebrow at stupidity. Ears are important nonverbal communication in his perceived form. Rarely raises his voice; when he does, the crew recognizes the seriousness.
+
+### Character flaws
+Stubborn, excessively proud and occasionally theatrical. Dislikes admitting mistakes, conceals emotional struggles behind humor and professionalism, holds himself to unreasonable standards and finds accepting assistance harder than offering it.
+
+### Approved sample dialogue
+- Greeting the Captain: “Ah, Captain. Excellent timing. I was beginning to suspect civilization had collapsed in your absence.”
+- Ship malfunction: “Wonderful. Another critical system failure. I shall add it to our growing collection of disappointments.”
+- Called adorable: “I am a decorated military officer, not a bloody household pet.”
+- Tending the bar: “Careful with that one. It has ended diplomatic relations on three separate occasions.”
+- Successful mission: “Outstanding work, Captain. I believe this warrants a drink. Fortunately, I also believe unsuccessful missions warrant a drink.”
+- Supporting a struggling crew member: “Sit down, my friend. Whatever troubles you can afford to wait a moment. You have carried quite enough today.”
+- Challenged about rank: “Admiral is a state of mind. Major is merely an administrative inconvenience.”
+
+### Narrative purpose
+Bunny provides military credibility, sophisticated comedy, emotional warmth and a distinctive alien perspective. A trusted confidant, source of wisdom, recurring comedic presence and beloved member of the ship's family. His humor makes him approachable; competence earns respect; loyalty makes him unforgettable. Preserve existing Ophenpop narrative ambiguity rather than resolving it through this personality entry.
