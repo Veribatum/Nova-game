@@ -5431,3 +5431,90 @@ Stubborn, excessively proud and occasionally theatrical. Dislikes admitting mist
 
 ### Narrative purpose
 Bunny provides military credibility, sophisticated comedy, emotional warmth and a distinctive alien perspective. A trusted confidant, source of wisdom, recurring comedic presence and beloved member of the ship's family. His humor makes him approachable; competence earns respect; loyalty makes him unforgettable. Preserve existing Ophenpop narrative ambiguity rather than resolving it through this personality entry.
+
+
+## December 14, 2026 — Legion Protocol frame roster and Deadeye expansion
+
+Owner-directed design update. This section supersedes conflicting earlier single-frame Legion proposals and establishes three selectable targets as the maximum standard Deadeye unlock. The exact costs, tuning, duration and implementation order remain open. No production installation is implied.
+
+### Legion Protocol — shared progression and loadout
+
+Legion Protocol remains the Tech ultimate: initially summon one robot, with progression unlocking two and ultimately three simultaneous Legion units. Preserve the established cinematic arrival and Follow, Engage and Defend Position command concepts. Choose owned frames aboard Rapscallion before deployment; individually selectable mixed squads are the preferred design, with exact duplicate-frame restrictions open. Four conventional frames are standard progression options; five specialist concepts belong to the black market, with Revenant retained tentatively pending gameplay differentiation. The previously explored Concept D is shelved because it overlaps Operator. Black market purchases unlock genuinely different capabilities, rather than simply higher statistics.
+
+The following nine owner-supplied concept sheets are embedded using their existing repository image paths. All nine received isolated T-pose reference artwork during the December 14 session. Owner reports Meshy generation and rigging underway, including a generated Bastion shield missing its rear handle. Final source file locations, model completion counts, rig quality, licensing/export records and game integration are not yet verified. Keep held tools, weapons, shields and visual effects separate from body meshes; add the Bastion handle during Blender refinement rather than regenerating the shield. Standard frames share the angular A chassis identity; black market frames may have substantially different silhouettes.
+
+### Standard frames
+
+#### Operator — A-01
+![Legion Operator concept A](./A96D1663-7566-4B7D-933D-FC09C5534B83.png)
+
+The default Legion companion and baseline for comparison. A disciplined, general-purpose robotic ally with balanced durability, mobility and combat contribution. Its visual identity is weathered pale-gray angular armor over dark mechanical joints, twin helmet antennae, blue visor and chest lighting, communications backpack, utility pouches and asymmetrical dark waist drape. Its ordinary game behavior is reliable following, engagement and position defense, rather than a specialized healing or electronic-control mechanic. It should remain useful even after advanced frames are owned. Reuse existing compatible game equipment and animation where practical; held equipment is separate.
+
+#### Medic — A-01M
+![Legion Medic concept](./5976C390-5056-4B23-9D8F-5EEA7CD48EFE.png)
+
+A conventional support derivative of Operator, focused on Nova's health and survivability. Retains the A skeleton and armor silhouette, with red and white medical panels, cross motifs, blue status illumination, medical backpack, canisters, field supplies and a striped waist drape. Its proposed game loop is monitoring Nova's health and providing limited restoration during deployment. Prioritize meaningful recovery over offensive output. Medical effects, recovery animations and any emergency revival feature require balance review; the concept sheet's revival wording is not approval to bypass the established mission-failure rollback system. Engineer remains responsible for machine repair. Distinct medical supplies and effects should be modular.
+
+#### Engineer — E-01
+![Legion Engineer concept](./F9062E2C-52E5-403F-9BF0-2D0FA6D4F37E.png)
+
+A conventional technical-support derivative of Operator, identifiable by orange utility accents, green optics, gear insignia, tool pouches, coiled cable and engineering backpack. Its primary benefit is restoring allied robotic units and the companion drone. Proposed secondary gameplay includes interacting with eligible fictional facility systems and providing limited equipment resupply. These utilities must respect mission progression and existing equipment rules. It differs from Medic by maintaining machines rather than treating Nova, and from Overseer by supporting friendly technology rather than converting hostile machines. Protective barriers are primarily Bastion's identity; Engineer utility should not erase that distinction.
+
+#### Bastion — defensive support
+![Legion Bastion concept](./EB292324-ACCB-4BDD-B856-E1940422A622.png)
+
+A conventional protection frame with reinforced A-family armor, amber power lighting, blue visor, yellow-trimmed waist panels and a substantial shield-power backpack. Its defining gameplay is protecting Nova and nearby allies using a fictional projected barrier. Candidate game states include mobile protection and a stationary protective field; exact coverage, capacity, recharge and duration remain open. Unlike Bruiser, Bastion is valuable for protecting other units rather than merely possessing high personal durability. The physical shield is a separate prop, matching the gray armor border, dark central panel, yellow stripes and amber lights in the concept. The owner generated the shield and accepted its appearance despite a missing rear handle; add the handle in Blender. Shield effects remain separate game VFX. The concept sheet's B-01 designation overlaps Bruiser and should not be used as a unique implementation ID without reconciliation.
+
+### Black market specialist frames
+
+#### Bruiser — heavy assault (Concept B)
+![Legion Bruiser concept B](./C22C7C83-5ACD-4901-85F6-3B410E46D624.png)
+
+A substantially bulkier specialist with a compact helmet, cyan visor, exposed cyan core, massive shoulders, layered gray and charcoal armor, reinforced limbs and broad feet. Its game identity is heavy frontline presence and high personal durability, trading mobility and utility for sustained combat contribution. Differentiate it from Bastion's ally protection and Revenant's conditional regeneration. The concept's optional modules are visual exploration, not approved additional equipment mechanics. Its proportions require separate animation and collision validation rather than assuming an unchanged Operator rig will fit.
+
+#### Specter — stealth / assassin (Concept C)
+![Legion Specter concept C](./B239D8B6-D646-4F69-94D3-7D0003166491.png)
+
+A lean, predatory specialist with dark angular plating, red sensor accents, swept-back head fins, claw-like articulated hands and distinctive digitigrade legs. Intended for covert gameplay, reconnaissance and fictional stealth elimination mechanics rather than ordinary heavy combat. It should complement Nova's stealth approach without initiating unwanted encounters. Target eligibility, concealment behavior and cinematic actions require game-specific design and visual verification. Distinguish it from Phantom: Specter contributes a covert operative, Phantom supplies deception and concealment. The unusual leg silhouette requires dedicated locomotion and contact checks.
+
+#### Overseer — O-01
+![Legion Overseer concept](./C73BDD0F-ECFA-4A09-B68A-37E37E1DF668.png)
+
+An illegal machine-control specialist. A tall black and gunmetal frame with sharp layered armor, single red circular eye, red-patterned hanging panels and a distinctive illuminated ring apparatus behind its head and shoulders. Its primary gameplay is converting eligible hostile robots into temporary allies; it is not principally a high-damage fighter. Higher-level chain conversion is a candidate capability, letting converted robots propagate the fictional allegiance effect. Temporary converts self-destruct on expiration in accordance with established Tech design. Disruption of eligible fictional systems is secondary. The maximum number of converts, chain depth, duration, eligibility, cleanup and balance remain open. Ordinary Nova robot hacking remains a separate baseline ability. Preserve the ring as a recognizable visual feature; any animated energy effects are separate game VFX.
+
+#### Phantom — P-01
+![Legion Phantom concept](./974C9DBD-C96B-4676-97E2-4471EE3E2C33.png)
+
+An illegal deception specialist recognizable by a violet visor and triangular chest light, angular dark armor, prominent head fins and shimmering purple holographic waist panels. Its proposed gameplay centers on holographic decoys of Nova and allied units, temporary concealment support and fictional sensor confusion. Decoys should create readable alternate targets without becoming extra real combat units. Specter remains the covert operative; Phantom enables misdirection. Holographic duplicates, glitch fragments and translucent panels should be implemented as controllable materials and effects rather than unwanted duplicate geometry in the source mesh. Preserve Nova's approved Active Camouflage appearance and shared concealment rules.
+
+#### Revenant — R-01 (tentative mechanics)
+![Legion Revenant concept](./83BF4C0C-9AA8-4DDA-B7D6-F7DB51C272EA.png)
+
+An experimental illegal endurance frame with exposed skeletal mechanical anatomy, mismatched salvaged armor, green core and canisters, ragged waist panels, cables, claw-like articulated hands and a caged salvage backpack. The owner likes its appearance but expressed uncertainty about its gameplay niche. Retain the model and concept without locking final mechanics. Proposed identity: starts less durable than Bruiser, recovers material from defeated mechanical enemies to repair itself, gains temporary durability, extends deployment through salvage and may reconstruct once if sufficient salvage has been gathered. It is conditionally persistent, not invulnerable. Machine-heavy encounters would favor it; organic-heavy encounters offer less opportunity. Distinguish from Engineer's allied repair, Bruiser's inherent durability and Medic's player recovery. Reconstruction, duration caps, visual changes and salvage accounting remain open.
+
+### Deadeye Protocol — Combat ultimate expansion
+
+Retain the existing cinematic selectable-target activation and temporary post-activation damage enhancement. Owner explicitly confirms the original top standard unlock selects three targets, not four. Preserve the existing design distinction between standard capped enhancement sustain and illegal uncapped sustain. Standard and black market unlock concepts below are the current design direction, with numerical tuning, prices, prerequisites and exact mod slot rules still open.
+
+| Standard unlock | Design benefit |
+| --- | --- |
+| Deadeye I | Select one eligible target. |
+| Deadeye II | Select two eligible targets. |
+| Deadeye III | Select three eligible targets; maximum standard selection count. |
+| Adrenaline | Extend the temporary post-activation damage enhancement. |
+| Overdrive | Enhance Nova's movement and weapon-handling game stats temporarily. |
+| Rapid Recharge | Improve ultimate recovery. |
+
+| Black market modification | Design benefit |
+| --- | --- |
+| Bloodlust | Successful precision eliminations extend the temporary damage bonus without an artificial duration cap; no unlimited magnitude stacking is implied. |
+| Timebreaker | Extend the fictional slow-motion presentation and gameplay window. |
+| Aftershock | Successful Deadeye eliminations trigger a fictional energy-burst game effect affecting nearby enemies. |
+| Second Chance | Conditional additional activation; trigger and limits to be designed. |
+| Overkill | Greater game effectiveness against heavily armored enemy archetypes; protected/boss eligibility remains open. |
+
+Allow owned modifications to be selected aboard Rapscallion as part of ultimate preparation; exact simultaneous compatibility and stacking are not yet approved. Do not displace the three-target progression with the earlier speculative selectable Gunslinger/Executioner configurations. Preserve the existing one-equipped-ultimate rule. Ghost Protocol should receive a comparable depth of future unlocks and black market modifications, but this entry does not establish a new Ghost roster.
+
+### Production and continuity
+
+The roster and Deadeye direction are design records, not claims of finished implementation. Preserve ongoing 017C work and shared editor ownership. Later Legion implementation should use shared data-driven frame definitions, recoverable milestones and distinct model/animation/effect validation. Confirm all Meshy exports and source locations before publishing a completed inventory count. Retain all original concept artwork.
