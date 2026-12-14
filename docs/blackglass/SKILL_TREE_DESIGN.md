@@ -115,3 +115,42 @@ Target normal campaign completion at approximately 1.5–2 fully unlocked trees'
 - **Singularity:** temporary gravity vortex that draws nearby enemies and movable objects toward its center; complements Shockwave's outward crowd-control effect and permits cross-tree combinations. Upgrade concepts: Event Horizon (radius), Gravity Well (duration), Compression (damage while active), Collapse (energy burst on expiration). Replaces the rejected Override equipment proposal; ordinary hacking remains a separate existing system.
 
 All upgrade names and concepts above are the current working roster. Final prerequisite graph, exact node count, numerical tuning, cooldowns, effect limits, animation and VFX requirements remain to be specified. Do not lock the earlier illustrative 54-node count: some equipment branches now contain four proposed upgrades, and Legion frame progression requires separate accounting. Existing ultimate rosters are unchanged. No additional developer assignment or production changes are authorized by this entry.
+
+
+## December 14, 2026 — Reconciled standard skill nodes and black market equipment modifications
+
+Captain approves the expanded roster subject to retaining previously documented abilities. This entry consolidates the preceding equipment and ultimate designs, rather than replacing their baseline mechanics. Standard skill points improve equipment and unlock capabilities; credit-purchased black market modifications add exceptional effects. Preserve earlier named upgrades when their effects are retained.
+
+| Equipment | Four standard upgrade nodes |
+| --- | --- |
+| Thumper | Ammunition capacity; recharge; damage; expanded heavy ordnance selection |
+| Aegis | Reinforced Barrier (durability); Overcharge (regeneration); Bulwark (coverage); movement efficiency |
+| Shockwave | Seismic Expansion (radius); Concussion (damage); Rapid Recovery (cooldown); stagger duration |
+| Active Camouflage | Duration; recharge; movement efficiency; activation cost/energy efficiency (exact resource model open) |
+| Mirage | Projection duration; additional projections; deployment range; recharge |
+| Blink | Range; recharge; additional charge; recovery delay |
+| Aeris | Radar coverage; durability; deployment duration; recharge |
+| Sentinel | Durability; deployment duration; recharge; selectable support configurations |
+| Singularity | Event Horizon (radius); Gravity Well (duration); recharge; gravitational strength |
+
+| Equipment | Credit-purchased black market modifications |
+| --- | --- |
+| Thumper | Overload (energy discharge effect); Bottomless (conditional ammunition restoration) |
+| Aegis | Reversal (previously named Deflection, reflects incoming game damage); Guardian (surrounding protective field) |
+| Shockwave | Aftershock (second pulse); Earthshatter (temporary gravitational disruption) |
+| Active Camouflage | Adaptive Veil (conditional automatic reactivation); Shadow Runner (movement bonus while cloaked) |
+| Mirage | Doppelgänger (animated Nova duplicates); Haunting (multiplying projections) |
+| Blink | Echo (holographic copy); Rewind (return to previous valid position within a limited window) |
+| Aeris | Replication (temporary secondary support drone); Lifeline (emergency health recovery) |
+| Sentinel | Awakening (mobile companion mode); Network (second Sentinel) |
+| Singularity | Compression (damage while active); Collapse (energy burst on expiration) |
+
+Aegis Deflection/Reversal, Shockwave Aftershock, and Singularity Compression and Collapse are relocated from earlier general upgrade proposals into the black market, not removed. Existing baseline functions, visuals, and all nine equipment identities remain intact. Earlier candidate drone remote hacking, automatic robot hacking and expanded fire support are not silently promoted to standard nodes; ordinary hacking remains separate and Legion Overseer retains its machine-control identity. Exact overlap among Mirage, Ghost Poltergeist and Legion Phantom, and among emergency recovery effects, requires balance and compatibility review.
+
+| Ultimate | Standard nodes beyond initial unlock | Black market options (unchanged) |
+| --- | --- | --- |
+| Deadeye | II; III; Adrenaline; Overdrive; Rapid Recharge | Bloodlust; Timebreaker; Aftershock; Second Chance; Overkill |
+| Ghost | II; III; Extended Veil; Phase Shift; Rapid Recharge | Eternal Ghost; Phantom; Spectral Surge; Vanishing Act; Poltergeist |
+| Legion | Second unit; third unit; Medic; Engineer; Bastion; Rapid Recharge | Bruiser; Specter; Overseer; Phantom; Revenant (mechanics tentative) |
+
+Operator is included with the initial Legion unlock, not counted again. Maintain all earlier ultimate mechanics and frame descriptions. Distinct IDs for same-name upgrades across abilities. Counts: Combat 21, Stealth 21, Tech 22 = 64 standard nodes (each tree includes three equipment unlocks, twelve equipment upgrades, and one initial ultimate unlock). Black market: eighteen equipment modifications plus fifteen ultimate modifications/frame options = 33, including tentative Revenant. Total 97 progression and purchase entries, excluding ordinary weapons, attachments and cosmetics. At equal node weights only, the target of 1.5–2 trees is approximately 32–43 nodes; actual skill-point budget depends on final weighted costs. No new prices, mission rewards, prerequisite graph beyond the established early-unlock structure, modification slot counts, or numerical tuning are locked. No production changes authorized.
