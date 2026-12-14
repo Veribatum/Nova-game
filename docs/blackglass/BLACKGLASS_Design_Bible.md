@@ -5827,3 +5827,35 @@ Recorded source filenames requiring visual identification: ophenpop gun.glb; pla
 
 Visually identify existing downloads, assign species/faction and game inventory category, flag duplicates, then confirm remaining gaps. Supporting species need not cover every category. Existing sidearm and primary slots remain unchanged; Thumper remains separate equipment. Preserve the existing workbench foundation: eleven attachments, six three-level upgrade tracks and persistent ownership, as reported December 8. Final weapon counts, balance, prices and mission payouts remain undecided. Proposed visual directions are not new approved artwork or confirmed missing assets.
 
+
+
+## December 14, 2026 — Proposed weapon customization review queue
+
+Captain likes the direction but explicitly wants to review one section at a time. Everything in this entry is proposed, not approved for implementation. Preserve the existing workbench (11 attachments, six three-level upgrade tracks); reconcile its exact definitions before changing them. No prices or balance values set.
+
+### Review 1 — Standard attachments
+Legitimate merchants and Rapscallion workbench: optics (standard sight, holographic sight, scope), species-specific exterior housings, alien energy-cell appearances, lights and digital displays, paint/materials/insignia/skins. Preserve compatibility and existing owned parts.
+
+### Review 2 — Standard weapon upgrades
+Retain six existing three-level tracks; reconcile their exact definitions before adding more. Credit-based individual weapon progression, separate from skill points. Favorite weapons should remain viable throughout the campaign.
+
+### Review 3 — Black market weapon modifications
+Candidate game effects, to be reviewed individually:
+| Name | Proposed visual and gameplay identity |
+| --- | --- |
+| Void Collapse | Miniature purple gravitational anomaly |
+| Stormbringer | Branching blue electrical visual effects |
+| Absolute Zero | Crystalline ice effects and temporary frozen NPC states |
+| Phantom Echo | Holographic anomalies interacting with NPC perception |
+| Chronos | Gold/orange temporal distortion and localized slow-motion effects |
+| Glitch | Digital anomaly temporarily changing eligible robotic NPC behavior |
+| Reclamation | Green energy effect associated with Nova health recovery |
+| Aether Guard | Temporary geometric protective energy barriers |
+
+### Review 4 — Exotic weapons
+Unique named items with individual appearance, history and signature ability, distinct from ordinary modified weapons. Candidate acquisition through exploration, significant optional quests, faction stories and rare merchants. Specific roster deferred.
+
+### Review 5 — Acquisition and compatibility
+Standard weapons: merchants and missions. Attachments: legitimate merchants. Upgrades: credits and workbench. Illegal modifications: black market. Exotics: exploration, quests and rare merchants. Cosmetic finishes: shops, exploration and rewards. Potential equipment/ultimate synergies, modification slots, compatibility and stacking remain open.
+
+Review these five sections separately with the Captain before locking decisions. No production authorization.
