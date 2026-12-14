@@ -5513,7 +5513,7 @@ Retain the existing cinematic selectable-target activation and temporary post-ac
 | Second Chance | Conditional additional activation; trigger and limits to be designed. |
 | Overkill | Greater game effectiveness against heavily armored enemy archetypes; protected/boss eligibility remains open. |
 
-Allow owned modifications to be selected aboard Rapscallion as part of ultimate preparation; exact simultaneous compatibility and stacking are not yet approved. Do not displace the three-target progression with the earlier speculative selectable Gunslinger/Executioner configurations. Preserve the existing one-equipped-ultimate rule. Ghost Protocol should receive a comparable depth of future unlocks and black market modifications, but this entry does not establish a new Ghost roster.
+Allow owned modifications to be selected aboard Rapscallion as part of ultimate preparation; exact simultaneous compatibility and stacking are not yet approved. Do not displace the three-target progression with the earlier speculative selectable Gunslinger/Executioner configurations. Preserve the existing one-equipped-ultimate rule. Ghost Protocol's comparable progression and black market roster is now established in the December 14 Ghost expansion entry below.
 
 ### Production and continuity
 
@@ -5557,7 +5557,7 @@ Adult human woman with dark hair and vivid purple streaks, an asymmetrical under
 The concept establishes a cunning, charismatic and opportunistic independent merchant who values profit and personal autonomy rather than unconditional faction loyalty. Her recurring presence should make black-market visits memorable. Her name, personal history, specific loyalties, voice and relationship with Nova remain open. Possible Whisper Network association is not confirmed membership.
 
 ### Gameplay function
-A recurring vendor in the revisitable city hub, specializing in illegal ultimate modifications, restricted equipment, rare technology and experimental gear. Candidate stock includes the five black market Legion frames (Bruiser, Specter, Overseer, Phantom and tentatively Revenant), Deadeye modifications (Bloodlust, Timebreaker, Aftershock, Second Chance and Overkill), and future Ghost Protocol modifications once designed. The established paid skill-respec service may also be available through this market, with precise vendor assignment open. Purchases and Rapscallion loadout selection remain distinct actions. Prices, unlock prerequisites, reputation restrictions and exact inventory are undecided.
+A recurring vendor in the revisitable city hub, specializing in illegal ultimate modifications, restricted equipment, rare technology and experimental gear. Candidate stock includes the five black market Legion frames (Bruiser, Specter, Overseer, Phantom and tentatively Revenant), Deadeye modifications (Bloodlust, Timebreaker, Aftershock, Second Chance and Overkill), and Ghost Protocol modifications (Eternal Ghost, Phantom, Spectral Surge, Vanishing Act and Poltergeist). The established paid skill-respec service may also be available through this market, with precise vendor assignment open. Purchases and Rapscallion loadout selection remain distinct actions. Prices, unlock prerequisites, reputation restrictions and exact inventory are undecided.
 
 ### Production
 Use the single front-facing T-pose as the modeling input, not the multi-view character board. Preserve original source artwork and record Meshy export location, licensing, rig and validation separately. Model generation and rig completion have not been confirmed for this character. No construction assignment or production integration authorized by this entry.
@@ -5678,3 +5678,45 @@ Her greatest weakness is pride in what she built. She struggles to abandon machi
 ### Production
 
 Use the approved single front-facing T-pose for Meshy, not the multi-view concept sheet. Preserve compact Grinthrel proportions and validate coat deformation, cybernetic limb details and rig independently. Meshy generation, export and game integration are not confirmed. No production installation authorized. At concept approval the stated Meshy balance was 31 credits; actual expenditure for this character is not confirmed.
+
+
+## December 14, 2026 — Ghost Protocol expansion and unified ultimate continuity
+
+Captain approved the following Ghost Protocol design direction. This expands the existing stealth ultimate and supersedes conflicting earlier proposals, including uncapped sustain at baseline. These are approved design concepts, not a claim of implementation or final numerical balance.
+
+### Ghost Protocol — Stealth ultimate
+
+Retain the short-range fictional teleport, cinematic selected-target takedown and enhanced camouflage following successful activation. Subsequent successful stealth takedowns extend or refresh enhanced camouflage, initially subject to a finite cap. Eternal Ghost removes that cap; it does not provide passive permanent invisibility. Preserve the existing approved ordinary Active Camouflage appearance. The December 9 isolated prototype remains a recoverable milestone, with production integration pending.
+
+| Standard unlock | Design benefit |
+| --- | --- |
+| Ghost I | Teleport to one eligible selected target for a cinematic takedown. |
+| Ghost II | Chain between two eligible selected targets. |
+| Ghost III | Chain between three eligible selected targets; maximum standard selection count. |
+| Extended Veil | Increase enhanced camouflage duration following activation. |
+| Phase Shift | Increase fictional teleport range. |
+| Rapid Recharge | Improve ultimate recovery. |
+
+| Black market modification | Design benefit |
+| --- | --- |
+| Eternal Ghost | Remove the duration-extension cap on enhanced camouflage, rewarding successive successful stealth takedowns. |
+| Phantom | Allow Nova to phase through designated environmental barriers while the ultimate is active. |
+| Spectral Surge | Increase movement speed during enhanced camouflage. |
+| Vanishing Act | Automatically trigger a brief emergency cloak when Nova receives otherwise fatal damage, subject to a cooldown. |
+| Poltergeist | Create temporary holographic duplicates of Nova that distract enemy NPCs. |
+
+Phantom is a Ghost modification, distinct from the Legion Phantom robotic frame. Barrier eligibility must be authored and respect mission progression, collision, save/load and protected areas. Vanishing Act's exact survival interaction, trigger, cooldown and failure handling must be resolved before production integration; it does not silently supersede the established mission-failure rules. Poltergeist duplicates are fictional decoys, not additional player characters. Exact ranges, durations, cap, target eligibility, cloak-break behavior, prices, prerequisites and modification compatibility remain open. Do not assume the isolated prototype's provisional numbers are final.
+
+### Unified ultimate roster — current design authority
+
+| Specialization | Ultimate | Standard progression | Standard additional unlocks | Black market options |
+| --- | --- | --- | --- | --- |
+| Combat | Deadeye Protocol | Deadeye I / II / III: one, two, three selectable targets | Adrenaline; Overdrive; Rapid Recharge | Bloodlust; Timebreaker; Aftershock; Second Chance; Overkill |
+| Stealth | Ghost Protocol | Ghost I / II / III: one, two, three selectable targets | Extended Veil; Phase Shift; Rapid Recharge | Eternal Ghost; Phantom; Spectral Surge; Vanishing Act; Poltergeist |
+| Tech | Legion Protocol | One, two, three simultaneous summoned units | Operator (A-01); Medic (A-01M); Engineer (E-01); Bastion | Bruiser; Specter; Overseer (O-01); Phantom (P-01); Revenant (R-01, mechanics tentative) |
+
+Deadeye retains cinematic activation and temporary damage enhancement, with capped standard precision-kill sustain and uncapped duration sustain through Bloodlust; no unlimited damage magnitude stacking is implied. Legion retains cinematic arrival, Follow / Engage / Defend Position commands and individually selectable owned frames aboard Rapscallion. Ordinary robot hacking remains separate from Legion. Overseer provides the machine-conversion specialist direction, with chain conversion details still open. Detailed frame identities and artwork remain in the December 14 Legion roster entry above. All three ultimates retain the one-equipped-ultimate rule; exact modification slot rules and compatibility remain undecided.
+
+### Production handoff and asset status
+
+Assignment 017D production animation integration was reported complete; Riggs is assigned Rapscallion construction (018). Skippy is queued for ultimate development once Riggs releases the shared Godot editor. Captain explicitly confirms the Legion models have not been downloaded. Do not describe them as locally available or production-ready. Existing placeholder assets may be used for separable functional development pending final asset delivery, if authorized in the subsequent assignment. No production ultimate implementation is authorized by this design update alone.
