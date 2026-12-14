@@ -5467,12 +5467,12 @@ A conventional protection frame with reinforced A-family armor, amber power ligh
 
 ### Black market specialist frames
 
-#### Bruiser — heavy assault (Concept B)
+#### Bruiser — archived heavy assault concept (Concept B; not in active roster)
 ![Legion Bruiser concept B](./C22C7C83-5ACD-4901-85F6-3B410E46D624.png)
 
 A substantially bulkier specialist with a compact helmet, cyan visor, exposed cyan core, massive shoulders, layered gray and charcoal armor, reinforced limbs and broad feet. Its game identity is heavy frontline presence and high personal durability, trading mobility and utility for sustained combat contribution. Differentiate it from Bastion's ally protection and Revenant's conditional regeneration. The concept's optional modules are visual exploration, not approved additional equipment mechanics. Its proportions require separate animation and collision validation rather than assuming an unchanged Operator rig will fit.
 
-#### Specter — stealth / assassin (Concept C)
+#### Wraith — stealth / assassin (Concept C; formerly Specter)
 ![Legion Specter concept C](./B239D8B6-D646-4F69-94D3-7D0003166491.png)
 
 A lean, predatory specialist with dark angular plating, red sensor accents, swept-back head fins, claw-like articulated hands and distinctive digitigrade legs. Intended for covert gameplay, reconnaissance and fictional stealth elimination mechanics rather than ordinary heavy combat. It should complement Nova's stealth approach without initiating unwanted encounters. Target eligibility, concealment behavior and cinematic actions require game-specific design and visual verification. Distinguish it from Phantom: Specter contributes a covert operative, Phantom supplies deception and concealment. The unusual leg silhouette requires dedicated locomotion and contact checks.
@@ -5557,7 +5557,7 @@ Adult human woman with dark hair and vivid purple streaks, an asymmetrical under
 The concept establishes a cunning, charismatic and opportunistic independent merchant who values profit and personal autonomy rather than unconditional faction loyalty. Her recurring presence should make black-market visits memorable. Her name, personal history, specific loyalties, voice and relationship with Nova remain open. Possible Whisper Network association is not confirmed membership.
 
 ### Gameplay function
-A recurring vendor in the revisitable city hub, specializing in illegal ultimate modifications, restricted equipment, rare technology and experimental gear. Candidate stock includes the five black market Legion frames (Bruiser, Specter, Overseer, Phantom and tentatively Revenant), Deadeye modifications (Bloodlust, Timebreaker, Aftershock, Second Chance and Overkill), and Ghost Protocol modifications (Eternal Ghost, Phantom, Spectral Surge, Vanishing Act and Poltergeist). The established paid skill-respec service may also be available through this market, with precise vendor assignment open. Purchases and Rapscallion loadout selection remain distinct actions. Prices, unlock prerequisites, reputation restrictions and exact inventory are undecided.
+A recurring vendor in the revisitable city hub, specializing in illegal ultimate modifications, restricted equipment, rare technology and experimental gear. Candidate stock includes the four active black market Legion frames (Wraith, Overseer, Phantom and tentatively Revenant), Deadeye modifications (Bloodlust, Timebreaker, Aftershock, Second Chance and Overkill), and Ghost Protocol modifications (Eternal Ghost, Phantom, Spectral Surge, Vanishing Act and Poltergeist). The established paid skill-respec service may also be available through this market, with precise vendor assignment open. Purchases and Rapscallion loadout selection remain distinct actions. Prices, unlock prerequisites, reputation restrictions and exact inventory are undecided.
 
 ### Production
 Use the single front-facing T-pose as the modeling input, not the multi-view character board. Preserve original source artwork and record Meshy export location, licensing, rig and validation separately. Model generation and rig completion have not been confirmed for this character. No construction assignment or production integration authorized by this entry.
@@ -5713,7 +5713,7 @@ Phantom is a Ghost modification, distinct from the Legion Phantom robotic frame.
 | --- | --- | --- | --- | --- |
 | Combat | Deadeye Protocol | Deadeye I / II / III: one, two, three selectable targets | Adrenaline; Overdrive; Rapid Recharge | Bloodlust; Timebreaker; Aftershock; Second Chance; Overkill |
 | Stealth | Ghost Protocol | Ghost I / II / III: one, two, three selectable targets | Extended Veil; Phase Shift; Rapid Recharge | Eternal Ghost; Phantom; Spectral Surge; Vanishing Act; Poltergeist |
-| Tech | Legion Protocol | One, two, three simultaneous summoned units | Operator (A-01); Medic (A-01M); Engineer (E-01); Bastion | Bruiser; Specter; Overseer (O-01); Phantom (P-01); Revenant (R-01, mechanics tentative) |
+| Tech | Legion Protocol | One, two, three simultaneous summoned units | Operator (A-01); Medic (A-01M); Engineer (E-01); Bastion | Wraith; Overseer (O-01); Phantom (P-01); Revenant (R-01, mechanics tentative) |
 
 Deadeye retains cinematic activation and temporary damage enhancement, with capped standard precision-kill sustain and uncapped duration sustain through Bloodlust; no unlimited damage magnitude stacking is implied. Legion retains cinematic arrival, Follow / Engage / Defend Position commands and individually selectable owned frames aboard Rapscallion. Ordinary robot hacking remains separate from Legion. Overseer provides the machine-conversion specialist direction, with chain conversion details still open. Detailed frame identities and artwork remain in the December 14 Legion roster entry above. All three ultimates retain the one-equipped-ultimate rule; exact modification slot rules and compatibility remain undecided.
 
@@ -5890,3 +5890,25 @@ Keep through-wall enemy detection primarily associated with Aeris, preserving it
 ### Review boundaries
 
 Retain eleven existing attachment definitions and six three-level standard upgrade tracks pending exact reconciliation. Specialized ammunition and Infiltrator Package belong to ordinary customization, not the exceptional black market roster. Previously proposed signature and universal black market weapon modifications remain in the separate review queue; they are not automatically approved by this entry. No prices, payouts, new production changes or developer assignment authorized.
+
+
+## December 14, 2026 — Legion source downloads and roster revision
+
+Captain confirms eight Legion GLB models downloaded into the new Legion folder in the main source asset area. Finder screenshot shows these exact filenames:
+
+| Frame | Downloaded filename | Classification |
+| --- | --- | --- |
+| Operator | Legion A.glb | Standard |
+| Bastion | Legion Bastion.glb | Standard |
+| Engineer | Legion engineer.glb | Standard |
+| Medic | Legion Medic.glb | Standard |
+| Overseer | Legion Overseer.glb | Black market |
+| Phantom | Legion Phantom.glb | Black market |
+| Revenant | Legion Revenant.glb | Black market; mechanics deferred |
+| Wraith | Legion Wraith.glb | Black market; formerly Specter / Concept C |
+
+Captain adopts Wraith as the name for Concept C. Distinguish Wraith's covert operative role from Phantom's holographic deception and allied concealment. Captain confirms the bulky Bruiser (Concept B) was never made and elects to proceed without it. Archive its concept artwork and historical design; remove it from the active roster and planned purchases. Active Legion roster: four standard and four black market frames. Standard skill nodes remain 64; black market options decrease from 33 to 32 including tentative Revenant; combined entries 96. Earlier nine-frame generation/download statements and counts are superseded.
+
+Recommended source location from earlier discussion: /Volumes/BLACKGLASS/Nova Game/assets/models/Legion/ . Captain confirms a Legion folder in the main asset area, but the screenshot does not establish its absolute path. Exact location to confirm at handoff. Separate Bastion shield download is not established by this screenshot. Rig, mesh, texture and animation validation remain pending; do not equate downloaded GLB with production readiness.
+
+Captain is downloading an upgraded Vesper model, Major Bunny and other crew assets into a new Crew folder in the same source asset area, and syndicate leaders into a new Syndicate folder. These are in-progress owner plans, not confirmed downloads. Preserve prior approved Vesper assets. Await filenames/photos before recording completion. Riggs continues 018A; no shared Godot reassignment authorized.
