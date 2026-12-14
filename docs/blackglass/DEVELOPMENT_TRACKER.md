@@ -463,3 +463,25 @@ Captain verified replacement HQ is standard Chat. Previous handoff superseded: R
 
 ## Dec 14 — Meshy character production milestone
 Captain confirms Major Bunny and all nine Legion frames (Operator, Medic, Engineer, Bastion, Bruiser, Specter, Overseer, Phantom, Revenant) generated and initially rigged in Meshy. Separate Bastion shield generated; rear handle absent, appearance accepted. Candidate solution is a Blender forearm attachment or added handle; no regeneration needed. Legion downloads pending. Local export paths, rig/deformation quality, licensing records and Godot integration remain unverified. Revenant mechanics remain tentative. Meshy balance is now 91 credits (190 spent since earlier 281-credit snapshot); Pro membership ends Dec 22 per earlier owner screenshot. Design Bible contains all nine Legion concept sheets, ten Ophenpop reference images and two Major Bunny references. No production installation or developer reassignment authorized.
+
+
+## December 14, 2026 — Legion source downloads and roster revision
+
+Captain confirms eight Legion GLB models downloaded into the new Legion folder in the main source asset area. Finder screenshot shows these exact filenames:
+
+| Frame | Downloaded filename | Classification |
+| --- | --- | --- |
+| Operator | Legion A.glb | Standard |
+| Bastion | Legion Bastion.glb | Standard |
+| Engineer | Legion engineer.glb | Standard |
+| Medic | Legion Medic.glb | Standard |
+| Overseer | Legion Overseer.glb | Black market |
+| Phantom | Legion Phantom.glb | Black market |
+| Revenant | Legion Revenant.glb | Black market; mechanics deferred |
+| Wraith | Legion Wraith.glb | Black market; formerly Specter / Concept C |
+
+Captain adopts Wraith as the name for Concept C. Distinguish Wraith's covert operative role from Phantom's holographic deception and allied concealment. Captain confirms the bulky Bruiser (Concept B) was never made and elects to proceed without it. Archive its concept artwork and historical design; remove it from the active roster and planned purchases. Active Legion roster: four standard and four black market frames. Standard skill nodes remain 64; black market options decrease from 33 to 32 including tentative Revenant; combined entries 96. Earlier nine-frame generation/download statements and counts are superseded.
+
+Recommended source location from earlier discussion: /Volumes/BLACKGLASS/Nova Game/assets/models/Legion/ . Captain confirms a Legion folder in the main asset area, but the screenshot does not establish its absolute path. Exact location to confirm at handoff. Separate Bastion shield download is not established by this screenshot. Rig, mesh, texture and animation validation remain pending; do not equate downloaded GLB with production readiness.
+
+Captain is downloading an upgraded Vesper model, Major Bunny and other crew assets into a new Crew folder in the same source asset area, and syndicate leaders into a new Syndicate folder. These are in-progress owner plans, not confirmed downloads. Preserve prior approved Vesper assets. Await filenames/photos before recording completion. Riggs continues 018A; no shared Godot reassignment authorized.
