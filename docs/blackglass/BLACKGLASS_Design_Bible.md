@@ -5797,3 +5797,33 @@ Aegis Deflection/Reversal, Shockwave Aftershock, and Singularity Compression and
 | Legion | Second unit; third unit; Medic; Engineer; Bastion; Rapid Recharge | Bruiser; Specter; Overseer; Phantom; Revenant (mechanics tentative) |
 
 Operator is included with the initial Legion unlock, not counted again. Maintain all earlier ultimate mechanics and frame descriptions. Distinct IDs for same-name upgrades across abilities. Counts: Combat 21, Stealth 21, Tech 22 = 64 standard nodes (each tree includes three equipment unlocks, twelve equipment upgrades, and one initial ultimate unlock). Black market: eighteen equipment modifications plus fifteen ultimate modifications/frame options = 33, including tentative Revenant. Total 97 progression and purchase entries, excluding ordinary weapons, attachments and cosmetics. At equal node weights only, the target of 1.5–2 trees is approximately 32–43 nodes; actual skill-point budget depends on final weighted costs. No new prices, mission rewards, prerequisite graph beyond the established early-unlock structure, modification slot counts, or numerical tuning are locked. No production changes authorized.
+
+
+## December 14, 2026 — Weapons planning and Meshy acquisition review
+
+Captain directs deliberate asset reconciliation before the reported December 22 end of unlimited Meshy Community downloads. Use existing models first; do not assume candidate gaps are confirmed. This is a planning snapshot, not a current drive audit.
+
+| Species / faction | Recorded foundation | Proposed visual direction | Review priority |
+| --- | --- | --- | --- |
+| Human | Pistol, revolver, SMG, rifle, shotgun, sniper; six red variants reported functional | Practical modular military sci-fi | No additional generic models needed before audit |
+| Kharuun | Dedicated rifle and heavy rifle models | Rugged bone-armored alien silhouettes | Review sidearm, shotgun and precision concept gaps |
+| Vyraen | Signal rifle and pistol generations; untextured SMG | Pale ceramic, graphite, cyan accents | Review precision concept gap and existing downloads |
+| Velari | Heavy plasma projector and untextured plasma SMG; carbine concept | Sealed violet plasma containment styling | Identify existing carbine and sidearm candidates |
+| Ophenpop | Fully textured rounded defensive blaster generation | Creamy apricot, lavender, rose gold, teal emitter; playful rounded shapes | Preserve existing design; optional additional concept later |
+| Keshar | Salvage and community candidates | Reclaimed mixed-origin industrial technology | Sort existing models; no mandatory bespoke family |
+| Grinthrel | Community candidates | Eccentric, modified industrial styling | Sort existing models before acquisition |
+| V’Zari | No dedicated models confirmed | Refined decorative metalwork, premium alien styling | Review sidearm and primary concept candidates |
+| Pirates and criminal factions | Cobbled community candidates | Worn mismatched customized equipment | Sort existing models before acquisition |
+
+Recorded source filenames requiring visual identification: ophenpop gun.glb; plasma storm.glb; blue energy gun.glb; Meshy_AI_Aurora_Lance_0928012243_texture.glb; Meshy_AI_Voidlance_0928012152_texture.glb. Consult BLACKGLASS_Asset_Map_2026-09-28.txt for provenance and older source paths. Preserve the previously approved Ophenpop reference; rejected military green concept is not the selected design.
+
+### Existing visual references
+
+![Captain-classified Kharuun weapons reference](./CB309F48-A362-4435-A3AD-DBCDC9D57516.png)
+
+![Captain-classified Kharuun weapons reference](./D50646FB-5EC1-482B-8340-C0FC74C509D8.png)
+
+### Review workflow
+
+Visually identify existing downloads, assign species/faction and game inventory category, flag duplicates, then confirm remaining gaps. Supporting species need not cover every category. Existing sidearm and primary slots remain unchanged; Thumper remains separate equipment. Preserve the existing workbench foundation: eleven attachments, six three-level upgrade tracks and persistent ownership, as reported December 8. Final weapon counts, balance, prices and mission payouts remain undecided. Proposed visual directions are not new approved artwork or confirmed missing assets.
+
