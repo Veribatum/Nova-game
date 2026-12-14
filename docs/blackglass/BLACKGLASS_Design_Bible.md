@@ -5561,3 +5561,65 @@ A recurring vendor in the revisitable city hub, specializing in illegal ultimate
 
 ### Production
 Use the single front-facing T-pose as the modeling input, not the multi-view character board. Preserve original source artwork and record Meshy export location, licensing, rig and validation separately. Model generation and rig completion have not been confirmed for this character. No construction assignment or production integration authorized by this entry.
+
+## December 14, 2026 — Captain Va'rek Drax: The Brass Corsair
+
+**Species:** Velari. **Affiliation:** Void Corsairs. **Occupation:** Independent pirate captain, salvager and recurring underworld contact.
+
+The Captain approved the character concept and corrected single front-facing T-pose. Preserve the established short Velari stature; short in stature, enormous in presence. The approved visual identity is a modified enclosed containment suit with a transparent rounded helmet displaying purple luminous energy, matching illuminated chest chamber, weathered brass and gunmetal armor, hoses, rugged boots, burgundy coat and gold trim, belts and utility pouches. Do not replace the containment suit with an exposed humanoid alien face. The earlier incorrect T-pose variants are rejected. The concept's insignia is a visual proposal, not a finalized faction-wide emblem.
+
+![Captain Va'rek Drax — approved concept sheet](./85DDF393-DE08-406B-ABAE-6285CE12758B.png)
+
+![Captain Va'rek Drax — approved single front-facing T-pose](./2DB6DBEF-E75C-44BE-9021-2224C2B50074.png)
+
+### Personality and narrative role
+
+A seasoned Velari pirate captain with a reputation for audacious heists, unconventional deals and fierce loyalty to his crew. Charming, sarcastic and remarkably difficult to intimidate. He considers piracy an exercise in freedom rather than cruelty. He honors his agreements but thoroughly enjoys exploiting their wording. His defining values are independence, freedom and loyalty. He can be a recurring pirate personality, salvage-contract contact and independent frontier associate; his exact history with Nova remains open. He commands his own crew, not necessarily the entire decentralized Void Corsairs association.
+
+### Signature dialogue
+
+> “You call it stolen merchandise. I call it a creative redistribution of ownership.”
+
+### Production
+
+Use only the approved single front-facing T-pose as the modeling reference. Preserve short Velari proportions in the final model; validate containment materials, coat deformation and rig independently. Meshy completion, export and game integration have not been confirmed. No production installation authorized.
+
+## December 14, 2026 — Lord Kael'Zareth: The Obsidian Prince
+
+**Species:** V’Zari. **Gender:** Male. **Affiliation:** Obsidian Syndicate. **Occupation:** Syndicate leader, wealthy industrialist and political power broker. **Alignment:** Calculating, sophisticated, morally ambiguous.
+
+The Captain approved the character concept and single front-facing T-pose. Preserve the tall athletic V’Zari anatomy, purple-blue patterned scaled skin, swept-back cranial plates and flexible crown tendrils with gold bands, amber eyes, clawed hands and feet, and long muscular articulated tail. His refined black and charcoal tailoring, purple brocade, gold edging, jewelry and high collar distinguish him from ordinary V’Zari civilians. The concept's emblem is not yet a finalized faction-wide symbol.
+
+![Lord Kael'Zareth — approved concept sheet](./02ABC594-765C-4B13-B887-495DB85E6EF4.png)
+
+![Lord Kael'Zareth — approved single front-facing T-pose](./34C6C15A-17E2-4DE5-AA29-EB994FB88883.png)
+
+### Personality
+
+Kael'Zareth is exceptionally intelligent, impeccably mannered and ruthlessly ambitious. He rarely raises his voice and considers uncontrolled anger a sign of intellectual weakness. He appreciates fine art, expensive liquor, intellectual conversation and individuals who demonstrate exceptional competence. He possesses a subtle, aristocratic sense of humor. Unlike Captain Va'rek Drax, who values freedom and loyalty, Kael'Zareth values influence, order and obligation.
+
+### Relationship with Nova
+
+He regards Nova as a fascinating independent operative whose talents could prove extremely valuable. He respects her independence, even when it frustrates his ambitions. He could become a powerful ally or a dangerous adversary depending on the player's decisions.
+
+### Gameplay role
+
+- High-profile espionage contracts.
+- Exclusive social events and restricted locations.
+- Rare technology and luxury merchandise.
+- Political intrigue and corporate rivalries.
+- Reputation-dependent opportunities.
+
+### Signature dialogue
+
+> “Power, my dear Nova, is not measured by how many people fear you. It is measured by how many people believe they need you.”
+
+> “I am not a criminal. I am a businessman operating in markets whose governments lack imagination.”
+
+### Character flaws and narrative identity
+
+Pride, an obsessive need for control and a tendency to underestimate genuine selflessness. He struggles to understand people whose loyalty cannot be purchased. A distinguished gentleman with the temperament of a chess grandmaster; someone players genuinely enjoy interacting with, even when they know better than to trust him. His specific House affiliation and political history remain open.
+
+### Production
+
+Use the approved single front-facing T-pose for modeling. Validate tail articulation, crest and coat deformation separately from the ordinary humanoid rig. Meshy completion, export and game integration have not been confirmed. No production installation authorized.
