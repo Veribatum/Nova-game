@@ -412,3 +412,8 @@ Drive check at /Volumes/BLACKGLASS/Asset library/Audio found 75 extracted part f
 Captain confirms every intended Sonniss archive has been downloaded and the last is extracting. This supersedes the preceding in-progress snapshot; refresh the extracted file and part counts after it finishes, then catalog, deduplicate, and map sound candidates to levels and uses. Preserve bundled license and source files.
 
 Standing acquisition direction: HQ should watch for legitimate free asset collections with terms that allow use in a commercial BLACKGLASS release. Prioritize meaningful coverage gaps across audio, environments, props, creatures, VFX and related production needs. Record source, license, attribution and any format or redistribution restrictions alongside candidates. Bring worthwhile finds to the Captain as opportunities arise.
+
+
+## Sonniss extraction complete and cataloged
+
+Captain confirmed final extraction. HQ checked /Volumes/BLACKGLASS/Asset library/Audio and cataloged 7,491 audio files totaling 257,231,501,063 bytes across 78 part folders. The previously incomplete undated collection now has all five parts. Byte-level hashing confirmed 21 redundant copies (335,503,074 bytes); none were removed. The catalog includes available WAV header metadata for 7,200 files and an index to 78 license-named files. The initial shortlist contains 64 use assignments across Level One, Level Two, Rapscallion, stealth/movement, robotics/tech, UI, weapons/impacts and music/textures. This pass used filenames and pack names; audition, decoding/integrity and individual license review are separate from cataloging. Keep source audio outside the playable project. Next pass: audition the shortlist and validate coverage before importing selected sounds.
