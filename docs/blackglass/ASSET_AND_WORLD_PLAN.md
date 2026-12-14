@@ -94,3 +94,21 @@ Photos establish library presence and thumbnail appearance, not complete geometr
 
 ## Dec 9 — Owner city and mission design revision
 Permanent connected city hub unlocks after Mission Three; not necessarily orbital. Include legitimate and illegal commerce, bars, intelligence brokers, factions, cosmetic Rapscallion decorations, and side-contract contacts; minimize compulsory loading doors and tram transfers. Existing freeport asset mix remains a candidate, not a finalized location. Luxury star cruiser espionage mission explicitly desired; Mission Three placement remains undecided. Prioritize distinct social/civilian exploration and varied mission objectives. Returning contracts should reuse prior environments with outcome-sensitive variants rather than reset identical levels. Reserve space and modular expansion for gangs, vendors, news displays and evolving NPC activity. See Design Bible December 9 reactive campaign revision for details. Asset conversion priorities remain proposals until city visual direction and Mission Three are decided.
+
+
+## Supporting creatures and wildlife — Captain direction
+
+Use owned creature packs selectively across BLACKGLASS as local wildlife, supporting cast, and encounter stand-ins. The roles below are candidates. Names, species, factions and mission placement remain open. Track ownership, conversion and Godot QA in FAB_INVENTORY.csv.
+
+| Asset | Candidate use |
+|---|---|
+| Spiders | Nesting wildlife in caves or abandoned utility spaces; visible webbing or egg clusters can cue a detour before an encounter. |
+| Giant Worm Pack PBR | Burrowing wildlife on a mining or desert route; surface disturbances can signal a crossing hazard. The converted rig has isolated Godot checks. |
+| Scorpion | Territorial wildlife on rocky desert routes; an optional encounter around shelter or salvage. |
+| Bone Dragon | Rare distant flyover or a skeleton landmark where its silhouette fits the biome; consider a full encounter only if a mission earns it. |
+| Goblins | Supporting salvage crews, dockworkers or settlement locals; use as stand-ins for body scale and animation during prototyping. |
+| Fish Man | Supporting waterfront or flooded-outpost locals such as divers, mechanics or traders; friendly, neutral or hostile roles can follow the scene. |
+| Mushroom Monster Pack PBR | Cave or forest wildlife; clusters can serve as passive ambient life or react when approached. |
+| Plant Monster Pack | Territorial flora in overgrown ruins or a research enclosure; reserve active encounters for spaces where players can read the threat. |
+
+The Captain approves exploring these roles. Specific placements and production implementations remain design decisions.
