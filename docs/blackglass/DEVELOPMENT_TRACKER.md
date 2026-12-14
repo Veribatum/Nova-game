@@ -431,3 +431,8 @@ Prepared 017C for fresh Riggs continuation: preserve 017B, reproduce and diagnos
 ## December 14 — 017C investigation and workspace blocker
 
 Replacement Riggs reports offline inspection found all three rifle jumps enter pistol animation states while procedural weapon positioning disengages. Treat this as a strong lead pending runtime reproduction. Reload prioritizes procedural handling; the active correction branch remains unverified. Eight frames and telemetry were packaged as BLACKGLASS_017C_Investigation.zip. Neither defect has been corrected. The replacement's Linux session lacks the BLACKGLASS mount and 62 referenced resources. HQ independently confirmed the Mac holds the full Godot project root, established direct MCP client, 017C continuity and both starting checkpoints. Resume in a Mac-connected BLACKGLASS Work session with Riggs as sole Godot operator. Carry the offline investigation forward; capture the 017B runtime baseline before changes. Production remains untouched per Riggs report.
+
+
+## December 14 — 017C resumed on Mac; shared editor assigned
+
+Riggs reports Darwin, readable BLACKGLASS volume and project.godot, and a responding direct Godot MCP connection. Riggs recovered the offline investigation, prepared isolated working files and updated continuity. HQ assigns Riggs sole shared Godot editor use for 017C and keeps Skippy queued until release. Proceed with live 017B baseline reproduction, then isolated 017C corrections and verification. At assignment, Riggs reported no animation edits or production changes. Production installation remains Captain approval only.
