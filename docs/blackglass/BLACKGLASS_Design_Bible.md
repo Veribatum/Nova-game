@@ -5623,3 +5623,58 @@ Pride, an obsessive need for control and a tendency to underestimate genuine sel
 ### Production
 
 Use the approved single front-facing T-pose for modeling. Validate tail articulation, crest and coat deformation separately from the ordinary humanoid rig. Meshy completion, export and game integration have not been confirmed. No production installation authorized.
+
+
+## December 14, 2026 — Vekka “Rivet” Dral: The Iron Matriarch
+
+**Species:** Grinthrel. **Gender:** Female. **Height:** 4'3". **Affiliation:** Iron Jackals. **Occupation:** Syndicate leader and industrial warlord. **Alignment:** Pragmatic, self-serving. **Specialization:** Industrial manufacturing, cybernetics, salvage and black-market technology.
+
+The Captain approved concept V3, the single front-facing T-pose and the biography. Preserve her compact Grinthrel anatomy, olive-green skin, pointed ears, crimson braids, gold piercings, facial markings, cybernetic augmentations and customized black-and-orange armored coat. The jackal imagery is organizational symbolism, not her species. The Iron Jackals' forces are multispecies, including Grinthrel, Keshar and heavily augmented or hybridized enforcers; Vekka herself is Grinthrel. The rejected jackal-headed leader is not her character design. Do not infer a new canonical hybrid biology from concept artwork.
+
+![Vekka Dral — approved V3 concept sheet](./6CE76221-CC43-4AE6-9E6A-D1C20F54E7EB.png)
+
+![Vekka Dral — approved single front-facing T-pose](./7E6A3329-44FD-48B5-A0AD-AAF3B2BA80B0.png)
+
+### Background
+
+Born into poverty among industrial salvage communities, Vekka learned early that everything—and everyone—had value if you knew what to do with them. Beginning as a salvage mechanic, she established a reputation for restoring machinery others considered worthless. Her business expanded into illicit manufacturing, cybernetic augmentation and black-market technology. Through intelligence, ruthless negotiation and engineering expertise, she transformed independent scrapyard crews into the Iron Jackals. Unlike many crime lords, Vekka takes immense personal pride in the empire she built with her own hands.
+
+### Personality
+
+Fiercely independent, intelligent, charismatic, sarcastic and unapologetically vulgar. She respects competence more than social standing, rewards loyalty generously and despises betrayal. She enjoys expensive liquor, cigars and mechanical experimentation, and takes particular pleasure in being underestimated because of her stature. She rarely needs to raise her voice; her reputation speaks for her.
+
+### Leadership philosophy
+
+Vekka believes wealth without the ability to create something is meaningless. She considers the Iron Jackals an industrial empire first and a criminal organization second. Skilled employees can rise regardless of species, origins or previous affiliations. Her ultimate loyalty belongs to herself and her empire. Unlike the polished aristocracy of the Obsidian Syndicate, she deliberately displays the scars and industrial craftsmanship that built her fortune.
+
+### Relationship with Nova
+
+Vekka develops professional respect for Nova's independence, resourcefulness and willingness to challenge authority. She could become a valuable source of specialized equipment, rare components, ship modifications and lucrative mercenary contracts. Their relationship is transactional but potentially friendly, with sarcastic exchanges and insults during negotiations. She is neither inherently an ally nor an enemy.
+
+### Gameplay role
+
+- Recurring criminal faction contact and optional mercenary contracts.
+- Rare equipment and technology supplier.
+- Potential source of intelligence.
+- Conditional ally or antagonist.
+- Introduction to the Iron Jackals' industrial facilities and criminal operations.
+
+### Character flaws and narrative identity
+
+Her greatest weakness is pride in what she built. She struggles to abandon machinery, facilities or personnel she personally invested in. Curiosity about unfamiliar technology can outweigh her judgment, and she struggles to accept that engineering cannot solve every problem. Where Va'rek Drax represents freedom and opportunism and Kael'Zareth represents elegance and calculated influence, Vekka represents industry, ingenuity and ambition. She is a self-made criminal magnate, neither royalty nor pirate: the Iron Matriarch.
+
+### Signature dialogue
+
+> “Everything has value, Captain. Most idiots just lack the imagination to see it.”
+
+> “You see a scrapyard. I see a fucking empire.”
+
+> “Don't confuse my height with the size of your problem.”
+
+> “Loyalty earns you a fortune. Betrayal earns you a parts inventory.”
+
+> “I didn't inherit a throne, sweetheart. I built the bloody thing.”
+
+### Production
+
+Use the approved single front-facing T-pose for Meshy, not the multi-view concept sheet. Preserve compact Grinthrel proportions and validate coat deformation, cybernetic limb details and rig independently. Meshy generation, export and game integration are not confirmed. No production installation authorized. At concept approval the stated Meshy balance was 31 credits; actual expenditure for this character is not confirmed.
