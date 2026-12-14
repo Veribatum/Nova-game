@@ -15,6 +15,72 @@ function images(s){return [...s.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)].map(m=>({
 function between(start,end){const a=raw.search(start);if(a<0)return '';const tail=raw.slice(a);const n=tail.indexOf('\n');const b=end?tail.slice(n+1).search(end):-1;return clean(b<0?tail:tail.slice(0,n+1+b))}
 function add(name,cat,body,subtitle='',id){if(!body||!body.trim())return;records.push({name,cat,body,subtitle,id:id||slug(name),image:images(body)[0]})}
 function extractTopic(term,regex){return raw.split(/\n\s*\n/).filter(p=>regex.test(p)).map(clean).filter(Boolean).join('\n\n')}
+
+const artKey='blackglass.manual-art.v1';
+let artAssignments={};
+try{artAssignments=JSON.parse(localStorage.getItem(artKey)||'{}')||{}}catch{}
+const artGroups={
+'Humans':['General','Civilian','UFD soldier','Security','Officer','Scientist / technician','Pirate / mercenary'],
+'Kharuun':['General','Ascended','Heavy','Soldier / Rifleman','Melee','Scientist','Grenadier','Marksman','Officer','Quadruped','Baby quadruped','Failed Ascendant biped','Failed Ascendant quadruped','Egg cluster'],
+'Vyraen':['General','Base character','Observer / Field Intelligence','Rifleman / Precision Unit','Interference Specialist / Disruption Unit','Signal Master / Squad Leader','Scout Drone / Reconnaissance','Security Drone / Support Unit','Combat Automaton / Heavy Support','Robot — Biped','Robot — Quadruped','Robot — Biped weapons platform','Robot — Wall / ceiling crawler'],
+'Ophenpop':['General','True form','Projected form','Civilian','Soldier','Specialist'],
+'Velari':['General','Civilian','Scientist / technician','Security / enforcer','Elder / observer','Soldier'],
+'Keshar':['General','Civilian','Salvager','Relic Keeper','Soldier','Heavy','Scientist / technician','Elder','Juvenile'],
+'Grinthrel':['General','Engineer','Civilian','Station character','Merchant','Technician'],
+'V’Zari':['General','Male','Female','Civilian','Specialist'],
+'Xelari (proposed)':['General','Male','Female','Civilian','Specialist'],
+'Social feeder species':['General','Concept / variation'],
+'Nova':['General','Gameplay','Character concept'],
+'Technology':['General','Robot / frame','Legion frame','Equipment'],
+};
+const archiveId='unclassified-uploaded-artwork';
+let manualPool=[];
+function applyManualArt(){
+ const archive=records.find(r=>r.id===archiveId);
+ if(!archive)return;
+ manualPool=[...archive.body.matchAll(/!\[([^\]]*)\]\(([^)]+)\)/g)].map(m=>({alt:m[1],path:m[2]}));
+ let remaining=[];
+ for(const p of manualPool){
+  const a=artAssignments[p.path];
+  const target=a&&Object.hasOwn(artGroups,a.group)&&artGroups[a.group].includes(a.role)&&records.find(r=>r.name===a.group&&(r.cat==='Species'||r.cat==='Rapscallion crew'));
+  if(a&&Object.hasOwn(artGroups,a.group)&&artGroups[a.group].includes(a.role)&&(target||a.group==='Technology')){
+   let dest=target;
+   if(!dest){dest=records.find(r=>r.id==='manual-tech-art');if(!dest){add('Manually classified technology artwork','Technology','Manual artwork assignments','Captain-selected references','manual-tech-art');dest=records.find(r=>r.id==='manual-tech-art')}}
+   dest.body+='\n\n![Manual: '+a.group+' — '+a.role+']('+p.path+')';
+   if(!dest.image)dest.image=images(dest.body)[0];
+  }else remaining.push(p);
+ }
+ archive.body='Choose a species and subtype below each image. Selections are saved on this device and can be changed in the classification manager.\n\n'+remaining.map(p=>'!['+p.alt+']('+p.path+')').join('\n\n');
+ archive.subtitle=remaining.length+' unclassified · '+(manualPool.length-remaining.length)+' manually assigned';
+ archive.image=images(archive.body)[0];
+}
+function artSelect(p){
+ const wrap=el('div'),sel=el('select');
+ sel.setAttribute('aria-label','Classify '+p.alt);sel.style.cssText='width:100%;padding:12px;background:#151013;color:#f2eeee;border:1px solid #e33b48;border-radius:8px;font:inherit;margin:8px 0';
+ const first=el('option','Unclassified — choose destination');first.value='';sel.append(first);
+ for(const [group,roles] of Object.entries(artGroups)){
+  const g=el('optgroup');g.label=group;
+  for(const role of roles){const o=el('option',group+' — '+role);o.value=JSON.stringify({group,role});g.append(o)}sel.append(g)
+ }
+ if(artAssignments[p.path])sel.value=JSON.stringify(artAssignments[p.path]);
+ sel.onchange=()=>{
+  const next={...artAssignments};if(sel.value)next[p.path]=JSON.parse(sel.value);else delete next[p.path];
+  try{localStorage.setItem(artKey,JSON.stringify(next))}catch(e){alert('Could not save classification: '+e.message);sel.value=artAssignments[p.path]?JSON.stringify(artAssignments[p.path]):'';return}
+  artAssignments=next;const y=window.scrollY;build();render();window.scrollTo(0,y);
+ };
+ wrap.append(sel);return wrap;
+}
+let showAssigned=false;
+function classificationManager(){
+ const a=el('article'),bar=el('div');bar.className='toolbar';
+ const toggle=el('button',showAssigned?'Show unclassified only':'Review / change assigned photos');toggle.onclick=()=>{showAssigned=!showAssigned;render()};bar.append(toggle);
+ const exportButton=el('button','Export assignments');exportButton.onclick=()=>{const blob=new Blob([JSON.stringify(artAssignments,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=el('a');link.href=url;link.download='blackglass-art-assignments.json';link.click();setTimeout(()=>URL.revokeObjectURL(url),1000)};bar.append(exportButton);
+ a.append(bar,el('p','Assignments are saved locally on this device. Export them to preserve or transfer your decisions.'));
+ for(const p of manualPool.filter(p=>showAssigned||!artAssignments[p.path])){const f=el('figure'),im=el('img');im.src=imageURL(p.path);im.alt=p.alt;im.loading='lazy';f.append(im,el('figcaption',p.alt),artSelect(p));a.append(f)}
+ if(!showAssigned&&!manualPool.some(p=>!artAssignments[p.path]))a.append(el('p','All uploaded references classified.'));
+ return a;
+}
+
 function build(){
 records=[];
 const major=[['Humans',/^14\. World Population/m,/^15\. Supporting Species/m,'UFD and human civilization'],['Kharuun',/^Alien Faction — The Kharuun/m,/^Alien Species — The Vyraen/m,'Ascension and established faction lore'],['Vyraen',/^Alien Species — The Vyraen/m,/^Alien Species — The Ophenpop/m,'Pattern perception and Harmonic Continuum'],['Ophenpop',/^Alien Species — The Ophenpop/m,/^8\. Technology/m,'Perception and projected forms'],['Velari',/^15\. Supporting Species — Plasma-Pressure Species/m,/^16\. Production Resource/m,'Plasma-pressure species'],['Keshar',/^22\. Alien Faction — The Keshar/m,/^23\. Game Development Brain/m,'Salvage and preservation'],['Grinthrel',/^25\. Alien Species — The Grinthrel/m,/^26\. Alien Species/m,'Spacefaring goblins'],['V’Zari',/^26\. Alien Species — The V’Zari/m,/^27\. Rapscallion Crew/m,'Crestborne'],['Xelari (proposed)',/^24\.3 Vesper Vale/m,/^24\.4 Rhea/m,'Working species direction']];
@@ -37,12 +103,13 @@ const legacy=raw.slice(0,headings[0]?.index||raw.length);const sections=[...lega
 const verifiedArt=[["Kharuun","![Bone-armored Ascended concept](./09077AE4-FF96-4FC7-87EA-88C8B6BE4815.png)"],["Nova","![Facility infiltration — gameplay visual concept](./0B02F14F-2C70-4023-90B6-5848B06B2C90.png)"],["Vyraen","![Pale crest-bearing humanoid — visual concept](./309D925F-A1B1-498E-84B6-6ACC3AAAC8A6.png)"]];for(const [name,art] of verifiedArt){const r=records.find(x=>x.name===name);if(r){r.body+='\n\n'+art;r.image=images(art)[0]||r.image}}
 add('Bipedal robotic frame concept','Technology',"![Bipedal robotic frame — white armor and blue core](./2A9417A0-E622-4624-8064-9E2C311DB738.png)",'Visual reference · exact frame designation unconfirmed');
 add('Complete Design Bible','All source sections',clean(raw),'Every source passage · includes historical proposals','full-source');
+applyManualArt();
 }
 function el(tag,txt){const e=document.createElement(tag);if(txt!=null)e.textContent=txt;return e}
 function renderBody(body){const a=el('article');let para=[],list=null;const flush=()=>{if(para.length){a.append(el('p',para.join('\n')));para=[]}list=null};const lines=body.split('\n');for(let i=0;i<lines.length;i++){const line=lines[i].trim();if(!line){flush();continue}const img=line.match(/^!\[([^\]]*)\]\(([^)]+)\)$/);if(img){flush();const url=imageURL(img[2]);if(url){const f=el('figure'),im=el('img');im.src=url;im.alt=img[1];im.loading='lazy';f.append(im,el('figcaption',img[1]));a.append(f)}continue}if(/^#{1,6} /.test(line)||/^\d{1,2}\.\d{1,2} /.test(line)){flush();a.append(el('h3',line.replace(/^#+\s*/,'')));continue}if(/^> /.test(line)){flush();a.append(el('blockquote',line.slice(2)));continue}if(/^(?:[-*•])\s+/.test(line)){if(para.length)flush();if(!list){list=el('ul');a.append(list)}list.append(el('li',line.replace(/^(?:[-*•])\s+/,'')));continue}if(line.startsWith('|')&&line.endsWith('|')){flush();const wrap=el('div'),table=el('table');wrap.className='tablewrap';while(i<lines.length&&lines[i].trim().startsWith('|')){const row=lines[i].trim();if(!/^\|[\s:|\-]+\|$/.test(row)){const tr=el('tr');row.slice(1,-1).split('|').forEach(v=>tr.append(el('td',v.trim())));table.append(tr)}i++}i--;wrap.append(table);a.append(wrap);continue}list=null;para.push(line.replace(/\*\*([^*]+)\*\*/g,'$1'))}flush();return a}
 function go(cat,id=null){category=cat;active=id;search.value='';location.hash=encodeURIComponent(cat)+(id?'/'+encodeURIComponent(id):'');render();window.scrollTo(0,0)}
 function card(r){const b=el('button');b.className='tile';b.onclick=()=>go(r.cat,r.id);if(r.image){const im=el('img');im.src=r.image.url;im.alt=r.image.alt;im.loading='lazy';b.append(im)}const c=el('span');c.className='copy';const tag=el('span',r.cat);tag.className='tag';c.append(tag,el('strong',r.name),el('small',r.subtitle));b.append(c);return b}
-function render(){nav.replaceChildren();for(const c of cats){const b=el('button',c);b.setAttribute('aria-current',String(c===category));b.onclick=()=>go(c);nav.append(b)}view.replaceChildren();if(!records.length)return;const q=search.value.trim().toLowerCase();if(q){view.append(el('h2','Search results'));const terms=q.split(/\s+/);const matches=records.filter(r=>r.id!=='full-source'&&terms.every(t=>(r.name+' '+r.body).toLowerCase().includes(t))).sort((a,b)=>Number(b.name.toLowerCase().includes(q))-Number(a.name.toLowerCase().includes(q)));const g=el('div');g.className='grid';matches.forEach(r=>g.append(card(r)));view.append(el('p',matches.length+' matching dossiers / source sections'),g);return}if(active){const r=records.find(r=>r.id===active&&r.cat===category);if(r){const bar=el('div');bar.className='toolbar';const back=el('button','← '+category);back.onclick=()=>go(category);bar.append(back);view.append(bar,el('h2',r.name),el('p',r.subtitle),renderBody(r.body));return}}
+function render(){nav.replaceChildren();for(const c of cats){const b=el('button',c);b.setAttribute('aria-current',String(c===category));b.onclick=()=>go(c);nav.append(b)}view.replaceChildren();if(!records.length)return;const q=search.value.trim().toLowerCase();if(q){view.append(el('h2','Search results'));const terms=q.split(/\s+/);const matches=records.filter(r=>r.id!=='full-source'&&terms.every(t=>(r.name+' '+r.body).toLowerCase().includes(t))).sort((a,b)=>Number(b.name.toLowerCase().includes(q))-Number(a.name.toLowerCase().includes(q)));const g=el('div');g.className='grid';matches.forEach(r=>g.append(card(r)));view.append(el('p',matches.length+' matching dossiers / source sections'),g);return}if(active){const r=records.find(r=>r.id===active&&r.cat===category);if(r){const bar=el('div');bar.className='toolbar';const back=el('button','← '+category);back.onclick=()=>go(category);bar.append(back);view.append(bar,el('h2',r.name),el('p',r.subtitle),r.id===archiveId?classificationManager():renderBody(r.body));return}}
 if(category==='Overview'){view.append(el('h2','Explore the universe'));const g=el('div');g.className='grid';for(const c of cats.slice(1)){const n=records.filter(r=>r.cat===c).length;const b=el('button');b.className='tile';const s=el('span');s.className='copy';s.append(el('strong',c),el('small',n+' entries'));b.append(s);b.onclick=()=>go(c);g.append(b)}view.append(g,el('h3','Underworld dossiers'));const recent=el('div');recent.className='grid';records.filter(r=>r.cat==='Characters').forEach(r=>recent.append(card(r)));view.append(recent);return}view.append(el('h2',category));const g=el('div');g.className='grid';records.filter(r=>r.cat===category).forEach(r=>g.append(card(r)));view.append(g)}
 function readHash(){try{const [c,id]=location.hash.slice(1).split('/').map(decodeURIComponent);if(cats.includes(c)){category=c;active=id||null}}catch{}}
 search.addEventListener('input',render);window.addEventListener('hashchange',()=>{readHash();render()});
