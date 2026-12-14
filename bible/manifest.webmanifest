@@ -9,9 +9,9 @@
   "theme_color": "#08080a",
   "icons": [
     {
-      "src": "icon.svg",
+      "src": "../docs/blackglass/9D85A0E8-1E41-439A-84F1-CAF312C44923.png",
       "sizes": "any",
-      "type": "image/svg+xml",
+      "type": "image/png",
       "purpose": "any"
     }
   ]
