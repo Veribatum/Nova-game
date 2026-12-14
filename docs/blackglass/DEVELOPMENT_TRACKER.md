@@ -393,3 +393,8 @@ Captain directs a dedicated Unreal conversion session covering every outstanding
 ## Fab My Library photos reconciled
 
 HQ inspected all 15 Captain-supplied launcher photos. All 62 prior inventory entries are visible and 25 additional distinct listings were added to FAB_INVENTORY.csv (87 total after removing three repeated listings in overlapping photos). All 87 have Fab My Library evidence. 25 display On Disk, meaning downloaded and converted per Captain; the other 62 have no visible On Disk label and download/conversion remain unconfirmed. 21 conversions have corresponding Godot check records in the Dec 8 local manifest; Alien Desert Station and Science Fiction Planet Kit have unconfirmed output aliases (Red_Echo and Alien_planet), while Sci-Fi Grassland and Modular Space Cantina have output folders and no verification entry in that manifest. Two launcher titles were visibly truncated and are recorded as displayed. Full inventory is bounded by the supplied photos. Use the CSV to scope a dedicated Unreal session for outstanding needed conversions. No engine work or developer orders issued in this pass.
+
+
+## Sonniss acquisition nearing completion
+
+Captain reports the Sonniss downloads and extraction are almost complete. Inventory and duplicate checks are next once extraction finishes, followed by metadata-based shortlisting and auditioning by location and sound need. Retain source and license details. Download and extraction completeness remain owner-reported. Project-specific voice lines remain a potential gap pending cataloging.
