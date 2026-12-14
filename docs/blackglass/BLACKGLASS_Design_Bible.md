@@ -5859,3 +5859,34 @@ Unique named items with individual appearance, history and signature ability, di
 Standard weapons: merchants and missions. Attachments: legitimate merchants. Upgrades: credits and workbench. Illegal modifications: black market. Exotics: exploration, quests and rare merchants. Cosmetic finishes: shops, exploration and rewards. Potential equipment/ultimate synergies, modification slots, compatibility and stacking remain open.
 
 Review these five sections separately with the Captain before locking decisions. No production authorization.
+
+
+## December 14, 2026 — Basic human weapon customization and Infiltrator Package
+
+Captain approves the basic customization direction for Nova's existing six human weapons. This is game design approval, not an implementation report. Retain the existing armory, workbench, weapon ownership and two weapon slots. Separate ordinary credit-purchased customization from the skill trees and exceptional black market modifications.
+
+### Infiltrator Package
+
+An optional stealth-oriented in-game configuration for compatible weapons. Pistol, SMG, rifle and sniper are candidates; revolver and shotgun are not required to support this package. The pistol uses the existing suppressor attachment concept. The rifle offers automatic and precision single-fire gameplay modes, with a stealth configuration available through the package. Preserve individual weapon identities rather than making every weapon equally suitable for stealth. Exact UI controls, compatibility and game balance remain open.
+
+### Specialized ammunition
+
+Ordinary merchant/workbench unlocks, distinct from illegal weapon modifications. Captain specifically requests Dragon's Breath for shotgun (flame visual and burning status effect) and explosive rounds for revolver (small game impact effect and stagger). Other candidate status-effect options from the review: pistol disruptor and cryo; revolver incendiary; SMG arc and cryo; rifle disruptor and incendiary; shotgun concussive; sniper cryo and disruptor. These remaining pairings are working proposals. Permanent purchasable ammo-type selection rather than recurring purchases is the preferred design, pending confirmation. All effects are abstract game mechanics; numerical balance remains open.
+
+### Shared precision aiming and advanced optics
+
+Reuse the existing sniper scope presentation as the foundation for compatible weapon aiming views. Preserve existing scope behavior while expanding the interface to accommodate different optics.
+
+| Optic | Game presentation |
+| --- | --- |
+| Standard Reflex | Clean digital reticle and precision aiming view |
+| Spectral Reflex | Highlights visible eligible NPCs and interactive objects |
+| Thermal Optic | Heat-vision presentation with species-specific visual differences |
+| Night Vision Optic | Enhanced visibility in dark environments |
+| Precision Scope | Reusable sniper-style aiming presentation for compatible weapons |
+
+Keep through-wall enemy detection primarily associated with Aeris, preserving its unique value. Exact optic compatibility, visual accessibility, costs and tuning remain open.
+
+### Review boundaries
+
+Retain eleven existing attachment definitions and six three-level standard upgrade tracks pending exact reconciliation. Specialized ammunition and Infiltrator Package belong to ordinary customization, not the exceptional black market roster. Previously proposed signature and universal black market weapon modifications remain in the separate review queue; they are not automatically approved by this entry. No prices, payouts, new production changes or developer assignment authorized.
