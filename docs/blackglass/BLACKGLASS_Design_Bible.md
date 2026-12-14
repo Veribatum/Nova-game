@@ -5390,7 +5390,11 @@ Owner approved the male Major Bunny concept, single front T-pose visual referenc
 **Species:** Ophenpop. **Gender:** Male. **Rank:** Major. **Role:** Ship Operations and Intelligence Officer aboard Rapscallion. **Alignment:** Loyal, pragmatic, honorable.
 
 ### Appearance
-Approved concept: realistic brown patterned rabbit features, upright expressive ears, distinguished mature expression, burgundy-and-cream long trench coat with gold trim, dark fitted field clothing, gloves, boots, utility pouches and subtle blue technology accents. The approved front T-pose is a visual development reference, not a completed 3D asset. Image binaries have not been included in this text update.
+Approved concept: realistic brown patterned rabbit features, upright expressive ears, distinguished mature expression, burgundy-and-cream long trench coat with gold trim, dark fitted field clothing, gloves, boots, utility pouches and subtle blue technology accents. The approved front T-pose is a visual development reference, not a completed 3D asset. The approved visual references are embedded below; their repository image files must be present for rendering.
+
+![Major Bunny — approved character concept sheet](./a_detailed_character_concept_sheet_board_for_blac.png)
+
+![Major Bunny — approved single front T-pose](./a_highly_detailed_3d_photoreal_cg_character_render.png)
 
 ### Personality
 Major Bunny is a seasoned military officer with an aristocratic demeanor, exceptional intelligence and wickedly dry humor. He carries himself with tremendous dignity despite his diminutive stature and commands respect through competence rather than intimidation. Rarely visibly rattled, he remains composed when everyone around him is panicking and delivers sarcastic observations with a straight face.
