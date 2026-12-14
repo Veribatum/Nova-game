@@ -405,3 +405,10 @@ Captain reports the Sonniss downloads and extraction are almost complete. Invent
 Design Bible §25 identifies the goblin-like Grinthrel and establishes Rapscallion's recurring Grinthrel engineer. Asset and World Plan now maps the Fab goblin pack to candidate Grinthrel variants. Fish folk remain a future story discussion.
 
 Drive check at /Volumes/BLACKGLASS/Asset library/Audio found 75 extracted part folders containing 7,051 recognized audio files (250,988,309,925 bytes) and 75 license/EULA-named files. All numbered parts are present for folders labeled 2026 (5), 2024 (9), 2023 (14), 2020 (14), 2019 (8), 2018 (8), 2017 (9) and 2016 (6). The undated five-part collection currently shows parts 1 and 2 only. No top-level ZIPs were present. Counts are based on file extensions and part folder names; no archive-by-archive comparison, audio decoding or duplicate analysis performed in this pass.
+
+
+## Sonniss download complete; last extraction running
+
+Captain confirms every intended Sonniss archive has been downloaded and the last is extracting. This supersedes the preceding in-progress snapshot; refresh the extracted file and part counts after it finishes, then catalog, deduplicate, and map sound candidates to levels and uses. Preserve bundled license and source files.
+
+Standing acquisition direction: HQ should watch for legitimate free asset collections with terms that allow use in a commercial BLACKGLASS release. Prioritize meaningful coverage gaps across audio, environments, props, creatures, VFX and related production needs. Record source, license, attribution and any format or redistribution restrictions alongside candidates. Bring worthwhile finds to the Captain as opportunities arise.
