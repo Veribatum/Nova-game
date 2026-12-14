@@ -77,3 +77,41 @@ Sunday Dec 13: resume existing Ghost Protocol implementation conversation when S
 Supersedes earlier unlimited-from-start Ghost Protocol proposal. City hub unlocks after M3, persistent between contracts; legitimate dealers, alien weapons, attachments, black market mods, intelligence, bars, factions and cosmetic ship decorations. Cosmetic purchases have no gameplay advantage. Workbench acquisition/unlock vs installation remains open; preserve fitting/preview. Paid full respec remains black-market-only.
 Ghost Protocol initial short-range single-target fictional teleport/takedown grants longer enhanced camouflage; subsequent stealth takedowns extend/refresh with a finite cap. Illegal purchasable modification removes cap and permits indefinitely sustained effect through successful actions. Existing uncapped isolated prototype is a preserved milestone; configurable cap/modifier integration pending. Exact durations, limits and firing break remain undecided.
 Deadeye Protocol grants temporary damage bonus after successful ultimate; subsequent precision kills refresh/extend it with a cap, removable by illegal modification. Whether magnitude stacks remains open; headquarters recommends duration sustain rather than unbounded magnitude. Tech illegal modification candidate allows allied robots to automatically hack other robots; applicable units and chain rules undecided; not baseline Legion behavior. Preserve separate ordinary hacking and Legion systems. No exact prices or numerical balance approved. See Design Bible city/reactive campaign revision. No interruption to current assignments.
+
+
+## December 14, 2026 — Equipment roster and skill-tree progression
+
+Captain approves the following nine-equipment roster and the latest revisions to Aegis, Shockwave and Singularity. This is design approval, not production implementation.
+
+| Combat | Stealth | Tech |
+| --- | --- | --- |
+| Thumper (signature equipment) | Active Camouflage (signature equipment) | Aeris (signature equipment) |
+| Aegis | Mirage | Sentinel |
+| Shockwave | Blink | Singularity |
+| Deadeye Protocol (ultimate) | Ghost Protocol (ultimate) | Legion Protocol (ultimate) |
+
+### Progression architecture
+
+Each tree begins with its signature equipment, followed by its ultimate, then branches into additional equipment unlocks and dedicated upgrade paths for each equipment item and the ultimate. All three trees should offer early access to their equipment and ultimate experiences, so players can experiment before specializing. Preserve two interchangeable equipment slots and one equipped ultimate, allowing cross-tree builds. Black market ultimate modifications are purchased through commerce rather than ordinary skill points.
+
+Target normal campaign completion at approximately 1.5–2 fully unlocked trees' worth of skill-point investment. This supersedes the earlier 2–2.5-tree discussion. Establish the complete node roster and total costs before calculating mission skill-point awards; distribute rewards according to final campaign mission count and desired pacing. Continue direct mission-completion skill points rather than XP grinding. Retain existing provisional implementation values until balancing is authorized. Similarly, defer final credit payouts and item prices until the weapon, attachment, equipment and upgrade inventory and mission count are established. No fixed new costs or payouts approved. Preserve paid black-market respec and existing failure/refund rules.
+
+### Combat equipment
+
+- **Thumper:** retain existing ammunition-limited, stowable heavy ordnance. Candidate upgrades: capacity, recharge and energy effects; detailed node roster remains open.
+- **Aegis:** directional forearm-projected energy riot shield, mobile with Nova rather than a stationary barricade or omnidirectional health buffer. Proposed handling allows pistol use but not two-handed weapons while deployed; retracts on depletion or manual deactivation. Upgrade concepts: Reinforced Barrier (durability), Deflection (reflect a portion of incoming game damage), Overcharge (shield regeneration), Bulwark (wider protective coverage).
+- **Shockwave:** Nova punches the ground, creating an expanding energy pulse that ragdolls nearby enemies and deals minor damage. Crowd control is its primary purpose, with the satisfying knockback feel of Skyrim's Unrelenting Force. Upgrade concepts: Seismic Expansion (radius), Concussion (damage), Aftershock (secondary pulse), Rapid Recovery (cooldown). Shockwave Aftershock is distinct from Deadeye's modification of the same name; use distinct internal IDs.
+
+### Stealth equipment
+
+- **Active Camouflage:** preserve approved visual appearance and existing baseline gameplay. Upgrade concepts: duration, recharge and movement efficiency.
+- **Mirage:** deploy a temporary holographic projection that attracts enemy NPC attention. Upgrade concepts: projection duration, additional illusions and configurable behavior. Distinguish ordinary Mirage from Ghost's Poltergeist ultimate modification and Legion Phantom's support effects.
+- **Blink:** short-range teleport to valid environmental destinations without requiring a selected enemy. Upgrade concepts: range, recharge and additional charges. Respect authored traversal and mission progression.
+
+### Tech equipment
+
+- **Aeris:** retain existing companion drone, enhanced radar and defensive assistance behavior. Upgrade concepts: sensor capabilities, durability and support functions.
+- **Sentinel:** deployable stationary robotic support platform. Upgrade concepts: deployment duration, durability and interchangeable support modules.
+- **Singularity:** temporary gravity vortex that draws nearby enemies and movable objects toward its center; complements Shockwave's outward crowd-control effect and permits cross-tree combinations. Upgrade concepts: Event Horizon (radius), Gravity Well (duration), Compression (damage while active), Collapse (energy burst on expiration). Replaces the rejected Override equipment proposal; ordinary hacking remains a separate existing system.
+
+All upgrade names and concepts above are the current working roster. Final prerequisite graph, exact node count, numerical tuning, cooldowns, effect limits, animation and VFX requirements remain to be specified. Do not lock the earlier illustrative 54-node count: some equipment branches now contain four proposed upgrades, and Legion frame progression requires separate accounting. Existing ultimate rosters are unchanged. No additional developer assignment or production changes are authorized by this entry.
