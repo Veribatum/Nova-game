@@ -5684,7 +5684,9 @@ Use the approved single front-facing T-pose for Meshy, not the multi-view concep
 
 Captain approved the following Ghost Protocol design direction. This expands the existing stealth ultimate and supersedes conflicting earlier proposals, including uncapped sustain at baseline. These are approved design concepts, not a claim of implementation or final numerical balance.
 
-### Ghost Protocol — Stealth ultimate
+### Ghost Protocol — Stealth
+
+**Current equipment progression (December 15 owner revision):** Active Camouflage → Specter or Huntress → Mirage (holographic decoy) → Doppelgänger (holographic disguise). Blink retired; Tech third equipment slot open. Equipment and standard upgrades cost 1 SP; ultimates cost 2 SP. Purchased nodes expand/collapse optional upgrade branches. See latest Stealth skill tree entry for details. ultimate
 
 Retain the short-range fictional teleport, cinematic selected-target takedown and enhanced camouflage following successful activation. Subsequent successful stealth takedowns extend or refresh enhanced camouflage, initially subject to a finite cap. Eternal Ghost removes that cap; it does not provide passive permanent invisibility. Preserve the existing approved ordinary Active Camouflage appearance. The December 9 isolated prototype remains a recoverable milestone, with production integration pending.
 
@@ -6122,3 +6124,19 @@ Captain selected the second Ravager concept board as the visual reference: full-
 Captain approves helmetless Nova with Huntress-style hooded cloak, recognizable auburn hair and violet Ghost visual identity. During the activation cinematic the hood materializes simultaneously as Nova pulls it over her head, rather than appearing beforehand. The signature wristblade extends, then enhanced camouflage activates and player control returns. Target selection is offered upon a player hotkey press instead of automatically triggering slow time during activation. This supersedes the previous mandatory targeting-first activation flow. The exact key binding is not approved; artwork labels are illustrative. Preserve approved camouflage visuals, qualifying duration sustain and Eternal Ghost's removal of the standard sustain cap. Additional deep-cloak states pictured in artwork are not approved mechanics. Skippy's Level Two assignment remains first, followed by Specter; no immediate reassignment or production change authorized.
 
 ![Approved Specter visual reference](A4955ACC-7B7D-4660-9B07-3B4915FD26DE.png)
+
+## December 15, 2026 — Stealth skill tree and expandable upgrade architecture
+
+Captain approves moving Doppelgänger from Tech to Stealth in place of Blink, whose traversal role overlaps Huntress Grapple. Current Stealth progression: Active Camouflage (1 SP) -> choose Specter or Huntress (2 SP each, either unlock permits progression; both can be purchased) -> Mirage (1 SP) -> Doppelgänger (1 SP). Tech retains Aeris and Sentinel; third equipment slot undecided. Singularity and Blink are historical, not active. No automatic replacement of Tech slot.
+
+Purchased equipment and ultimate nodes retain their identity and can independently expand/collapse optional upgrade side branches. Side branches do not reconverge or gate main progression. Each standard upgrade costs 1 SP. Black market purchases are separate and not displayed in this tree. Preserve one equipped ultimate and two interchangeable equipment slots; no free reset button (existing paid black-market respec remains). Use the approved Warpath three-panel UI layout, violet Ghost accents and helmetless, hooded Nova artwork for both Ghost configurations.
+
+| Node | Standard upgrade design (existing or proposed for concept review) |
+| --- | --- |
+| Active Camouflage | Duration; recharge; movement efficiency; energy efficiency (existing roster) |
+| Specter | Extended cloak duration; qualifying sustain extension; additional cinematic target capacity; faster recharge (proposed presentation roster, final tuning open) |
+| Huntress | Shared quiver capacity; bow draw speed; arrow effectiveness; faster recharge (proposed presentation roster, final tuning open) |
+| Mirage | Projection duration; additional projections; deployment range; recharge (existing roster) |
+| Doppelgänger | Disguise duration; recharge; disguise stability; expanded eligible identities (proposed, not approved mechanics) |
+
+Doppelgänger is targeted holographic NPC disguise or default common-unit disguise when untargeted; social stealth distinct from Mirage decoys and camouflage. Earlier same-name Mirage black market modification is historical naming conflict to resolve separately. Huntress retains 12 shared base arrows, no duration timer, four standard arrow types and three black market types. Specter retains capped sustain and manual hotkey targeting. Both hooded and unhelmeted, with hood materializing during pull-up. Proposed four upgrades per node yield 27 SP to complete Stealth (3 equipment + 4 ultimate + 20 upgrades), subject to approval of detailed upgrade roster. No production change or developer orders authorized.
