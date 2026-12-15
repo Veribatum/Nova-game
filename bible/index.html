@@ -146,6 +146,7 @@ const weapons=[['Sidearms & pistols',/\bpistol[s]?\b|\brevolver[s]?\b|\bsidearm[
 add('Rapscallion','Story & locations',between(/^3\. Rapscallion — Home Base/m,/^4\. Core Plot/m)+'\n\n'+between(/^24\.1 Accepted crew/m,/^24\.2/m),'Ship and persistent hub');
 add('BLACKGLASS & VEIL ZERO','Story & locations',between(/^4\. Core Plot/m,/^5\. Core Game Loop/m),'Writer-only mystery');
 add('Campaign & missions','Story & locations',between(/^21\. Working Campaign/m,/^22\. Alien Faction/m),'Mission structure');
+add('Port Fortuna','Story & locations',between(/^## December 15, 2026 — Port Fortuna/m,/^## /m)+'\n\n'+between(/^## December 9, 2026 — City hub, ultimate modification economy and reactive campaign revision/m,/^## /m),'Permanent commercial city · concealed criminal underworld','port-fortuna');
 const axiomCruiser=between(/^## December 15, 2026 — High Society: the Axiom and optional cruiser encounters/m,/^## /m);
 add('Mission Three — High Society','Story & locations',between(/^## December 15, 2026 — Mission Three: High Society and auction contract/m,/^## /m)+'\n\n'+axiomCruiser,'Luxury cruiser · interactive auction · the Axiom · optional contracts','mission-three-high-society');
 add('The Axiom','Technology',axiomCruiser,'Precursor analytical artifact · narrative mystery','axiom-artifact');
