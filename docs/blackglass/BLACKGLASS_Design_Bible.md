@@ -6024,3 +6024,8 @@ Review direction: HQ Warpath has more angular aggressive helmets; Rum Island's c
 
 ### Open decisions
 Select final silhouettes, helmet/hood treatment, insignia variants, bow materialization and cloak presentation; choose sustain rules and meaningful strengths/weaknesses through prototyping. Shadow Archer is a candidate name only. Deadeye archive and eight-frame Legion continuity retained. No third Warpath or Ghost configuration forced. No final node counts, stats, prices, costs or cooldowns; no disruption to Riggs or Skippy.
+
+
+## December 15, 2026 — Rapscallion final owner selection
+
+Captain retains his original Rapscallion as the official player hub and rejects Rapscallion II alternatives 018A/018B/018C for artistic acceptance. Preserve all concept checkpoints for reference; no replacement or further redesign authorized. Original production scene: `res://levels/rapscallion_ship/Rapscallion_Interior.tscn`. Desired identity remains Millennium Falcon, Milano, Cowboy Bebop and Firefly-inspired mercenary personality. 018C delivered as isolated concept; Riggs reports 42/42 traversal, 4/4 station previews, 67/67 route targets, 111 protected hashes passed, editor released; station interfaces previews only. These are developer-reported results, not independent HQ runtime verification. Recovery: `/Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/BLACKGLASS_018C`. Close alternative ship exploration and retain original production vessel. No further ship construction without Captain authorization.
