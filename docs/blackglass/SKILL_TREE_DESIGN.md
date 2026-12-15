@@ -287,3 +287,12 @@ Captain replaces Zipline with Blackout because Grapple already provides traversa
 ## December 15, 2026 — Huntress Phantom Arrow approval
 
 Captain approves adding Phantom Arrow, the basic silent energy arrow for fictional precision gameplay, with no exotic secondary effect. Current Huntress roster: four standard types (Phantom, Grapple, Frenzy, Demolition) and three black market unlocks (Gravity, Marionette, Blackout). All seven draw from the same provisional 12-arrow pool, not separate pools; no ultimate duration timer. Zipline remains retired. Specter remains unchanged. This supersedes earlier six-type counts. Final balance, costs, recharge and progression remain open; no production implementation authorization.
+
+
+## December 15, 2026 — Huntress final base capacity and Captain's cinematic direction
+
+**Approved:** 12 shared arrows at base, no duration timer; seven types (Phantom, Grapple, Frenzy, Demolition standard; Gravity, Marionette, Blackout black market). The supplied updated Trickster Archer board is the selected visual reference: hooded, helmetless Nova, recognizable face and auburn hair, violet accents, lightweight black armor, cloak and Bunny insignia. Its printed 10-arrow and six-type labels are obsolete; written design governs.
+
+Captain's description, verbatim: "The animation would spin around her while she pulls the hood over her head as it materializes and flicks the bow out and the quiver materializes". Interpret the spin as the cinematic camera orbit, then return to player control. No helmet. No additional choreography or balance changes approved.
+
+Original artwork attachment: 64F735D5-F42E-4D48-AD04-622458DAB4BA.webp (Captain's December 15 upload). Repository binary upload pending; do not substitute an earlier helmeted concept.
