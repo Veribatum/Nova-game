@@ -4520,7 +4520,7 @@ necessary to finish the campaign. UFD involvement is an available variant, NOT c
 
 24.5 Jenny — artificial person, physical presence
 Jenny is not an ordinary human engineer. She is a self-aware artificial intelligence residing in a
-cybernetic/synthetic body. Selected visual: dark hair, black glasses, violet interface glow,
+cybernetic/synthetic body with holographically projected skin. Selected visual: dark hair, black glasses, violet interface glow,
 
                               BLACKGLASS — Working Game Concept & Design Bible
 <PARSED TEXT FOR PAGE: 120 / 144>
@@ -4676,7 +4676,7 @@ systems: that is a distinctive Keshar strength already established in the Bible.
 is grounded in repair, fabrication, improvisation and hands-on troubleshooting; Keshar remain the
 outstanding cross-system integrators and reclamation culture.
 
-25.6 Rapscallion engineer — approved role and relationship
+25.6 Rapscallion engineer — Brakk Varrik (“Sparks”) — approved role and relationship
 An established crew member from the beginning of Nova’s campaign. No recruitment mission is
 needed. He has his own workshop, projects, schedule and relationships and is visibly at work
 around the ship: head inside a panel, diagnosing intermittent failures, calibrating equipment,
@@ -4733,7 +4733,7 @@ mechanic expansion is required.
     races.
    Accept, revise or reject Foundry Houses, Freehands, Hearthright and Ironwatch; do not
     promote these proposals without Jamean’s approval.
-   Decide the engineer’s individual name, history, shipboard title and whether he has military
+   Brakk Varrik (“Sparks”) is the approved engineer name; decide his history, shipboard title and whether he has military
     service or only civilian technical experience.
    Approve final face/body design and exact patches/tattoos before commissioning a 3D model.
    Decide how reputation is earned and which optional engineering services it unlocks without
@@ -4770,7 +4770,7 @@ Grinthrel design reference sheet — multiple views and facial variation; refere
 character Meshy upload.
 
 25.11 Rapscallion goblin engineer — separate crew character
-The Captain-inspired Grinthrel engineer is an established member of the Rapscallion crew. He
+Brakk Varrik (“Sparks”), the Captain-inspired Grinthrel engineer, is an established member of the Rapscallion crew. He
 appears aboard ship working on maintenance and technical problems, not accompanying Nova as
 
                                 BLACKGLASS — Working Game Concept & Design Bible
@@ -5179,7 +5179,7 @@ signature technology palette.
 
 Personality on reference sheet: Brilliant; Sarcastic; Loyal; Curious; A Little Dangerous. Voice
 direction: fast-minded, dry, incisive, playful, sometimes snarky; she prioritizes precision, values
-autonomy, and can show warmth without becoming a generic obedient assistant. Her synthetic
+autonomy, and can show warmth without becoming a generic obedient assistant. Her synthetic body has holographically projected skin. Her synthetic
 personhood is established; the exact origin and who previously controlled her remain OPEN in
 §24.5.
 
@@ -5199,37 +5199,6 @@ Grinthrel goblin costumes.
 
                                 BLACKGLASS — Working Game Concept & Design Bible
 <PARSED TEXT FOR PAGE: 141 / 144>
-27.3 Tessa Vane — repair and diagnostics specialist
-
-
-
-
-Tessa Vane — technical/visual dossier — approved visual reference, 2026-11-08.
-
-Supplied sheet label: TESSA VANE — RAPSCALLION CREW. Crew-integrated self-aware synthetic
-repair technician, diagnostics specialist and support AI; designation TESSA-VANE v3.7 on the visual
-sheet. Height listed as 5 ft 8 in (173 cm). Honey-blonde hair in a loose braided ponytail,
-amber/orange cybernetic glow, industrial bronze/gunmetal chassis, exposed mechanical joints and
-a practical tool-heavy outfit.
-
-Personality from the supplied dossier: upbeat, resourceful, mischievous, curious, proud of repair
-craftsmanship and driven to improve damaged systems; inclined toward cheerful troubleshooting
-humor. Her motto on the sheet is: “If it’s broken, I can fix it. If it’s not broken… I can probably
-
-
-
-                                 BLACKGLASS — Working Game Concept & Design Bible
-<PARSED TEXT FOR PAGE: 142 / 144>
-improve it.” Her energy is outwardly sunny and impulsively hands-on, distinguishing her from
-Jenny’s more cerebral, violet netrunner persona.
-
-Primary function: ship repair/maintenance, systems diagnostics, field engineering support,
-adaptive problem solving; modular manipulator, torch/weld, scanner and probe attachments. She
-should be visually and functionally separate from Jenny, and from the established Grinthrel
-engineer. The sheet establishes proposed technical design and personality; her earlier biography,
-exact time aboard ship, rank and relationship history are not yet specified in the Bible and should
-not be invented as canon.
-
 27.4 Rhea Korr — heavy combat and protective security
 
 
@@ -5281,25 +5250,25 @@ speculative Xelari heritage, Waykeeper role, Lost Crossing mission and related b
 automatically approved by these images. Preserve the open questions in §24.3 and §24.8.
 
 27.6 Interaction, game scope, and production consistency
-   Nova remains the central playable character. Jenny, Tessa, Rhea, Vesper and the Grinthrel
+   Nova remains the central playable character. Jenny, Rhea, Vesper and Brakk Varrik (“Sparks”), the Grinthrel
     engineer provide shipboard presence, distinct dialogue and optional support. Do not promote
     any of them to a required second player character or field squadmate without approval.
    Keep all character personalities distinct: Nova = daring charismatic captain; Vesper = poised,
     observant, dry wit; Rhea = brash protective combatant; Jenny = witty analytical netrunner;
-    Tessa = upbeat inventive mechanic; Grinthrel engineer = gruff, resourceful ship fixer and
+    Sparks = gruff, resourceful ship fixer and
     optional rapport contact.
-   Three visual palettes: Jenny violet/black/silver with neural cybernetics; Rhea cobalt/steel with
-    combat cybernetics; Tessa warm amber/bronze with industrial repair prosthetics. Do not
+   Distinct visual palettes: Jenny violet/black/silver with neural cybernetics; Rhea cobalt/steel with
+    combat cybernetics. Do not
     recolor one character to imitate another.
    Supplied character sheets may contain generated text or accessory inconsistencies; core
     written continuity and user-approved visual identity control. Ship setting is the lived-in
-    Rapscallion. The five illustrations are newly embedded references, not game-ready meshes.
+    Rapscallion. The retained illustrations are reference artwork, not game-ready meshes.
    Modeling workflow: one character, one front-facing full-body T-pose per Meshy upload; no
     multi-character sheets or multiple camera angles. Simplify eyewear, dangling accessories or
     small props for reconstruction only where needed, without redesigning character identity.
 
-CHANGE LOG — 2026-11-08: Appended five supplied crew portraits/dossiers and production notes
-for Nova, Vesper Vale, Rhea Korr, Jenny and Tessa Vane; preserved previously documented §24
+CHANGE LOG — 2026-11-08: Retained crew portraits/dossiers and production notes
+for Nova, Vesper Vale, Rhea Korr and Jenny; preserved previously documented §24
 personal-history proposals and §25 Grinthrel rules. No retroactive changes to BLACKGLASS
 mystery, other species or protagonist status.
 
