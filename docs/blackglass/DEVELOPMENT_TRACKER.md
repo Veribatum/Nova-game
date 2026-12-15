@@ -521,3 +521,8 @@ Captain supplied six Finder screenshots showing the following source folders and
 | Black market | The Broker.glb | The Broker |
 
 Total: 26 visible GLBs (25 character/robot models plus one shield), excluding contents of unrigged subfolders. This includes the eight previously recorded Legion frames, not an additional eight. Bastion shield download is now confirmed by screenshot. No Bruiser model; concept archived. No new role assigned to violet operative. No production installation implied. Next technical-art pass should inspect actual source paths, rigs, materials and backup contents before integrating; preserve existing production assets. Riggs continues 018A until editor release.
+
+
+## December 15, 2026 — Rapscallion final owner selection
+
+Captain retains his original Rapscallion as the official player hub and rejects Rapscallion II alternatives 018A/018B/018C for artistic acceptance. Preserve all concept checkpoints for reference; no replacement or further redesign authorized. Original production scene: `res://levels/rapscallion_ship/Rapscallion_Interior.tscn`. Desired identity remains Millennium Falcon, Milano, Cowboy Bebop and Firefly-inspired mercenary personality. 018C delivered as isolated concept; Riggs reports 42/42 traversal, 4/4 station previews, 67/67 route targets, 111 protected hashes passed, editor released; station interfaces previews only. These are developer-reported results, not independent HQ runtime verification. Recovery: `/Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/BLACKGLASS_018C`. Close alternative ship exploration and retain original production vessel. No further ship construction without Captain authorization.
