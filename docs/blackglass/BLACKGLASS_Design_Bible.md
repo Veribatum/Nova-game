@@ -6164,3 +6164,10 @@ Captain-selected visual layout: three specialization tabs, left portrait and poi
 
 Captain-selected expanded interface reference. Retain the same portrait, tabs, progression layout and selected-ultimate detail panel as the collapsed view. Upgrade labels and counts pictured are illustrative; written mechanics and final balancing govern.
 
+## December 15, 2026 — Stealth skill tree UI reference
+
+### Ghost — collapsed view
+
+![Approved Ghost collapsed skill-tree UI](234E36F9-FB72-4F19-97E3-E67AB29A130D.png)
+
+Captain-selected interface reference. Preserve the established three-panel augmentation matrix, violet Ghost identity, helmetless hooded Nova, and Specter detail artwork. Progression: Active Camouflage (1 SP) → Specter or Huntress (2 SP each) → Mirage (1 SP) → Doppelgänger (1 SP). Standard upgrades cost 1 SP and expand independently after purchase. Artwork is the interface reference; written mechanics govern. No production implementation authorized.
