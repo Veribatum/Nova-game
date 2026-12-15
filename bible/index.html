@@ -114,6 +114,8 @@ const warpathCurrent=ultimateExpansion.slice(ultimateExpansion.indexOf('### Warp
 const ghostCurrent=ultimateExpansion.slice(ultimateExpansion.indexOf('### Ghost Protocol'),ultimateExpansion.indexOf('### Legion Protocol'));
 const legionCurrent=ultimateExpansion.slice(ultimateExpansion.indexOf('### Legion Protocol'),ultimateExpansion.indexOf('### Progression and implementation boundaries'));
 add('Warpath Protocol','Technology',warpathCurrent,'Ravager · Devastator','warpath-protocol');
+const warpathSkillUI=between(/^## December 15, 2026 — Combat skill tree UI reference/m,/^## /m);
+add('Combat — Warpath skill tree','Skill trees',warpathSkillUI,'Approved interface reference · collapsed view','warpath-skill-ui');
 const stealthSkillCurrent=between(/^## December 15, 2026 — Stealth skill tree and expandable upgrade architecture/m,/^## /m);
 add('Ghost Protocol','Technology',ghostCurrent+'\n\n'+stealthSkillCurrent,'Specter · Huntress · current equipment','ghost-protocol');
 add('Stealth — current skill tree','Skill trees',stealthSkillCurrent+'\n\n'+ghostCurrent,'Active Camouflage · Specter / Huntress · Mirage · Doppelgänger','stealth-current');
