@@ -6087,3 +6087,9 @@ Captain-directed Legion cinematic: the camera pans around Nova while she types i
 Captain uploaded the approved helmetless Huntress concept to GitHub (PNG, not WEBP). Written seven-arrow roster and 12 base shared charges override outdated artwork labels.
 
 ![Approved Huntress visual reference](64F735D5-F42E-4D48-AD04-622458DAB4BA.png)
+
+## December 15, 2026 — Warpath Protocol: Devastator artwork
+
+Captain supplied and designated the uploaded Devastator concept as the visual reference. Preserve the existing Warpath design and activation cinematic; artwork does not supersede written mechanics. Deadeye is not an active ultimate configuration.
+
+![Approved Devastator visual reference](9B7DC66F-561A-4AE8-991F-6E7A00C127F5.png)
