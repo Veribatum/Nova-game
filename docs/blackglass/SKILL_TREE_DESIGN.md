@@ -195,6 +195,8 @@ Experimental powered armor; black armor with crimson energy channels, Nova wrist
 **Third configuration:** reserved, not approved. Chronos, Cataclysm, Dreadnought, Reactor, Titan and Vengeance were explored but not selected. Deadeye historical design remains recoverable; possible future relationship to Warpath undecided.
 
 ### Ghost Protocol — Stealth
+
+**Current equipment progression (December 15 owner revision):** Active Camouflage → Specter or Huntress → Mirage (holographic decoy) → Doppelgänger (holographic disguise). Blink retired; Tech third equipment slot open. Equipment and standard upgrades cost 1 SP; ultimates cost 2 SP. Purchased nodes expand/collapse optional upgrade branches. See latest Stealth skill tree entry for details.
 Retains experimental enhanced camouflage and approved visual appearance. Two distinct configurations.
 
 **Specter:** original Ghost concept, close-range stealth gameplay. Select eligible NPC; enhanced cloak activates; scripted cinematic elimination; return to normal gameplay under enhanced cloak; subsequent qualifying in-game stealth eliminations extend duration up to a finite standard cap. **Eternal Ghost** black market enhancement removes that cap but still requires maintaining the gameplay loop; not unconditional permanent invisibility. Preserve Nova wristblade identity and approved camouflage visuals. Reconcile existing progression (additional eligible cinematic targets, duration, recharge) and prior black market modifications rather than silently removing them.
@@ -305,3 +307,19 @@ Captain-directed Legion cinematic: the camera pans around Nova while she types i
 Captain uploaded the approved helmetless Huntress concept to GitHub (PNG, not WEBP). Written seven-arrow roster and 12 base shared charges override outdated artwork labels.
 
 ![Approved Huntress visual reference](64F735D5-F42E-4D48-AD04-622458DAB4BA.png)
+
+## December 15, 2026 — Stealth skill tree and expandable upgrade architecture
+
+Captain approves moving Doppelgänger from Tech to Stealth in place of Blink, whose traversal role overlaps Huntress Grapple. Current Stealth progression: Active Camouflage (1 SP) -> choose Specter or Huntress (2 SP each, either unlock permits progression; both can be purchased) -> Mirage (1 SP) -> Doppelgänger (1 SP). Tech retains Aeris and Sentinel; third equipment slot undecided. Singularity and Blink are historical, not active. No automatic replacement of Tech slot.
+
+Purchased equipment and ultimate nodes retain their identity and can independently expand/collapse optional upgrade side branches. Side branches do not reconverge or gate main progression. Each standard upgrade costs 1 SP. Black market purchases are separate and not displayed in this tree. Preserve one equipped ultimate and two interchangeable equipment slots; no free reset button (existing paid black-market respec remains). Use the approved Warpath three-panel UI layout, violet Ghost accents and helmetless, hooded Nova artwork for both Ghost configurations.
+
+| Node | Standard upgrade design (existing or proposed for concept review) |
+| --- | --- |
+| Active Camouflage | Duration; recharge; movement efficiency; energy efficiency (existing roster) |
+| Specter | Extended cloak duration; qualifying sustain extension; additional cinematic target capacity; faster recharge (proposed presentation roster, final tuning open) |
+| Huntress | Shared quiver capacity; bow draw speed; arrow effectiveness; faster recharge (proposed presentation roster, final tuning open) |
+| Mirage | Projection duration; additional projections; deployment range; recharge (existing roster) |
+| Doppelgänger | Disguise duration; recharge; disguise stability; expanded eligible identities (proposed, not approved mechanics) |
+
+Doppelgänger is targeted holographic NPC disguise or default common-unit disguise when untargeted; social stealth distinct from Mirage decoys and camouflage. Earlier same-name Mirage black market modification is historical naming conflict to resolve separately. Huntress retains 12 shared base arrows, no duration timer, four standard arrow types and three black market types. Specter retains capped sustain and manual hotkey targeting. Both hooded and unhelmeted, with hood materializing during pull-up. Proposed four upgrades per node yield 27 SP to complete Stealth (3 equipment + 4 ultimate + 20 upgrades), subject to approval of detailed upgrade roster. No production change or developer orders authorized.
