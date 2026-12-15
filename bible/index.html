@@ -123,7 +123,8 @@ add('Stealth — current skill tree','Skill trees',stealthSkillUI+'\n\n'+stealth
 const techCurrent=between(/^## December 15, 2026 — Tech equipment: Regeneration Field approval/m,/^## /m);
 add('Legion Protocol','Technology',legionCurrent+'\n\n'+legion,'Approved Legion artwork · eight frames · cinematic arrival','legion-protocol');
 add('Legion Protocol','Skill trees',legionCurrent+'\n\n'+legion,'Approved Legion artwork · sole Tech ultimate','legion-ultimate');
-add('Tech — current equipment and progression','Skill trees',techCurrent+'\n\n'+legionCurrent,'Aeris · Legion · Sentinel · Regeneration Field','tech-current');
+const techSkillUI=between(/^## December 15, 2026 — Tech skill tree UI reference/m,/^## /m);
+add('Tech — current equipment and progression','Skill trees',techSkillUI+'\n\n'+techCurrent+'\n\n'+legionCurrent,'Approved collapsed interface · Aeris · Legion · Sentinel · Regeneration Field','tech-current');
 add('Regeneration Field','Technology',techCurrent,'Health · ammunition · equipment regeneration','regeneration-field');
 add('Regeneration Field modifications','Black market',techCurrent,'Mobile Nexus · Phoenix Protocol','regeneration-field-mods');
 for(const [name,body,next] of [['Ravager',warpathCurrent,'Devastator'],['Devastator',warpathCurrent,'Third configuration'],['Specter',ghostCurrent,'Huntress'],['Huntress',ghostCurrent,'Third configuration']]){const a=body.indexOf('**'+name+':**'),b=body.indexOf('**'+next+':**',a+1);if(a>=0)add(name,'Skill trees',body.slice(a,b<0?body.length:b),'Approved artwork · current configuration',slug(name));}
