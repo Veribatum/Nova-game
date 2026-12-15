@@ -117,7 +117,11 @@ add('Warpath Protocol','Technology',warpathCurrent,'Ravager · Devastator','warp
 const stealthSkillCurrent=between(/^## December 15, 2026 — Stealth skill tree and expandable upgrade architecture/m,/^## /m);
 add('Ghost Protocol','Technology',ghostCurrent+'\n\n'+stealthSkillCurrent,'Specter · Huntress · current equipment','ghost-protocol');
 add('Stealth — current skill tree','Skill trees',stealthSkillCurrent+'\n\n'+ghostCurrent,'Active Camouflage · Specter / Huntress · Mirage · Doppelgänger','stealth-current');
+const techCurrent=between(/^## December 15, 2026 — Tech equipment: Regeneration Field approval/m,/^## /m);
 add('Legion Protocol','Technology',legionCurrent+'\n\n'+legion,'Eight active frames · cinematic arrival','legion-protocol');
+add('Tech — current equipment and progression','Skill trees',techCurrent+'\n\n'+legionCurrent,'Aeris · Legion · Sentinel · Regeneration Field','tech-current');
+add('Regeneration Field','Technology',techCurrent,'Health · ammunition · equipment regeneration','regeneration-field');
+add('Regeneration Field modifications','Black market',techCurrent,'Mobile Nexus · Phoenix Protocol','regeneration-field-mods');
 for(const [name,body,next] of [['Ravager',warpathCurrent,'Devastator'],['Devastator',warpathCurrent,'Third configuration'],['Specter',ghostCurrent,'Huntress'],['Huntress',ghostCurrent,'Third configuration']]){const a=body.indexOf('**'+name+':**'),b=body.indexOf('**'+next+':**',a+1);if(a>=0)add(name,'Skill trees',body.slice(a,b<0?body.length:b),'Approved artwork · current configuration',slug(name));}
 add('Ultimate enhancements — current review','Black market',ultimateExpansion,'Configuration-specific enhancements pending; prior totals historical','ultimate-enhancements-current');
 add('Equipment and ultimate modifications','Black market',reconciled,'Historical purchase roster · ultimate redesign pending reconciliation');
