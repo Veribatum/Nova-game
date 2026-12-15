@@ -6185,3 +6185,10 @@ Captain-selected expanded interface reference. Preserve the same three-panel lay
 ![Approved Legion collapsed skill-tree UI](ACDABAD7-7736-4601-998C-043BEB004D20.png)
 
 Captain-selected interface reference: cyan Tech identity, established three-panel layout and Legion Protocol artwork in the selected-ability panel. Main progression: Aeris (1 SP) → Legion Protocol (2 SP) → branching Sentinel and Regeneration Field (1 SP each). Operator is included with Legion; additional frame and capacity unlocks are separate standard upgrades. Purchased nodes expand independently into optional upgrade bars, each costing 1 SP; black-market modifications remain separate. Artwork is authoritative for interface styling, not final upgrade counts or mechanics. No production implementation authorized.
+
+### Legion — expanded view
+
+![Approved Legion expanded skill-tree UI](254DF60A-ECAE-4FE0-BFB0-9113CABDF176.png)
+
+Captain-selected expanded interface reference. Preserve cyan styling, Legion detail artwork, and Aeris → Legion Protocol → Sentinel and Regeneration Field progression. Optional upgrade bars do not gate main progression. Operator is included at initial Legion unlock; Medic, Engineer, Bastion, two-unit capacity and three-unit capacity are separate unlocks; recharge remains subject to final roster reconciliation. Pictured upgrade labels, counts and reset control are illustrative and do not override written mechanics or paid black-market respec. No production implementation authorized.
+
