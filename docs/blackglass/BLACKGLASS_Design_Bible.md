@@ -6093,3 +6093,9 @@ Captain uploaded the approved helmetless Huntress concept to GitHub (PNG, not WE
 Captain supplied and designated the uploaded Devastator concept as the visual reference. Preserve the existing Warpath design and activation cinematic; artwork does not supersede written mechanics. Deadeye is not an active ultimate configuration.
 
 ![Approved Devastator visual reference](9B7DC66F-561A-4AE8-991F-6E7A00C127F5.png)
+
+## December 15, 2026 — Warpath Protocol: Ravager artwork
+
+Captain selected the second Ravager concept board as the visual reference: full-body segmented powered armor, angular helmet, exposed auburn ponytail, crimson energy channels and Bunny-and-crossbones identity. Extreme damage reduction and exceptional mobility are the defining gameplay and visual priorities. Preserve the athletic silhouette and contrast with the heavier Devastator configuration. The previously discussed 75–80% damage reduction remains provisional; artwork does not finalize statistics, upgrade effects or duration extensions. Preserve the documented Warpath activation cinematic and existing gameplay design.
+
+![Approved Ravager visual reference](7B123480-568F-45AF-8746-26B2D8AB0EFD.png)
