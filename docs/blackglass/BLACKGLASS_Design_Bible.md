@@ -5994,6 +5994,11 @@ Current design supersedes timed precision-cloak description above: helmetless No
 **Third configuration:** reserved. Wraith, Eclipse, Nightmare, Paradox, Puppeteer, Chameleon and Blackout were explored but not selected. Future design must be genuinely distinct and work in interior and exterior environments.
 
 ### Legion Protocol — Tech
+
+![Approved Legion Protocol visual reference](C8CC055A-5660-4C5E-93F1-8ABDF3798EEF.png)
+
+Captain-selected Legion Protocol concept board (December 15, 2026): Nova commands the robotic frames through her wrist interface. The board is the visual reference for the roster and materialization presentation, not a revision of written mechanics. Its printed Legion Specter label is historical; the current frame name is Wraith. Revenant's mechanics remain undecided. The current eight-frame roster and approved activation direction govern; illustrated core actions do not authorize new gameplay systems.
+
 Captain-directed activation: camera pans around Nova as she types into her wrist computer; selected frame steps forward while materializing, facing camera; camera returns behind Nova and control resumes. Multi-frame choreography remains open.
 Preserve existing design, one to three summoned units and individually selectable squad configurations. The submitted expansion memo repeats an older nine-frame roster (Operator, Medic, Engineer, Bastion; Bruiser, Specter, Overseer, Phantom, Revenant). **Roster conflict explicitly flagged:** Captain's later asset-download decision in this project removed unmade Bruiser and renamed Legion Specter to Wraith, with eight downloaded frames and separate Bastion shield confirmed in Finder screenshots. Because the memo explicitly requests no Legion redesign, retain the last confirmed eight-frame active asset roster pending Captain clarification; archive Bruiser, do not assign new generation or restore it silently. Revenant mechanics remain deferred. Ghost Specter is distinct from Legion Wraith (formerly Specter); use distinct internal IDs and preserve legacy references.
 
