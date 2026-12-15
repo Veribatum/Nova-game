@@ -6078,3 +6078,12 @@ Captain selects hooded, unhelmeted Huntress visual direction to distinguish BLAC
 Captain's description, verbatim: "The animation would spin around her while she pulls the hood over her head as it materializes and flicks the bow out and the quiver materializes". Interpret the spin as the cinematic camera orbit, then return to player control. No helmet. No additional choreography or balance changes approved.
 
 Original artwork attachment: 64F735D5-F42E-4D48-AD04-622458DAB4BA.webp (Captain's December 15 upload). Repository binary upload pending; do not substitute an earlier helmeted concept.
+
+
+## December 15, 2026 — Legion activation and Huntress artwork confirmation
+
+Captain-directed Legion cinematic: the camera pans around Nova while she types into her wrist computer; a selected Legion frame steps forward while materializing, facing the camera; the camera pans back behind Nova and returns control. Adaptation for two or three frames remains a presentation task; no new armor requirement or gameplay change is approved. Warpath retains shared fist-to-palm activation with configuration-specific ending; Ghost shared hood gesture for Specter is a candidate pending explicit approval, Huntress hood animation already approved. Preserve existing mechanics and assignments.
+
+Captain uploaded the approved helmetless Huntress concept to GitHub (PNG, not WEBP). Written seven-arrow roster and 12 base shared charges override outdated artwork labels.
+
+![Approved Huntress visual reference](64F735D5-F42E-4D48-AD04-622458DAB4BA.png)
