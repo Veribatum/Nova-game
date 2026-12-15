@@ -277,3 +277,8 @@ Candidate progression for later review: 12/15/18 shared charges, Energy Efficien
 ## December 15, 2026 — Doppelgänger replaces Singularity
 
 Captain directs replacement of Singularity with Doppelgänger in the Tech equipment roster. Doppelgänger is a fictional holographic disguise ability: targeted activation adopts the visual identity of a selected NPC, including officer/specialist archetypes; untargeted activation adopts a common unit appearance. Social stealth is its gameplay identity, distinct from Active Camouflage. Preserve historical Singularity documentation; its existing upgrade branch is retired from active planning pending replacement design. Tech equipment roster: Aeris, Sentinel, Doppelgänger. Duration, eligibility, NPC recognition rules, progression, black market upgrades and balancing remain undecided. No implementation authorization or change to active developer assignments.
+
+
+## December 15, 2026 — Huntress arrow roster revision
+
+Captain replaces Zipline with Blackout because Grapple already provides traversal. Current six fictional game arrow abilities: standard Grapple (valid surface traversal or automatic assassination animation on an eligible NPC), Frenzy (NPC faction-hostility status), Demolition (area damage); black market unlocks Gravity (localized zero-gravity game field), Marionette (temporary eligible NPC possession), Blackout (EMP-style electronic/robotic game status effect). Preserve shared finite ammunition pool, provisional 12 total, no ultimate duration timer. Exact eligibility, effect durations, prices, progression and balance remain open. Zipline archived, not active. This supersedes earlier arrow roster; Specter and developer assignment priorities unchanged. No implementation authorization.
