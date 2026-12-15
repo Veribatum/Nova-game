@@ -6149,3 +6149,11 @@ Doppelgänger is targeted holographic NPC disguise or default common-unit disgui
 ## December 15, 2026 — Tech equipment: Regeneration Field approval
 
 Captain approves Regeneration Field as the third Tech equipment alongside Aeris and Sentinel. It deploys a nanotechnology field that restores Nova's health, reconstructs ammunition and accelerates equipment regeneration. Exact rates, radius, duration, ultimate recharge exclusion and individual standard upgrades remain design proposals pending confirmation. Hive and other alternatives are not active equipment. Legion is the sole Tech ultimate (2 SP), including Operator at initial unlock; Medic, Engineer, Bastion, two-unit capacity and three-unit capacity are separate standard upgrades (1 SP each); previously documented recharge upgrade remains subject to final roster reconciliation. Black-market frames remain separate. **Approved black-market modifications:** Mobile Nexus — the regeneration field follows Nova instead of remaining stationary; Phoenix Protocol — fatal damage within the active field triggers a revival and consumes its remaining field energy. Overclock, Infinite Magazine and Network Synchronization are archived alternatives, not selected upgrades. Revival health, cooldown, stacking and balance remain open. Standard field is stationary; Mobile Nexus removes this limitation. Black-market upgrades are excluded from the standard skill tree. No production implementation or developer reassignment authorized.
+
+## December 15, 2026 — Combat skill tree UI reference
+
+### Warpath — collapsed view
+
+![Approved Warpath collapsed skill-tree UI](3182572C-29FF-4EEF-B68A-1CDCCA5EC283.png)
+
+Captain-selected visual layout: three specialization tabs, left portrait and point legend, central progression nodes with expandable upgrade branches, right selected-ability artwork and details. Warpath progression: Thumper (Heavy Ordnance, 1 SP), Ravager or Devastator (2 SP each), Aegis (Riot Shield, 1 SP), Shockwave (1 SP). Ordinary upgrades cost 1 SP. The artwork is authoritative for interface styling, not final upgrade counts, names or mechanics. The pictured Unrelenting Force label refers to Shockwave; the pictured reset control does not supersede the existing paid black-market respec design. Expanded view will be documented when uploaded. No production implementation authorized.
