@@ -176,3 +176,46 @@ Captain adopts Wraith as the name for Concept C. Distinguish Wraith's covert ope
 Recommended source location from earlier discussion: /Volumes/BLACKGLASS/Nova Game/assets/models/Legion/ . Captain confirms a Legion folder in the main asset area, but the screenshot does not establish its absolute path. Exact location to confirm at handoff. Separate Bastion shield download is not established by this screenshot. Rig, mesh, texture and animation validation remain pending; do not equate downloaded GLB with production readiness.
 
 Captain is downloading an upgraded Vesper model, Major Bunny and other crew assets into a new Crew folder in the same source asset area, and syndicate leaders into a new Syndicate folder. These are in-progress owner plans, not confirmed downloads. Preserve prior approved Vesper assets. Await filenames/photos before recording completion. Riggs continues 018A; no shared Godot reassignment authorized.
+
+
+## December 14, 2026 — Ultimate Protocol Expansion: Warpath and Ghost
+
+**Owner-directed design revision — implementation pending.** This dated entry supersedes conflicting earlier ultimate architecture. Preserve all historical Deadeye and Ghost designs, approved assets and implementation milestones. Do not interrupt active assignments or install changes without separate authorization.
+
+### Shared architecture
+Combat: Warpath Protocol; Stealth: Ghost Protocol; Tech: Legion Protocol. Each signature ultimate has selectable configurations with transformative gameplay, distinct visuals, brief satisfying activation sequences and meaningful progression. One equipped ultimate at a time; configuration selection and loadout preparation aboard Rapscallion. Standard configuration unlocks through skill-tree progression; exceptional enhancements through black market commerce. Support interior and exterior gameplay; return full player control after cinematic activation. No forced numerical symmetry, unnecessary restrictions, new final statistics, prices, cooldowns, costs or prerequisite graphs.
+
+### Warpath Protocol — Combat
+Experimental powered armor; black armor with crimson energy channels, Nova wristblade design language, prominent Bunny insignia on back, distinct silhouettes, powerful materialization and deactivation. Shared activation: holster conventional weapons, slam fist into opposite palm, cinematic camera rotation, materialize armor, illuminate crimson systems, manifest configuration equipment, return to normal third-person gameplay.
+
+**Ravager:** athletic, aggressive melee berserker armor; conventional firearms holstered; oversized crimson energy forearm blades, responsive melee, rapid movement, assisted in-game melee targeting, impactful ragdoll reactions, energy trails and continuous control. Substantial damage resistance (owner's provisional 75–80% reduction is not final). Candidate progression: duration, resistance, responsiveness, movement, blade effects and recharge. Conditional duration extensions and exceptional black market enhancements open. Must feel like a different playable version of Nova, not a damage buff.
+
+**Devastator:** heavier mobile armored game platform, retaining player movement and aiming; two independently operating shoulder-mounted fictional systems, materialized heavy weapon (minigun candidate), substantial protection, distinctive animation and effects, limited duration. Heavy weapon choice, duration and resource model undecided. Keep human-scale compatibility with corridors, facilities, arenas, exterior environments and standard traversal; no flight or oversized transformation. Candidate progression: duration, heavy weapon performance, shoulder-system capabilities, resilience, movement efficiency and recharge. Black market enhancements open.
+
+**Third configuration:** reserved, not approved. Chronos, Cataclysm, Dreadnought, Reactor, Titan and Vengeance were explored but not selected. Deadeye historical design remains recoverable; possible future relationship to Warpath undecided.
+
+### Ghost Protocol — Stealth
+Retains experimental enhanced camouflage and approved visual appearance. Two distinct configurations.
+
+**Specter:** original Ghost concept, close-range stealth gameplay. Select eligible NPC; enhanced cloak activates; scripted cinematic elimination; return to normal gameplay under enhanced cloak; subsequent qualifying in-game stealth eliminations extend duration up to a finite standard cap. **Eternal Ghost** black market enhancement removes that cap but still requires maintaining the gameplay loop; not unconditional permanent invisibility. Preserve Nova wristblade identity and approved camouflage visuals. Reconcile existing progression (additional eligible cinematic targets, duration, recharge) and prior black market modifications rather than silently removing them.
+
+**Huntress:** ranged precision gameplay using enhanced camouflage and materialized energy bow. Successful headshots are the owner's proposed qualifying game event for maintaining cloak; exact eligibility, extension and whether elimination is required remain open. Distinct dark mechanical BLACKGLASS bow with illuminated materializing components, draw/release/deactivation effects, brief cloak-and-bow activation cinematic and prompt return of control. Exact choreography undecided; do not copy Destiny Nightstalker presentation. Candidate progression: cloak duration, bow responsiveness, precision reward conditions, recharge and energy effects. Exceptional Huntress-specific black market enhancement remains open, not a simple duplicate of Eternal Ghost.
+
+**Third configuration:** reserved. Wraith, Eclipse, Nightmare, Paradox, Puppeteer, Chameleon and Blackout were explored but not selected. Future design must be genuinely distinct and work in interior and exterior environments.
+
+### Legion Protocol — Tech
+Preserve existing design, one to three summoned units and individually selectable squad configurations. The submitted expansion memo repeats an older nine-frame roster (Operator, Medic, Engineer, Bastion; Bruiser, Specter, Overseer, Phantom, Revenant). **Roster conflict explicitly flagged:** Captain's later asset-download decision in this project removed unmade Bruiser and renamed Legion Specter to Wraith, with eight downloaded frames and separate Bastion shield confirmed in Finder screenshots. Because the memo explicitly requests no Legion redesign, retain the last confirmed eight-frame active asset roster pending Captain clarification; archive Bruiser, do not assign new generation or restore it silently. Revenant mechanics remain deferred. Ghost Specter is distinct from Legion Wraith (formerly Specter); use distinct internal IDs and preserve legacy references.
+
+| Combat — Warpath | Stealth — Ghost | Tech — Legion (last confirmed roster) |
+| --- | --- | --- |
+| Ravager | Specter | Operator |
+| Devastator | Huntress | Medic |
+| Reserved | Reserved | Engineer |
+| | | Bastion |
+| | | Wraith |
+| | | Overseer |
+| | | Phantom |
+| | | Revenant |
+
+### Progression and implementation boundaries
+Earlier totals of 64 standard nodes and 33 black market options (subsequently 32 after Bruiser removal, before this redesign) are historical planning figures, not current finalized totals. Reconcile after configuration-specific progression and black market enhancements are designed. Preserve existing nine ordinary equipment items, their upgrade branches, two interchangeable equipment slots, and campaign target of 1.5–2 equivalent skill trees unless separately revised. No final numerical tuning or third configuration is authorized. No immediate production implementation or developer reassignment authorized.
