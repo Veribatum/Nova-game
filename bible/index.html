@@ -105,6 +105,9 @@ const unified=between(/^## December 14, 2026 — Ghost Protocol expansion and un
 add('Equipment and progression','Skill trees',progression,'Nine equipment items · three specializations');
 add('Standard skill nodes','Skill trees',reconciled,'Historical count: 64 · ultimate redesign pending reconciliation');
 const ultimateExpansion=between(/^## December 14, 2026 — Ultimate Protocol Expansion: Warpath and Ghost/m,/^## /m);
+const ultimateTradeoffs=between(/^## December 14, 2026 — Ultimate configuration trade-offs and competing concept art/m,/^## /m);
+add('Ultimate configuration trade-offs','Skill trees',ultimateTradeoffs,'Candidate advantages and disadvantages · all four art pairs under review','ultimate-tradeoffs');
+add('Ultimate armor concepts — HQ vs Rum Island','Technology',ultimateTradeoffs,'Eight concept boards · visual selection pending','ultimate-art-review');
 add('Ultimate protocols — current design','Skill trees',ultimateExpansion,'Warpath · Ghost · Legion | Owner revision, implementation pending','ultimate-expansion');
 add('Ultimate progression — historical designs','Skill trees',unified+'\n\n'+between(/^## December 14, 2026 — Legion Protocol frame roster and Deadeye expansion/m,/^## /m),'Historical · superseded where conflicting');
 add('Warpath Protocol','Technology',ultimateExpansion,'Ravager · Devastator · third reserved','warpath-protocol');
