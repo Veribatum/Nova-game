@@ -6156,4 +6156,11 @@ Captain approves Regeneration Field as the third Tech equipment alongside Aeris 
 
 ![Approved Warpath collapsed skill-tree UI](3182572C-29FF-4EEF-B68A-1CDCCA5EC283.png)
 
-Captain-selected visual layout: three specialization tabs, left portrait and point legend, central progression nodes with expandable upgrade branches, right selected-ability artwork and details. Warpath progression: Thumper (Heavy Ordnance, 1 SP), Ravager or Devastator (2 SP each), Aegis (Riot Shield, 1 SP), Shockwave (1 SP). Ordinary upgrades cost 1 SP. The artwork is authoritative for interface styling, not final upgrade counts, names or mechanics. The pictured Unrelenting Force label refers to Shockwave; the pictured reset control does not supersede the existing paid black-market respec design. Expanded view will be documented when uploaded. No production implementation authorized.
+Captain-selected visual layout: three specialization tabs, left portrait and point legend, central progression nodes with expandable upgrade branches, right selected-ability artwork and details. Warpath progression: Thumper (Heavy Ordnance, 1 SP), Ravager or Devastator (2 SP each), Aegis (Riot Shield, 1 SP), Shockwave (1 SP). Ordinary upgrades cost 1 SP. The artwork is authoritative for interface styling, not final upgrade counts, names or mechanics. The pictured Unrelenting Force label refers to Shockwave; the pictured reset control does not supersede the existing paid black-market respec design. Purchased abilities expand independently into optional horizontal upgrade bars; these do not reconnect into or gate the main progression. No production implementation authorized.
+
+### Warpath — expanded view
+
+![Approved Warpath expanded skill-tree UI](B7D6CB8E-885B-47DA-A56B-260F413B41F6.png)
+
+Captain-selected expanded interface reference. Retain the same portrait, tabs, progression layout and selected-ultimate detail panel as the collapsed view. Upgrade labels and counts pictured are illustrative; written mechanics and final balancing govern.
+
