@@ -118,7 +118,8 @@ const warpathSkillUI=between(/^## December 15, 2026 — Combat skill tree UI ref
 add('Combat — Warpath skill tree','Skill trees',warpathSkillUI,'Approved interface reference · collapsed and expanded views','warpath-skill-ui');
 const stealthSkillCurrent=between(/^## December 15, 2026 — Stealth skill tree and expandable upgrade architecture/m,/^## /m);
 add('Ghost Protocol','Technology',ghostCurrent+'\n\n'+stealthSkillCurrent,'Specter · Huntress · current equipment','ghost-protocol');
-add('Stealth — current skill tree','Skill trees',stealthSkillCurrent+'\n\n'+ghostCurrent,'Active Camouflage · Specter / Huntress · Mirage · Doppelgänger','stealth-current');
+const stealthSkillUI=between(/^## December 15, 2026 — Stealth skill tree UI reference/m,/^## /m);
+add('Stealth — current skill tree','Skill trees',stealthSkillUI+'\n\n'+stealthSkillCurrent+'\n\n'+ghostCurrent,'Approved collapsed interface · Active Camouflage · Specter / Huntress · Mirage · Doppelgänger','stealth-current');
 const techCurrent=between(/^## December 15, 2026 — Tech equipment: Regeneration Field approval/m,/^## /m);
 add('Legion Protocol','Technology',legionCurrent+'\n\n'+legion,'Approved Legion artwork · eight frames · cinematic arrival','legion-protocol');
 add('Legion Protocol','Skill trees',legionCurrent+'\n\n'+legion,'Approved Legion artwork · sole Tech ultimate','legion-ultimate');
