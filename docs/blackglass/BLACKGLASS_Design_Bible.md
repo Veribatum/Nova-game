@@ -5962,7 +5962,15 @@ Experimental powered armor; black armor with crimson energy channels, Nova wrist
 
 **Ravager:** athletic, aggressive melee berserker armor; conventional firearms holstered; oversized crimson energy forearm blades, responsive melee, rapid movement, assisted in-game melee targeting, impactful ragdoll reactions, energy trails and continuous control. Substantial damage resistance (owner's provisional 75–80% reduction is not final). Candidate progression: duration, resistance, responsiveness, movement, blade effects and recharge. Conditional duration extensions and exceptional black market enhancements open. Must feel like a different playable version of Nova, not a damage buff.
 
+Full-body segmented powered armor; extreme damage reduction and exceptional mobility. Shared Warpath activation ends with energy blades deploying.
+
+![Approved Ravager visual reference](7B123480-568F-45AF-8746-26B2D8AB0EFD.png)
+
 **Devastator:** heavier mobile armored game platform, retaining player movement and aiming; two independently operating shoulder-mounted fictional systems, materialized heavy weapon (minigun candidate), substantial protection, distinctive animation and effects, limited duration. Heavy weapon choice, duration and resource model undecided. Keep human-scale compatibility with corridors, facilities, arenas, exterior environments and standard traversal; no flight or oversized transformation. Candidate progression: duration, heavy weapon performance, shoulder-system capabilities, resilience, movement efficiency and recharge. Black market enhancements open.
+
+Shared Warpath activation ends with configuration-specific heavy equipment materialization; exact ending choreography remains open.
+
+![Approved Devastator visual reference](9B7DC66F-561A-4AE8-991F-6E7A00C127F5.png)
 
 **Third configuration:** reserved, not approved. Chronos, Cataclysm, Dreadnought, Reactor, Titan and Vengeance were explored but not selected. Deadeye historical design remains recoverable; possible future relationship to Warpath undecided.
 
@@ -5971,11 +5979,20 @@ Retains experimental enhanced camouflage and approved visual appearance. Two dis
 
 **Specter:** original Ghost concept, close-range stealth gameplay. Select eligible NPC; enhanced cloak activates; scripted cinematic elimination; return to normal gameplay under enhanced cloak; subsequent qualifying in-game stealth eliminations extend duration up to a finite standard cap. **Eternal Ghost** black market enhancement removes that cap but still requires maintaining the gameplay loop; not unconditional permanent invisibility. Preserve Nova wristblade identity and approved camouflage visuals. Reconcile existing progression (additional eligible cinematic targets, duration, recharge) and prior black market modifications rather than silently removing them.
 
+Current activation supersedes targeting-first description above: helmetless Nova pulls up the hood as it materializes, wristblade extends, enhanced camouflage activates, and control returns. Targeting is offered on hotkey press, not automatically.
+
+![Approved Specter visual reference](A4955ACC-7B7D-4660-9B07-3B4915FD26DE.png)
+
 **Huntress:** ranged precision gameplay using enhanced camouflage and materialized energy bow. Successful headshots are the owner's proposed qualifying game event for maintaining cloak; exact eligibility, extension and whether elimination is required remain open. Distinct dark mechanical BLACKGLASS bow with illuminated materializing components, draw/release/deactivation effects, brief cloak-and-bow activation cinematic and prompt return of control. Exact choreography undecided; do not copy Destiny Nightstalker presentation. Candidate progression: cloak duration, bow responsiveness, precision reward conditions, recharge and energy effects. Exceptional Huntress-specific black market enhancement remains open, not a simple duplicate of Eternal Ghost.
+
+Current design supersedes timed precision-cloak description above: helmetless Nova pulls up the hood as it materializes during camera orbit, flicks out the materializing bow, quiver materializes, control returns. Twelve shared base arrows, no duration timer; standard Phantom, Grapple, Frenzy, Demolition; black market Gravity, Marionette, Blackout.
+
+![Approved Huntress visual reference](64F735D5-F42E-4D48-AD04-622458DAB4BA.png)
 
 **Third configuration:** reserved. Wraith, Eclipse, Nightmare, Paradox, Puppeteer, Chameleon and Blackout were explored but not selected. Future design must be genuinely distinct and work in interior and exterior environments.
 
 ### Legion Protocol — Tech
+Captain-directed activation: camera pans around Nova as she types into her wrist computer; selected frame steps forward while materializing, facing camera; camera returns behind Nova and control resumes. Multi-frame choreography remains open.
 Preserve existing design, one to three summoned units and individually selectable squad configurations. The submitted expansion memo repeats an older nine-frame roster (Operator, Medic, Engineer, Bastion; Bruiser, Specter, Overseer, Phantom, Revenant). **Roster conflict explicitly flagged:** Captain's later asset-download decision in this project removed unmade Bruiser and renamed Legion Specter to Wraith, with eight downloaded frames and separate Bastion shield confirmed in Finder screenshots. Because the memo explicitly requests no Legion redesign, retain the last confirmed eight-frame active asset roster pending Captain clarification; archive Bruiser, do not assign new generation or restore it silently. Revenant mechanics remain deferred. Ghost Specter is distinct from Legion Wraith (formerly Specter); use distinct internal IDs and preserve legacy references.
 
 | Combat — Warpath | Stealth — Ghost | Tech — Legion (last confirmed roster) |
