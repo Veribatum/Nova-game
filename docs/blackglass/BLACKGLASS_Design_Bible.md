@@ -6099,3 +6099,9 @@ Captain supplied and designated the uploaded Devastator concept as the visual re
 Captain selected the second Ravager concept board as the visual reference: full-body segmented powered armor, angular helmet, exposed auburn ponytail, crimson energy channels and Bunny-and-crossbones identity. Extreme damage reduction and exceptional mobility are the defining gameplay and visual priorities. Preserve the athletic silhouette and contrast with the heavier Devastator configuration. The previously discussed 75–80% damage reduction remains provisional; artwork does not finalize statistics, upgrade effects or duration extensions. Preserve the documented Warpath activation cinematic and existing gameplay design.
 
 ![Approved Ravager visual reference](7B123480-568F-45AF-8746-26B2D8AB0EFD.png)
+
+## December 15, 2026 — Ghost Protocol: Specter revised visual and activation direction
+
+Captain approves helmetless Nova with Huntress-style hooded cloak, recognizable auburn hair and violet Ghost visual identity. During the activation cinematic the hood materializes simultaneously as Nova pulls it over her head, rather than appearing beforehand. The signature wristblade extends, then enhanced camouflage activates and player control returns. Target selection is offered upon a player hotkey press instead of automatically triggering slow time during activation. This supersedes the previous mandatory targeting-first activation flow. The exact key binding is not approved; artwork labels are illustrative. Preserve approved camouflage visuals, qualifying duration sustain and Eternal Ghost's removal of the standard sustain cap. Additional deep-cloak states pictured in artwork are not approved mechanics. Skippy's Level Two assignment remains first, followed by Specter; no immediate reassignment or production change authorized.
+
+![Approved Specter visual reference](A4955ACC-7B7D-4660-9B07-3B4915FD26DE.png)
