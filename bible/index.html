@@ -102,7 +102,7 @@ const legion=between(/^## December 14, 2026 — Legion Protocol/m,/^## /m);const
 const progression=between(/^## December 14, 2026 — Equipment roster and skill-tree progression/m,/^## /m);
 const reconciled=between(/^## December 14, 2026 — Reconciled standard skill nodes and black market equipment modifications/m,/^## /m);
 const unified=between(/^## December 14, 2026 — Ghost Protocol expansion and unified ultimate continuity/m,/^## /m);
-add('Equipment and progression','Skill trees',progression,'Nine equipment items · three specializations');
+add('Equipment and progression — historical','Skill trees',progression,'Historical roster · see current Stealth skill tree');
 add('Standard skill nodes','Skill trees',reconciled,'Historical count: 64 · ultimate redesign pending reconciliation');
 const ultimateExpansion=between(/^## December 14, 2026 — Ultimate Protocol Expansion: Warpath and Ghost/m,/^## /m);
 const ultimateTradeoffs=between(/^## December 14, 2026 — Ultimate configuration trade-offs and competing concept art/m,/^## /m);
@@ -114,7 +114,9 @@ const warpathCurrent=ultimateExpansion.slice(ultimateExpansion.indexOf('### Warp
 const ghostCurrent=ultimateExpansion.slice(ultimateExpansion.indexOf('### Ghost Protocol'),ultimateExpansion.indexOf('### Legion Protocol'));
 const legionCurrent=ultimateExpansion.slice(ultimateExpansion.indexOf('### Legion Protocol'),ultimateExpansion.indexOf('### Progression and implementation boundaries'));
 add('Warpath Protocol','Technology',warpathCurrent,'Ravager · Devastator','warpath-protocol');
-add('Ghost Protocol','Technology',ghostCurrent,'Specter · Huntress','ghost-protocol');
+const stealthSkillCurrent=between(/^## December 15, 2026 — Stealth skill tree and expandable upgrade architecture/m,/^## /m);
+add('Ghost Protocol','Technology',ghostCurrent+'\n\n'+stealthSkillCurrent,'Specter · Huntress · current equipment','ghost-protocol');
+add('Stealth — current skill tree','Skill trees',stealthSkillCurrent+'\n\n'+ghostCurrent,'Active Camouflage · Specter / Huntress · Mirage · Doppelgänger','stealth-current');
 add('Legion Protocol','Technology',legionCurrent+'\n\n'+legion,'Eight active frames · cinematic arrival','legion-protocol');
 for(const [name,body,next] of [['Ravager',warpathCurrent,'Devastator'],['Devastator',warpathCurrent,'Third configuration'],['Specter',ghostCurrent,'Huntress'],['Huntress',ghostCurrent,'Third configuration']]){const a=body.indexOf('**'+name+':**'),b=body.indexOf('**'+next+':**',a+1);if(a>=0)add(name,'Skill trees',body.slice(a,b<0?body.length:b),'Approved artwork · current configuration',slug(name));}
 add('Ultimate enhancements — current review','Black market',ultimateExpansion,'Configuration-specific enhancements pending; prior totals historical','ultimate-enhancements-current');
