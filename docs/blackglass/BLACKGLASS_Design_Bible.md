@@ -6069,3 +6069,12 @@ Captain approves adding Phantom Arrow, the basic silent energy arrow for fiction
 ## December 15, 2026 — Huntress hooded visual identity and activation
 
 Captain selects hooded, unhelmeted Huntress visual direction to distinguish BLACKGLASS from Destiny. Preserve Nova's recognizable face, auburn hair, black lightweight armor, violet accents, cloak and Bunny identity. Captain-directed cinematic: camera orbits Nova as hood/cloak materializes and she pulls the hood over her head, flicks out the materializing energy bow, and quiver materializes; return to player control. Holstering and precise camera timing are presentation candidates. Latest supplied Trickster Archer board shows seven arrow illustrations but inconsistent six-type headings and 10-arrow text; authoritative roster remains four standard plus three black market unlocks, provisional 12 shared arrows, no duration timer. Artwork is a visual reference, not approval of conflicting labels or extra mechanics. No helmet for Huntress. No implementation order or change to active assignments. Image binary not archived in repository.
+
+
+## December 15, 2026 — Huntress final base capacity and Captain's cinematic direction
+
+**Approved:** 12 shared arrows at base, no duration timer; seven types (Phantom, Grapple, Frenzy, Demolition standard; Gravity, Marionette, Blackout black market). The supplied updated Trickster Archer board is the selected visual reference: hooded, helmetless Nova, recognizable face and auburn hair, violet accents, lightweight black armor, cloak and Bunny insignia. Its printed 10-arrow and six-type labels are obsolete; written design governs.
+
+Captain's description, verbatim: "The animation would spin around her while she pulls the hood over her head as it materializes and flicks the bow out and the quiver materializes". Interpret the spin as the cinematic camera orbit, then return to player control. No helmet. No additional choreography or balance changes approved.
+
+Original artwork attachment: 64F735D5-F42E-4D48-AD04-622458DAB4BA.webp (Captain's December 15 upload). Repository binary upload pending; do not substitute an earlier helmeted concept.
