@@ -134,6 +134,9 @@ add('Legion specialist frames','Black market',between(/^### Black market special
 const tech=[['Active Camouflage',/Active Camouflage|cloaking device/i],['Deadeye Protocol (historical)',/Deadeye Protocol|Deadeye I\b/i],['Aeris companion drone',/\bAeris\b|Companion Drone/i],['Hacking & electronics',/hacking tool|robot conversion|System Override/i]];for(const [n,r] of tech)add(n,'Technology',extractTopic(n,r),'Source excerpts · see dated revisions');
 add('Weapons planning — species and acquisition review','Weapons',between(/^## December 14, 2026 — Weapons planning and Meshy acquisition review/m,/^## /m),'Current inventory, proposed visual directions and Meshy review queue','weapons-planning');
 add('Basic weapons — Infiltrator Package, ammunition and optics','Weapons',between(/^## December 14, 2026 — Basic human weapon customization and Infiltrator Package/m,/^## /m),'Captain-approved design direction · basic customization','basic-weapon-customization');
+const curatedArsenal=between(/^## December 15, 2026 — Curated racial arsenal and black market weapon direction/m,/^## /m);
+add('Curated racial arsenal — current design','Weapons',curatedArsenal,'Standard weapons · purchasable modifications · authored black market exclusives','curated-arsenal');
+add('Exclusive weapons — current direction','Black market',curatedArsenal,'Distinct models · no randomized loot','exclusive-weapons');
 const upgradeReview=between(/^## December 14, 2026 — Proposed weapon customization review queue/m,/^## /m);
 add('Proposed upgrades — review queue','Weapons',upgradeReview,'Draft · five sections for individual review','proposed-upgrades');
 for(const [i,name] of ['Standard attachments','Standard weapon upgrades','Black market weapon modifications','Exotic weapons','Acquisition and compatibility'].entries()){
