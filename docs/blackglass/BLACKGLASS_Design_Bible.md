@@ -6178,3 +6178,10 @@ Captain-selected interface reference. Preserve the established three-panel augme
 
 Captain-selected expanded interface reference. Preserve the same three-panel layout, violet accents, helmetless Nova artwork, and Specter detail panel as the collapsed view. Upgrades expand as optional side branches and do not gate the main progression. Pictured upgrade counts, values and reset controls are illustrative; written design and paid black-market respec rules govern. No production implementation authorized.
 
+## December 15, 2026 — Tech skill tree UI reference
+
+### Legion — collapsed view
+
+![Approved Legion collapsed skill-tree UI](ACDABAD7-7736-4601-998C-043BEB004D20.png)
+
+Captain-selected interface reference: cyan Tech identity, established three-panel layout and Legion Protocol artwork in the selected-ability panel. Main progression: Aeris (1 SP) → Legion Protocol (2 SP) → branching Sentinel and Regeneration Field (1 SP each). Operator is included with Legion; additional frame and capacity unlocks are separate standard upgrades. Purchased nodes expand independently into optional upgrade bars, each costing 1 SP; black-market modifications remain separate. Artwork is authoritative for interface styling, not final upgrade counts or mechanics. No production implementation authorized.
