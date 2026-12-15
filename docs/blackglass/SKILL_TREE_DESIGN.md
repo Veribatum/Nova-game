@@ -252,3 +252,23 @@ Review direction: HQ Warpath has more angular aggressive helmets; Rum Island's c
 
 ### Open decisions
 Select final silhouettes, helmet/hood treatment, insignia variants, bow materialization and cloak presentation; choose sustain rules and meaningful strengths/weaknesses through prototyping. Shadow Archer is a candidate name only. Deadeye archive and eight-frame Legion continuity retained. No third Warpath or Ghost configuration forced. No final node counts, stats, prices, costs or cooldowns; no disruption to Riggs or Skippy.
+
+
+## December 15, 2026 — Huntress redesign: ammunition-based tactical archer
+
+Captain's current design direction supersedes the earlier timed precision-cloak Huntress concept. Specter remains the foundational Ghost configuration and is Skippy's next assignment after Level Two; do not change or delay it.
+
+Huntress summons a signature violet energy bow with six selectable fictional game ability types and a shared finite ammunition pool rather than an ultimate duration timer. Captain favors 12 total arrows (provisional; 10 also discussed), not 12 per type. Player chooses how to allocate the pool. Preserve concept board's black/violet hooded visual identity as a candidate, not final asset approval.
+
+| Arrow | In-game ability concept |
+| --- | --- |
+| Marionette | Temporary player control of an eligible NPC; bosses immune per concept board. |
+| Frenzy | Temporary NPC faction-hostility status effect. |
+| Demolition | Fictional high-damage area effect. |
+| Gravity | Temporary localized zero-gravity field affecting NPCs and movable game objects. |
+| Grapple | Rapid movement to valid game traversal anchors; cinematic NPC interaction candidate. |
+| Zipline | Temporary traversable connection between valid game anchors. |
+
+Candidate rules discussed by HQ: radial selector; one charge per use; bow dematerializes when pool exhausted; recharge begins after deactivation; ordinary Active Camouflage compatibility rather than unlimited enhanced invisibility. These are proposals, not settled implementation rules. Huntress emphasizes resource management, traversal and versatile game interactions; Specter retains superior enhanced camouflage and chain-based sustain. Optional exploration opportunities must not make Huntress mandatory for campaign completion. No Warpath armor protection assumed.
+
+Candidate progression for later review: 12/15/18 shared charges, Energy Efficiency, Rapid Recharge; black market ideas Bottomless Quiver (conditional charge recovery), Quantum Quiver (enhanced effects), Second Wind (one-time reserve). No approval of these upgrades, exact values, recharge, costs or prerequisites. Final pool size, ability eligibility, interactions with ordinary equipment and implementation details remain open. Preserve historical Huntress precision-cloak concept for reference, but it is no longer the leading design. No implementation authorization or interruption of active assignments. Source: Captain's supplied Huntress tactical archer concept board and accompanying discussion; image itself not uploaded to repository by text-only interface.
