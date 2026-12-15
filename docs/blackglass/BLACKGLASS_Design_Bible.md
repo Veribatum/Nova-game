@@ -6059,3 +6059,8 @@ Captain directs replacement of Singularity with Doppelgänger in the Tech equipm
 ## December 15, 2026 — Huntress arrow roster revision
 
 Captain replaces Zipline with Blackout because Grapple already provides traversal. Current six fictional game arrow abilities: standard Grapple (valid surface traversal or automatic assassination animation on an eligible NPC), Frenzy (NPC faction-hostility status), Demolition (area damage); black market unlocks Gravity (localized zero-gravity game field), Marionette (temporary eligible NPC possession), Blackout (EMP-style electronic/robotic game status effect). Preserve shared finite ammunition pool, provisional 12 total, no ultimate duration timer. Exact eligibility, effect durations, prices, progression and balance remain open. Zipline archived, not active. This supersedes earlier arrow roster; Specter and developer assignment priorities unchanged. No implementation authorization.
+
+
+## December 15, 2026 — Huntress Phantom Arrow approval
+
+Captain approves adding Phantom Arrow, the basic silent energy arrow for fictional precision gameplay, with no exotic secondary effect. Current Huntress roster: four standard types (Phantom, Grapple, Frenzy, Demolition) and three black market unlocks (Gravity, Marionette, Blackout). All seven draw from the same provisional 12-arrow pool, not separate pools; no ultimate duration timer. Zipline remains retired. Specter remains unchanged. This supersedes earlier six-type counts. Final balance, costs, recharge and progression remain open; no production implementation authorization.
