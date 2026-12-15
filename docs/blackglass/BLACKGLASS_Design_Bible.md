@@ -6195,3 +6195,21 @@ Captain-selected expanded interface reference. Preserve cyan styling, Legion det
 ## December 15, 2026 — Curated racial arsenal and black market weapon direction
 
 Captain directs a curated, authored arsenal rather than a Borderlands-style loot system. Each race has a selection of standard weapons with distinct racial identity; not every race requires every category. No randomized weapon drops or procedurally generated weapon stats. Standard weapons have purchasable regular modifications and weapon-specific black market modifications. A selected subset of weapon categories additionally has exceptional black-market-exclusive weapons with distinct models, rather than reused standard weapon meshes or simple recolors. These are individually authored named weapons with distinctive fictional gameplay and presentation. Preserve existing workbench, ownership and ordinary customization systems. No final exotic roster, weapon counts, prices, modification slot rules or acquisition exceptions approved. Candidate examples and suggested one-to-two exotics per major race remain proposals. No implementation authorization or developer reassignment.
+
+## December 15, 2026 — Mission Three: High Society and auction contract
+
+Captain approves the luxury cruiser auction mission direction and explicitly establishes that Nova receives a fixed client-funded allowance to purchase the artifact and keeps any unspent amount upon successful completion. High Society is a working title. Exact allowance, prices and separate base contract payment remain tuning proposals.
+
+### Mission flow
+
+Nova travels to the departure starport in her personal fighter, not Rapscallion. Departure starport may be planetary or orbital; selection open. Begin with Nova walking aboard as a legitimate passenger, followed by departure and a steward escorting her to her suite. This is the first broad civilian showcase of the full alien species roster. Weapons, equipment and ultimates are unavailable during this mission. Emphasize social interaction, exploration, humor, environmental puzzles and mystery rather than conventional combat.
+
+Before the auction, freely explore the luxury vessel: atrium, lounges, casino, restaurants, passenger suites, shops, observation areas and exhibition gallery. Individual activities and minigames remain subject to detailed design. The auction is interactive, with a dedicated client-funded bidding allowance, rival bidders and authored outcomes. Winning and losing are both valid narrative paths. Winning leads to a confrontation in Nova's suite and a recovery/investigation complication; losing leads to a separate recovery/investigation branch. Both converge on contract completion and arrival at the permanent market hub. Exact artifact, client, rival, auction rules, investigation puzzles and any mysterious artifact reaction remain to be finalized.
+
+### Auction economy
+
+The Captain explicitly approves keeping leftover client funds. Proposed implementation: track allowance separately from personal credits and release the unspent balance only upon successful completion; failed attempts follow existing rollback policy. A successful alternate recovery without an auction purchase leaves the full allowance available as a bonus. Separate base contract payment is proposed, not numerically approved. Example 20,000 credit allowance is illustrative only. No randomized rewards or loot generation.
+
+### Arrival and permanent hub
+
+The luxury cruiser docks at the market after the mission. Nova receives a private communication inviting her to meet the Broker and established syndicates. The player disembarks into a freely explorable persistent city hub, subsequently accessible between missions. Rapscallion remains her home base. A luxurious orbital freeport is the favored concept; exact setting, name, districts and architecture still require owner confirmation. Preserve the existing city commerce and reactive-world direction. No production implementation or developer reassignment authorized.
