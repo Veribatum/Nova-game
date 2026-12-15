@@ -485,3 +485,39 @@ Captain adopts Wraith as the name for Concept C. Distinguish Wraith's covert ope
 Recommended source location from earlier discussion: /Volumes/BLACKGLASS/Nova Game/assets/models/Legion/ . Captain confirms a Legion folder in the main asset area, but the screenshot does not establish its absolute path. Exact location to confirm at handoff. Separate Bastion shield download is not established by this screenshot. Rig, mesh, texture and animation validation remain pending; do not equate downloaded GLB with production readiness.
 
 Captain is downloading an upgraded Vesper model, Major Bunny and other crew assets into a new Crew folder in the same source asset area, and syndicate leaders into a new Syndicate folder. These are in-progress owner plans, not confirmed downloads. Preserve prior approved Vesper assets. Await filenames/photos before recording completion. Riggs continues 018A; no shared Godot reassignment authorized.
+
+
+## December 14, 2026 — Evening character asset download inventory
+
+Captain supplied six Finder screenshots showing the following source folders and exact visible filenames. Preserve spelling and capitalization for file lookup, including the folder spelling Syndacate and filename spelling metchant. These are source downloads, not verified Godot imports or validated rigs. The absolute parent path is not visible; Captain previously identified the main asset folder on BLACKGLASS. Each folder has a visible collapsed Unrigged subfolder (lowercase unrigged for unassigned); individual backup contents have not been enumerated.
+
+| Folder | Visible GLB filename | Identity |
+| --- | --- | --- |
+| Ophenpop | Ophenpop civilan.glb | Civilian |
+| Ophenpop | Ophenpop civilian 2.glb | Civilian 2 |
+| Ophenpop | Ophenpop diplomat.glb | Diplomat |
+| Ophenpop | Ophenpop engineer.glb | Engineer |
+| Ophenpop | Ophenpop heavy.glb | Heavy, explicitly corrected by Captain |
+| Ophenpop | Ophenpop Medic.glb | Medic |
+| Ophenpop | Ophenpop metchant.glb | Merchant |
+| Ophenpop | Ophenpop pathfinder.glb | Pathfinder |
+| Ophenpop | Ophenpop scout.glb | Scout |
+| Ophenpop | Ophenpop security.glb | Security |
+| Syndacate | Lord KaelZareth.glb | Lord Kael'Zareth |
+| Syndacate | Varek Drax.glb | Captain Va'rek Drax |
+| Syndacate | Vekka Rivet Dral.glb | Vekka “Rivet” Dral |
+| unassigned | unassigned violet operative .glb | Unassigned violet operative; not Vesper |
+| Legion | Legion A.glb | Operator |
+| Legion | Legion bastion shield.glb | Separate Bastion shield |
+| Legion | Legion Bastion.glb | Bastion |
+| Legion | Legion engineer.glb | Engineer |
+| Legion | Legion Medic.glb | Medic |
+| Legion | Legion Overseer.glb | Overseer |
+| Legion | Legion Phantom.glb | Phantom |
+| Legion | Legion Revenant.glb | Revenant; mechanics deferred |
+| Legion | Legion Wraith.glb | Wraith, formerly Specter |
+| Crew | Major Bunny.glb | Major Bunny |
+| Crew | Vesper Upgrade.glb | New Vesper candidate; preserve original |
+| Black market | The Broker.glb | The Broker |
+
+Total: 26 visible GLBs (25 character/robot models plus one shield), excluding contents of unrigged subfolders. This includes the eight previously recorded Legion frames, not an additional eight. Bastion shield download is now confirmed by screenshot. No Bruiser model; concept archived. No new role assigned to violet operative. No production installation implied. Next technical-art pass should inspect actual source paths, rigs, materials and backup contents before integrating; preserve existing production assets. Riggs continues 018A until editor release.
