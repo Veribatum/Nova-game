@@ -6227,3 +6227,28 @@ The client, rival bidder, artifact provenance, exact win/loss complications and 
 ## December 15, 2026 — Port Fortuna
 
 Captain selects **Port Fortuna** as the official name of the permanent market city introduced at the conclusion of Mission Three — High Society. Its public identity is a prosperous, respectable, multicultural commercial destination for travelers, merchants, families and businesses. The black market and criminal syndicates operate beneath this legitimate identity; most visitors are unaware of their presence. The proposed public slogan, “Where opportunity awaits,” remains optional. Preserve the luxury cruiser arrival, Broker invitation, persistent commerce and freely explorable city direction. An orbital freeport remains the favored setting; exact location, architecture and district names remain open. No production implementation authorized.
+
+## December 15, 2026 — Port Fortuna: districts and attractions
+
+Captain approves the six-district design direction for Port Fortuna. The city is a beautiful, interconnected, multicultural destination worth exploring between contracts, not merely a vendor menu. Rapscallion remains Nova's home. Preserve the respectable public identity and concealed criminal underworld; avoid unnecessary loading screens and mandatory transport between districts.
+
+### Grand Promenade
+Starport and private docking facilities, fountains, alien gardens, tourist information, cafes, restaurants, hotels and observation balconies. Public news broadcasts reflect documented outcomes of Nova's previous missions. This is the city's first impression.
+
+### Commercial District
+Legitimate racial weapon dealers and ordinary modifications, technology emporium, interior design and Rapscallion decoration shop, collectibles and cultural artwork, ship outfitter and optional cosmetic clothing boutique. Ship customization and additional cosmetic systems are design candidates, not confirmed implemented features.
+
+### Entertainment District
+Casino with fictional minigames, nightclubs with distinct musical identities, alien taverns and upscale lounges, live entertainment, arcade games, recurring characters, rumors and optional mercenary contracts. Provide recreational activities for enjoyment rather than mandatory combat progression.
+
+### Cultural Gardens
+Alien botanical gardens, museums, cultural exhibitions, sculptures, scenic walkways and observation areas. Optional conversations and discoveries; not every location needs a vendor or objective.
+
+### Industrial Quarter
+Ship maintenance and repair facilities, cargo handling, mechanics, independent traders and working-class residents. A contrast to the wealthy districts, with its own appealing character.
+
+### Hidden Underworld
+Not a publicly advertised district: concealed establishments distributed throughout the city. The Broker supplies exclusive technology, illegal modifications and authored exotic weapons. The Void Corsairs, Obsidian Syndicate, Iron Jackals, Whisper Network and Ascended Exiles have distinct headquarters or meeting places, architecture, music and atmosphere, consistent with existing faction lore. Preserve the public's general ignorance of the syndicates' operations. Exact locations, access conditions, stock, contract scripts and faction rules remain open.
+
+### Persistent city life
+New merchandise, changing news, recurring characters, authored faction contracts and additional accessible locations as the campaign advances. Preserve previously approved reactive-city evidence rules. All six districts are approved design direction; individual businesses, activities, map scale, final architecture and technical scope remain subject to detailed design. No implementation or developer reassignment authorized.
