@@ -6064,3 +6064,8 @@ Captain replaces Zipline with Blackout because Grapple already provides traversa
 ## December 15, 2026 — Huntress Phantom Arrow approval
 
 Captain approves adding Phantom Arrow, the basic silent energy arrow for fictional precision gameplay, with no exotic secondary effect. Current Huntress roster: four standard types (Phantom, Grapple, Frenzy, Demolition) and three black market unlocks (Gravity, Marionette, Blackout). All seven draw from the same provisional 12-arrow pool, not separate pools; no ultimate duration timer. Zipline remains retired. Specter remains unchanged. This supersedes earlier six-type counts. Final balance, costs, recharge and progression remain open; no production implementation authorization.
+
+
+## December 15, 2026 — Huntress hooded visual identity and activation
+
+Captain selects hooded, unhelmeted Huntress visual direction to distinguish BLACKGLASS from Destiny. Preserve Nova's recognizable face, auburn hair, black lightweight armor, violet accents, cloak and Bunny identity. Captain-directed cinematic: camera orbits Nova as hood/cloak materializes and she pulls the hood over her head, flicks out the materializing energy bow, and quiver materializes; return to player control. Holstering and precise camera timing are presentation candidates. Latest supplied Trickster Archer board shows seven arrow illustrations but inconsistent six-type headings and 10-arrow text; authoritative roster remains four standard plus three black market unlocks, provisional 12 shared arrows, no duration timer. Artwork is a visual reference, not approval of conflicting labels or extra mechanics. No helmet for Huntress. No implementation order or change to active assignments. Image binary not archived in repository.
