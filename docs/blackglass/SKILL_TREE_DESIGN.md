@@ -219,3 +219,36 @@ Preserve existing design, one to three summoned units and individually selectabl
 
 ### Progression and implementation boundaries
 Earlier totals of 64 standard nodes and 33 black market options (subsequently 32 after Bruiser removal, before this redesign) are historical planning figures, not current finalized totals. Reconcile after configuration-specific progression and black market enhancements are designed. Preserve existing nine ordinary equipment items, their upgrade branches, two interchangeable equipment slots, and campaign target of 1.5–2 equivalent skill trees unless separately revised. No final numerical tuning or third configuration is authorized. No immediate production implementation or developer reassignment authorized.
+
+
+## December 14, 2026 — Ultimate configuration trade-offs and competing concept art
+
+**Owner directive:** each configuration must offer meaningful advantages and disadvantages; choosing one should be difficult. No artwork winner, final balance, new upgrade or implementation is approved. Compare both HQ and Rum Island concept sets, eight boards total. Red Warpath and purple Ghost are the shared visual direction.
+
+### Candidate gameplay trade-offs — review only
+
+| Configuration | Player advantage | Opportunity cost / downside | Ideal game experience |
+| --- | --- | --- | --- |
+| Warpath Ravager | Responsive melee, mobility, resilience, dramatic impacts | No conventional firearms during active state; distant or inaccessible NPCs reduce opportunities; finite active window | Fast, physical, close-range action |
+| Warpath Devastator | Sustained ranged pressure, heavy armor, independent fictional shoulder systems | Heavier handling and slower movement are candidate trade-offs; no Ravager mobility or melee kit; conspicuous transformation; finite active window | Heavy, deliberate action spectacle |
+| Ghost Specter | Enhanced camouflage, cinematic opening, qualifying stealth eliminations sustain duration | Requires eligible NPCs for the initial cinematic and subsequent sustain; no Warpath protection or Huntress bow; sparse encounters limit extension | Stealth timing and flow |
+| Ghost Huntress | Enhanced camouflage, materialized energy bow, precision-based sustain | Missed qualifying game events consume the active window; no Specter cinematic opening or Warpath protection; precision requirement imposes player skill demand | Precision-oriented ranged stealth |
+| Legion | Flexible autonomous allied squad composition, support and persistent battlefield presence during active state | No personal transformation, enhanced cloak or Warpath armor; allied AI/pathfinding and squad survival affect value | Squad management and support |
+
+The trade-offs are proposals, not implementation orders. No arbitrary penalties merely for symmetry. Each should have situations where it feels like the best choice and situations where another is more attractive. Upgrades should amplify identity without erasing all opportunity costs; exceptional black market effects can bend rules through earned progression. Keep one equipped ultimate and Rapscallion loadout selection. Test all configurations across varied encounter types, interiors/exteriors, traversal, boss encounters and different player skill levels before finalizing. Avoid mandatory mission-specific ultimate choices. No numerical balance changes yet.
+
+### Art review — eight supplied boards, in upload order
+
+1. HQ Huntress: purple hood, enclosed angular visor, weathered armor, long cloak, glowing bow, turnaround and activation strip. Header incorrectly includes “1”; use Ghost Protocol — Huntress. Physical quiver/arrow presentation and cloak material are concept choices only.
+2. Rum Island Huntress: sleek purple helmet and ponytail, compact silhouette, purple bow, materialization storyboard. Shadow Archer, adaptive arrows and additional arrow types are unapproved proposals.
+3. Rum Island Specter: matching purple helmet and ponytail, compact armor, optical distortion states, wristblade, Eternal Ghost and targeted cinematic. Deep cloak state and additional armor presentation are not approved changes to existing camouflage.
+4. Rum Island Devastator: red helmet and ponytail, pronounced shoulder equipment, heavier armor, progression imagery and combat illustration. Duration extensions and pictured equipment tiers are proposals.
+5. HQ Specter: visible canonical red-haired Nova, lightweight armor, refractive camouflage, wristblade and cinematic storyboard. Strong continuity with existing Nova; compare with helmeted alternative.
+6. Rum Island Ravager: red helmet and ponytail, paired energy blades, heavier segmented armor, staged progression imagery. 75–80% reduction remains provisional; duration extensions not finalized.
+7. HQ Ravager: fierce enclosed red visor, red ponytail, aggressive armor silhouette, twin energy blades, bunny-and-crossbones and materialization storyboard. Compare helmet and silhouette with Rum Island.
+8. HQ Devastator: angular red visor, bulky armor and heavy fictional equipment, bunny-and-crossbones, activation strip. Compare weight, silhouette and visual differentiation with Rum Island.
+
+Review direction: HQ Warpath has more angular aggressive helmets; Rum Island's common armor language is more consistent across all four boards. HQ Huntress hood provides a more distinct silhouette from Specter, but its cloak and physical quiver are not required. Rum Island's Ghost boards better visualize a shared purple technological family; HQ Specter better preserves ordinary Nova's visible identity. Keep both options open. No new armor transformation requirement for Ghost; preserve existing approved camouflage. Art labels and illustrations do not authorize gameplay additions. All eight source boards supplied in chat; image binary archival in repository pending (text-only GitHub write interface). 
+
+### Open decisions
+Select final silhouettes, helmet/hood treatment, insignia variants, bow materialization and cloak presentation; choose sustain rules and meaningful strengths/weaknesses through prototyping. Shadow Archer is a candidate name only. Deadeye archive and eight-frame Legion continuity retained. No third Warpath or Ghost configuration forced. No final node counts, stats, prices, costs or cooldowns; no disruption to Riggs or Skippy.
