@@ -594,3 +594,8 @@ Captain expresses satisfaction with final arrival cinematic and functional trenc
 ## December 15, 2026 — End-of-day campaign priorities
 
 Captain is satisfied with Level Three planning and directs future development toward a connected campaign narrative, meaningful player choices, and opportunities to sell or exchange gathered intelligence (explicit example: intelligence recovered in Level One). Establish continuity between missions and the larger BLACKGLASS story. Specific intelligence buyers, prices, dialogue branches and consequences remain design work. Verify approved corrected Nova animations throughout the main campaign; future dedicated animation refinement includes assassination animations and other deficient interactions. Current work continues in parallel: Riggs 4 Assignment 020 Specter Blender technical art; Skippy Legion Protocol and reusable Godot ultimate framework. Complete ultimates and skill trees before Level Three construction per current roadmap. These narrative and animation refinements are upcoming workstreams.
+
+
+## December 15, 2026 — Level Two arrival cinematic polish
+
+Captain approves fighter camouflage during the approach to the Ascension facility. The fighter activates camouflage as it nears the facility, remains cloaked during landing and Nova's disembarkation, and departs still cloaked. Use visual language consistent with Nova's existing Active Camouflage technology to establish the connection through visual storytelling rather than exposition. No decloaking sequence required. Retain as deferred Level Two cinematic polish alongside the existing backlog.
