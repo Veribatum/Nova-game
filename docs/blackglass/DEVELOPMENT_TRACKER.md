@@ -648,3 +648,44 @@ Captain directs all Skippy usage this week to completing the ultimates and Level
 
 Defer checkpoint/storage housekeeping, Legion refactoring, visual effects, HUD/minimap and animation polish unless blocking gameplay. Later audit old checkpoints and sizes, remove redundant/superseded backups and staging debris, retain approved milestones, authoritative source assets and tested recovery paths; avoid deleting sole copies. No cleanup diversion now. Preserve Captain's existing approval and continuity policy. These latest decisions supersede conflicting earlier tracker entries, particularly the hooded Specter/cloth-plugin plan and previous development sequence.
 
+## December 16, 2026 — Legion composition-aware squad doctrine and progression (future refinement)
+
+Captain's expanded direction supersedes earlier Legion marking-only and generic squad-behavior proposals. Legion should feel like summoning an intelligent combat squad whose composition changes its behavior, not merely deploying autonomous guns. This is deferred until after current Ghost ultimates, developer playtest option and Level Three priorities.
+
+### Access, progression and balance
+
+- Unlocking Legion grants immediate roster access to all four basic frames: Operator (rifleman), Bastion (shield), Medic (Nova healing) and Engineer (frame repair/utility). Do not charge extra unlock nodes for individual basic frame access. Roster access is not simultaneous deployment capacity.
+- Meaningful basic upgrade progression: frame strength/combat effectiveness, squad capacity (first capacity upgrade unlocks two deployed frames; second unlocks three, with one as the working base capacity) and deployment duration. Tune exact values later; retain duration-based deployment as Captain's current preference, with a death-only/no-timer alternative discussed but not approved.
+- Medic remains a basic option for now. Its overlap with Regeneration Field raises a future design question: strengthen/differentiate it, replace it with another role, or reduce the basic roster to three. No removal authorized. Evaluate available community robot assets later if a replacement is chosen.
+- Illegal black-market frames and upgrades remain separate acquisitions. Their specialties must be clearly more extreme than standard equipment abilities; they should not simply duplicate weaker basic abilities.
+
+### Basic squad AI: composition-aware behavior in Engage
+
+Reuse existing rifleman cover AI, navigation and appropriate animations wherever possible. Investigate the previously discussed free community squad-tactics AI asset later (exact author/name and license are not yet verified; free does not imply CC0 or commercial redistribution permission). Compare its suitability and license against an in-house implementation. Do not introduce a new dependency or spend current Skippy usage on research.
+
+- All basic frames recognize squad roles, current composition, available cover, enemy awareness and each other's tactical state. They cooperate rather than standing exposed and firing. Riflemen use cover geometry and existing appropriate cover/peek/fire/reposition animations instead of indiscriminately charging into the open.
+- Three Operators: move cohesively, coordinate flanking and firing angles, exploit available cover rather than clustering.
+- Bastion + two Operators: Bastion takes point and deploys its shield; Operators position on either side behind its protection, firing around the shield. Reposition together as conditions change; account for actual shield geometry, navigable space and unobstructed shots.
+- Two Operators + Engineer: Operators handle forward combat while Engineer stays behind them, prioritizing repairs to damaged frames and returning to previously approved hacking/optional intel retrieval only when safe and no repairs are needed. Engineer should not independently rush into combat or abandon recoverable squad members.
+- Medic stays near Nova, heals her and returns fire when appropriate rather than roaming. Role and balance remain provisional pending comparison to Regeneration Field.
+- Preserve existing Follow, Defend and Recall commands, avoid friendly fire and nonhostile targets, and choose sensible fallback positions when cover or formation slots are unavailable. Do not force a formation into inaccessible geometry.
+
+### Illegal frames: autonomous specialties and mixed-squad synergy
+
+Illegal frames use their own specialist behavior rather than being forced into basic rifle-squad formation rules. Basic and illegal frames still recognize one another's effects and exploit opportunities; player commands remain authoritative.
+
+| Frame | Intended specialty | Preferred weapon direction (provisional until review) |
+| --- | --- | --- |
+| Operator | Cooperative cover, flanking and fire | Nova's standard rifle |
+| Bastion | Mobile shield/frontline cover for squad | Shotgun |
+| Engineer | Frame repairs, safe optional hacking/intel retrieval | Pistol or revolver |
+| Medic | Stay with Nova, heal and return fire as needed | To be determined |
+| Wraith | Specter-style short-range teleport/blink and assassination | Energy blades; no ordinary rifle required |
+| Phantom | Multiple decoys, deception and autonomous flanking; squad notices opportunities and flanks with it | Rifle, possibly sniper rifle |
+| Overseer | Retain autonomous robot-control specialty (already considered good); refine later if required | To be determined |
+| Revenant | Very difficult-to-kill, zombie-like autonomous combatant; exact durability/recovery mechanics open | Heavier weapon, type undetermined |
+
+Wraith's defining function is teleporting and assassinating, **not marking enemies through walls**. Earlier direction to retain marking on Wraith is superseded; assign through-wall marking to the small helicopter/companion drone upgrade instead (verify exact upgrade node later). Phantom must deploy multiple decoys, not one isolated copy of Nova's existing decoy equipment; it uses the confusion to flank, and allied frames respond to the opening. Overseer and Revenant retain distinctive independent behavior; Revenant's "unkillable zombie" is intended identity, not authorization for literal invulnerability or unlimited deployment. Keep autonomous targeting restrictions and command priority. Use actual held weapons, or Wraith's integrated energy blades, with appropriate grip, locomotion, cover and attack animations.
+
+All proposed numbers, specific equipment selections, exact AI integration and Medic replacement remain for future Captain playtesting; no production implementation or renewed Legion assignment authorized now.
+
