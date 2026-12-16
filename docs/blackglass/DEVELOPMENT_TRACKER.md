@@ -567,3 +567,15 @@ Captain reminds HQ that the acquired sound libraries still require review. Carry
 ## December 15, 2026 — Future facial animation and cinematic dialogue workstream
 
 Captain approves documenting future facial-animation work alongside High Society's authored interactive auction, civilian exploration and pirate crisis. Riggs establishes Nova facial shape-key/viseme benchmark in isolated Blender staging, preserving existing rig, corrective morphs, appearance and animations; inspect topology first. Skippy integrates reusable Godot dialogue, facial transitions, recorded dialogue lip sync, blinking, gaze, head/body gestures, cameras, subtitles and branching choices. Reuse across crew, auction, city merchants and syndicates; adapt per alien anatomy. See current Design Bible facial animation and final mission flow sections. No assignment number, implementation authorization or change to active Riggs 2 Legion and Skippy Level Two responsibilities. Exact scheduling and technical approach remain open.
+
+
+## December 15, 2026 — Level Two acceptance and deferred polish backlog
+
+Captain approves the reconstructed Level Two for production replacement, with final near-term additions to the arrival cinematic (fighter approaches landing zone with the monumental facility visible in the distance) and the exterior stealth trench (give it a believable utility/maintenance identity and purposeful props). Preserve the established mission flow and layout. Further refinements can be discovered through normal campaign play. Production installation itself is not verified by this record.
+
+Deferred Level Two polish:
+- Investigate observed player traversal through walls and a Failed Descendant running through a wall during a scene; identify exact locations during later playtesting and correct geometry/collision or scene choreography as applicable.
+- Manufactured recessed lights: existing atmosphere, illumination and colors are well received. Some fixtures look like flat colored emissive bars; improve physical depth with integrated housings, recesses, bevels, lenses and layered materials appropriate to Kharuun technology.
+- Campaign minimap overhaul: existing top-down level view includes exterior/decorative megastructure geometry, impairing readability. Investigate a dedicated playable navigation representation, floor/elevation handling and exclusion of nonplayable scenery. Exact implementation remains open; this is a future cross-campaign UI task, not an immediate Level Two blocker.
+
+Captain prioritizes completing ultimates and skill trees before Level Three as the current HQ recommended sequence; coordinate with completion of Riggs 2 Legion work. Riggs should verify the approved Nova animations in the main campaign after production integration, rather than spending effort on the isolated Level Two test candidate. When issuing the skill-tree assignment, explicitly instruct the Captain to attach the six approved collapsed/expanded Warpath, Ghost and Legion graphics alongside the complete written mechanics. HQ handles reference research and translates it into self-contained agent orders to conserve developer usage.
