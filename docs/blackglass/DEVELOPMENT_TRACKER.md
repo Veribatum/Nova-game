@@ -782,3 +782,7 @@ Continuity explicitly confirms M1 uses staging_riggs017c/nova_player_017.gd sepa
 ## 2026-12-17 — Captain navigation clarification
 
 No further Skippy orders now. M1 archive/search destination must remain unmarked until the relevant acquired intel reveals it; then unlock its objective/map/compass marker. Captain is considering marking the relevant intel pickups or search leads so players know where to investigate if confused; exact intel marker visibility and timing remain open for playtest, not an implementation order. Preserve secret/discovery rules and avoid revealing final objective in advance. Controller map completion remains deferred. 
+
+## 2026-12-17 — Environmental signage polish
+
+Captain flags Level Three's reliance on plain text placed on walls instead of designed, physical in-world signage. During environment polish, replace generic wall/floating labels intended as physical signage with credible mounted plaques, dimensional lettering, illuminated wayfinding panels or integrated displays suited to Fortuna's Grace luxury aesthetic. Retain intentional diegetic lettering where appropriate and distinguish from HUD location notifications. Apply the same environmental art principle to Port Fortuna and future levels; signage should communicate useful destinations and fit the location, not look like developer labels. Deferred, no immediate orders.
