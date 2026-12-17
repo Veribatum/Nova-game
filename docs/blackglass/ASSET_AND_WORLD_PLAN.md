@@ -197,3 +197,7 @@ Captain requests asset selection across the entire owned catalog, including pack
 9. Remaining future candidates: Rock Monster (#76) for crystal-world wildlife, Goblins (#77) for Grinthrel variants, selective Toy Workshop (#65), Factory (#66), Desert/Temple/Nature/biome packs when actual mission requirements known. No indiscriminate mass conversion.
 
 **Conversion acceptance:** reuse established Unreal-to-GLB workflow; export to separate per-pack folders in /Volumes/BLACKGLASS/Asset library/Converted Assets/; record actual source folder, manifest, GLB count, textures/materials, representative Godot import/scale/collision/LOD checks, and missing UE-specific features. Preserve original source packs; reuse existing copies; no giant production-project import. Vendor mesh counts are not converted counts. Retain documentation of license/entitlement and exact version. If time remains after High Society and Captain wants conversion work, begin with first three priority packs; stop at clean checkpoints as usage runs low. No new orders until Captain approval.
+
+## Dec 17 — Additional free audio source for later
+
+Captain supplied Black Octopus Sound free 1 GB sample pack: https://blackoctopus-sound.com/product/free-1gb-of-black-octopus-samples/ . Bookmark for deferred audio acquisition/design; not downloaded or inspected by HQ, eligibility and license terms to verify before game use. Do not interrupt current development or assume all samples suit game sound design.
