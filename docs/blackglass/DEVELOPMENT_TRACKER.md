@@ -905,3 +905,19 @@ Captain supplied two photographs of mismatched apparently leftover geometry at t
 | M2-LIVE-17 | P0 extraction safety | While waiting for Nova's fighter at roof ledge, Captain backed off edge and fell. Protect waiting/extraction zone with believable railing, boundary or unobtrusive invisible collision as appropriate; no accidental fall during ordinary movement, preserve intentional cinematic approach/boarding and extraction triggers. Verify from normal player control during entire wait and approach; avoid trapping player. |
 
 No new order issued. Captain switching to combat playthrough; continue recording feedback. 
+
+
+### M2 live playtest — combat attempt and exploration feedback
+
+Captain reports first combat attempt ended in death; attempting again with different loadout. HQ reviewed two photos (exterior guard tower, awkward interior console orientation). Additional gameplay feedback Captain-reported; no live diagnosis. 
+
+| QA ID | Priority | Captain observation / acceptance |
+|---|---|---|
+| M2-LIVE-18 | P1 exploration/traversal | Exterior guard towers remain inaccessible despite Captain's earlier explicit requirement for enterable towers. Make intended guard towers actual reachable interiors, access and usable upper lookout/cover as appropriate, proper collision and navigation; preserve facility visual style and optional exploration, no unnecessary mandatory objectives. |
+| M2-LIVE-19 | P2 prop fit | Pictured computer console appears backwards or wrongly placed near wall/rail; orient to believable operator approach and user-facing screen/controls, ensure clearance and preserve interaction if functional. |
+| M2-LIVE-20 | P1 balance QA | Captain feels Aeris companion drone has insufficient range. Determine which effective range is limiting (radar/detection, target engagement, tether or other); evaluate during actual M2 gameplay and propose tuning for Captain approval, no arbitrary new numerical range yet. |
+| M2-LIVE-21 | P1 animation | Melee Kharuun animations unacceptable; defeated melee enemies still hang suspended in air. Dedicated enemy animation pass: correct ground contacts, melee action transitions, reaction/death and grounded final pose/physics; check relationship to disappearance issue M2-LIVE-15 without assuming shared cause. |
+| M2-LIVE-22 | P1 AI/gameplay balance | Captain says enemy alert state needs changing after actual combat. Review detection, escalation, search, disengagement and return-to-patrol with normal combat and stealth, gather specific desired behavior before final tuning. Do not unilaterally change mechanics or infer exact issue from broad feedback. |
+| M2-LIVE-23 | P1 navigation/exploration | Intel/data extremely difficult to find. Review actual pickup locations, navigable access, discovery cues and objective clarity. Retain exploration and undiscovered-objective rule; propose discoverable search leads/optional hints rather than automatically revealing secret locations. Captain to decide exact marker behavior. |
+
+M2 findings now 23 including prior intro; no new orders or final acceptance. Continue combat playtest. Existing drone radar range recorded historically as 25m, not confirmed current limiting value. 
