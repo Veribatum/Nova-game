@@ -201,3 +201,5 @@ Captain requests asset selection across the entire owned catalog, including pack
 ## Dec 17 — Additional free audio source for later
 
 Captain supplied Black Octopus Sound free 1 GB sample pack: https://blackoctopus-sound.com/product/free-1gb-of-black-octopus-samples/ . Bookmark for deferred audio acquisition/design; not downloaded or inspected by HQ, eligibility and license terms to verify before game use. Do not interrupt current development or assume all samples suit game sound design.
+
+- ACIDBITE public free sample pack: https://acidbite.com/pages/acidbite-free-sample-pack — publisher advertises 100+ editing assets and a commercial license; signup delivers download. Primarily filmmaking/editing assets, potential cinematic/news/CRT/transition and SFX uses. Exact free audio contents and game-use terms not verified; no subscription or download executed by HQ. Store public landing page rather than personal email subscription token. Black Octopus listing subsequently reviewed: music production samples (bass, drums, instruments, one-shots, synths and FX), advertised royalty-free, newsletter signup; game-specific licensing and actual audition remain pending.
