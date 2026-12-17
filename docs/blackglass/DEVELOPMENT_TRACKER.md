@@ -891,3 +891,17 @@ Captain strongly praises revised HUD, map, newly constructed approach/pathway, f
 | M2-LIVE-13 | P2 environment | Giant unfinished gap beside stairs near observation window during containment emergency; fit stair/floor/wall edge geometry, inspect continuity and collision. Escalate if traversal failure. |
 
 M2-LIVE-01 fighter approach cloak previously logged. Shared issues (floating mounts, exposed backs/gaps, collision, paired takedowns, concealment) should be grouped across levels for focused correction passes rather than per-level hacks. Current playtest still in progress; Riggs 021A/B remains prepared and not confirmed relayed. No immediate work authorization or final M2 acceptance.
+
+
+### M2 live playtest — roof escape and stealth combat observations
+
+Captain supplied two photographs of mismatched apparently leftover geometry at top of escape staircase during containment emergency, objective markers 8–9m. HQ reviewed both stills; collision, enemy disappearance, suppressor response and fall reported by Captain, not independently reproduced. Captain now attempting combat playthrough; stealth route reached extraction waiting area but accidental fall occurred; successful mission extraction not confirmed.
+
+| QA ID | Priority | Owner finding / acceptance |
+|---|---|---|
+| M2-LIVE-14 | P2 art/P1 if traversal impacted | Large apparently obsolete block at stair top and smaller leftover wall piece can be partially clipped through. Audit actual scene geometry and architectural layers, retire truly obsolete pieces with associated collision, otherwise fit intentional geometry and collision properly; preserve passage and escape route. |
+| M2-LIVE-15 | P1 enemy animation/state | Some Kharuun enemies disappear after being shot. Reproduce across archetypes and weapon/damage conditions; determine if death animation, mesh visibility, despawn, collision or state error; restore convincing death/defeat transition and intended cleanup policy, no abrupt unexplained disappearance. |
+| M2-LIVE-16 | P1 weapon stealth gameplay | Captain reports equipped suppressor (believes rifle, possibly Compact Suppressor) has no noticeable effect; enemies still attack after shooting. Verify exact equipped compatible attachment, actual weapon model and applied gameplay modifiers, AI gunshot/noise events and alert reasons. Suppressed gunfire should honor intended reduced detection/noise behavior, without preventing direct visual detection, impacts or justified combat responses. Compare matched suppressed/unsuppressed runs and check all applicable levels/weapons. |
+| M2-LIVE-17 | P0 extraction safety | While waiting for Nova's fighter at roof ledge, Captain backed off edge and fell. Protect waiting/extraction zone with believable railing, boundary or unobtrusive invisible collision as appropriate; no accidental fall during ordinary movement, preserve intentional cinematic approach/boarding and extraction triggers. Verify from normal player control during entire wait and approach; avoid trapping player. |
+
+No new order issued. Captain switching to combat playthrough; continue recording feedback. 
