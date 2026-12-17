@@ -220,3 +220,5 @@ Maintain public links, acquisition state and licensing disposition for Captain-s
 | Freebuff AI | Previously discussed supplemental developer tool, not an asset pack; Mac installation and direct Godot/Blender MCP test deferred, no live access or production edits until approved isolated validation. Exact current distribution/limits and MCP support to verify at setup. | Prior November 27 Captain planning discussion |
 
 Existing SONNISS 2018–2026 library remains primary sound source; final audio work deferred. Keep free assets and tools separate from verified production licenses; no unsolicited signup, download, purchase, or new developer assignment.
+
+- Wrongtools Engage & Explore / Vocal Patterns choir freebie: https://wrongtools.com/engage-and-explore/ — potential cinematic/alien choir scoring reference. Publisher explicitly requires full retail Kontakt 6.4.2 or newer, not free Player. Hold unless compatible paid host already owned; commercial game-use license and raw sample permissions not verified; no purchase, download or cart action. Public URL excludes add-to-cart and tracking query.
