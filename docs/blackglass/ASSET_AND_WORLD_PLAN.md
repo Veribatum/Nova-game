@@ -205,3 +205,18 @@ Captain supplied Black Octopus Sound free 1 GB sample pack: https://blackoctopus
 - ACIDBITE public free sample pack: https://acidbite.com/pages/acidbite-free-sample-pack — publisher advertises 100+ editing assets and a commercial license; signup delivers download. Primarily filmmaking/editing assets, potential cinematic/news/CRT/transition and SFX uses. Exact free audio contents and game-use terms not verified; no subscription or download executed by HQ. Store public landing page rather than personal email subscription token. Black Octopus listing subsequently reviewed: music production samples (bass, drums, instruments, one-shots, synths and FX), advertised royalty-free, newsletter signup; game-specific licensing and actual audition remain pending.
 
 - Orbit (https://www.weareorb.it/product) — Captain received download email for Mac. Local audio sample indexing, natural-language and similarity search, scoped library searches; potentially useful for ~200 GB SONNISS catalog without manually auditioning everything. Official public offer states 14-day Pro trial then free Lite retains unlimited indexing and search; Pro-only Match/Recall/voice/sampler disabled unless purchased. Apple Silicon macOS 15+. Publisher claims local/offline indexing without uploads, and support for hundreds of thousands of samples. Test on a small external-library subset, verify performance/space/source preservation, then scale if useful. Not installed or tested, exact personal entitlement unverified; no purchase. Deferred audio work.
+
+## Dec 17 — Free asset/tool watchlist status consolidation
+
+Maintain public links, acquisition state and licensing disposition for Captain-supplied freebies, including rejected ones to prevent repeated evaluation. None of today's new offers has been downloaded or installed by HQ.
+
+| Resource | Disposition | Public link |
+|---|---|---|
+| Black Octopus free 1 GB | Candidate; royalty-free advertised, verify specific game-use terms; newsletter signup | https://blackoctopus-sound.com/product/free-1gb-of-black-octopus-samples/ |
+| ACIDBITE free sample pack | Candidate for cinematics/news/FX; verify exact contents and game license | https://acidbite.com/pages/acidbite-free-sample-pack |
+| Orbit Lite / Pro trial | Free audio library search tool candidate, Mac; Captain received download email, not installed/tested | https://www.weareorb.it/product |
+| TableTone | Reject for production assets: app-only playback, extraction prohibited in published terms | https://www.tabletone.app/terms-and-conditions |
+| Keepforest Devastator Warzone Free Edition | Reject for commercial game production: personal/noncommercial only; full paid edition not approved | https://keepforest.com/store/libraries/evolution-devastator-warzone-225380?offer=225381 |
+| Freebuff AI | Previously discussed supplemental developer tool, not an asset pack; Mac installation and direct Godot/Blender MCP test deferred, no live access or production edits until approved isolated validation. Exact current distribution/limits and MCP support to verify at setup. | Prior November 27 Captain planning discussion |
+
+Existing SONNISS 2018–2026 library remains primary sound source; final audio work deferred. Keep free assets and tools separate from verified production licenses; no unsolicited signup, download, purchase, or new developer assignment.
