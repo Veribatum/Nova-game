@@ -931,3 +931,15 @@ Captain completed Mission Two on the subsequent combat run and is proceeding to 
 | M2-LIVE-24 | P1 cinematic / extraction polish | Fighter boarding uses an unattractive yellow doorway instead of a credible fighter hatch. Rework the actual extraction boarding presentation: an integrated hull hatch/canopy as appropriate to the fighter's design, believable open/close articulation, convincing approach and boarding animation, no placeholder yellow portal or visible clipping. Preserve completed extraction functionality and verify in gameplay. |
 
 Thumper feedback: Captain likes the equipment; briefly considered partial charge recovery upon reholstering, then explicitly withdrew the suggestion. No charge mechanic changes authorized. Rapscallion airlock departures remain disliked; defer fighter/hangar departure redesign to the planned Rapscallion renovation, as previously recorded. Mission Two live QA total: 24 findings. Standing by for Mission Three; no new orders issued.
+
+### M3 live playtest — High Society / Fortuna's Grace arrival
+
+Captain reports initial gameplay positive; steward greeting upon boarding looks good and should be preserved. Photo shows liner and exterior boarding platform. Cinematic and facial animation comments are Captain-reported, not independently diagnosed.
+
+| QA ID | Priority | Captain observation / acceptance |
+|---|---|---|
+| M3-LIVE-01 | P1 cinematic | Nova's actual boarding cinematic is poor. Rework approach/embarkation staging, character movement, camera and transitions so she convincingly boards Fortuna's Grace; retain the successful steward greeting and existing mission flow. |
+| M3-LIVE-02 | P2 environmental population | More people needed outside the vessel in the boarding/arrival area. Populate with believable passengers, crew and appropriate activity; maintain clear access, performance and luxury liner setting. |
+| M3-LIVE-03 | P1 character presentation | Facial animations require substantial work. Review dialogue/close-up sequences, expressions, speaking animation and eye/head behavior; preserve successful greeting staging and each character's identity. Broader facial animation work may apply across campaign; no exact implementation chosen yet. |
+
+M3 live QA total: 3. No new orders issued; continue Captain's playtest.
