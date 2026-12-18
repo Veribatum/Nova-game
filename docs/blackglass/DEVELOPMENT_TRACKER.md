@@ -966,3 +966,17 @@ Captain likes conversation with NPCs and the small autonomous cleaning robots. P
 | M3-LIVE-12 | P1 geometry/materials | Atrium pillars appear hollow/one-sided; inner surfaces visible, outer surfaces missing or malformed, with ragged lower edges in photo. Inspect mesh orientation, normals, face culling, material and actual construction; restore solid-looking finished pillars from all accessible views. |
 
 M3 live QA total: 12. No new implementation orders issued; Captain continuing playtest.
+
+### M3 live playtest — casino and civilian consistency
+
+Captain likes the gaming-room assistance mini-game; preserve its functionality and interaction. Photos show casino table rings with missing/transparent surfaces, oversized Plasma character relative to Nova, and an NPC named Pim Sprocketwhistle. Other behavior is Captain-reported.
+
+| QA ID | Priority | Captain observation / acceptance |
+|---|---|---|
+| M3-LIVE-13 | P1 prop geometry | Gambling tables are see-through. Restore intended solid playing surfaces, edges and visible construction, inspect materials/face orientation and collision; preserve existing casino gameplay. |
+| M3-LIVE-14 | P1 species canon | Plasma species is intended to be approximately four feet tall and substantially shorter than Nova (Captain describes roughly half her height). Correct all Plasma NPC instances using approved canon proportions; validate scale, rig, collision, interaction height, seats and animation. Resolve any numerical height-ratio discrepancy against established species canon before tuning. |
+| M3-LIVE-15 | P1 civilian collision | Nova can walk straight through civilian NPCs. Implement believable player/NPC separation and crowd navigation without trapping Nova or blocking mission interactions; validate moving and stationary NPCs, doors and crowded areas. |
+| M3-LIVE-16 | P1 character continuity | Captain recognizes a Rapscallion character reused aboard Fortuna's Grace. Check character identity and roster against canon; do not reuse a unique ship character as a generic passenger unless intentional and approved. The supplied photo identifies Pim Sprocketwhistle; verify exact reused identity rather than assuming. |
+| M3-LIVE-17 | P2 dialogue variety | Numerous NPCs repeat the same warning about not buying the soup. Audit dialogue distribution and repetition; add appropriate varied lines by character/species/location while preserving intentional recurring jokes and existing interactive conversation system. |
+
+M3 live QA total: 17. No new orders issued; Captain continuing playtest.
