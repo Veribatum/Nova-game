@@ -1021,3 +1021,5 @@ Equipment feedback for a future, separate tuning pass (not an implementation aut
 - Remaining equipment and ultimates have not yet been evaluated by Captain; Devastator was intended for testing, but no completed ultimate test/acceptance reported. Do not infer approval or rebalance untested abilities.
 
 Defer equipment tuning to further Captain playtests and dedicated later orders; Riggs 021A/B remains its own assignment.
+
+**Captain's overarching equipment and ultimate progression principle:** Every ability/equipment item/ultimate should feel strong, satisfying and worthwhile at its base unlocked state, and become meaningfully stronger through upgrades. Do not deliberately cripple the base ability to manufacture upgrade value. Upgrades should reinforce distinct roles and improve capability in perceptible ways while preserving viable build choices; final tuning and numbers follow comparative gameplay testing and Captain approval. Applies across Warpath, Ghost and Legion.
