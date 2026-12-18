@@ -1068,3 +1068,12 @@ Captain supplied final AAR. **021B production implementation and scoped verifica
 - Workspace `/Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/BLACKGLASS_021`; production root unchanged. Updated AFTER_ACTION_REPORT.md, CONTINUITY.md, CURRENT_STATE.json, DIRECT_MCP.md, 021B_CHANGED_FILES.json (24 modified production files, three new scripts and three UID files; test-only changes separately identified).
 - Final checkpoint `checkpoints/05_Post021B_Verified_Production.zip`: 10,040 files, CRC and every member hash verified per report. Preserve `01_Post021A_Verified_Integration.zip` and `02_Pre021B_Legion.zip`; source checkpoints require existing unchanged binary assets. Video delivery unresolved; no further video work as ordered; local evidence retained.
 - Next Captain-directed priority: Nova stealth takedown animation polish (M2-LIVE-04), paired human/Kharuun synchronization/contact, entry/recovery and stealth behavior preservation through authoritative player foundation. Await explicit authorization before issuing orders. Existing campaign QA and other deferred work remain open.
+
+## 2026-12-18 — Riggs 4 Assignment 022 issued: Nova stealth takedowns
+
+**Owner:** Riggs 4, sole production Godot operator. **Status:** order issued; implementation, verification, and Captain acceptance not yet confirmed. Preserve 021A and 021B. This takes up the shared animation backlog item M2-LIVE-04.
+
+- Deliver multiple synchronized paired animation variants for human and Kharuun opponents. Inspect rendered contact and alignment, clipping, grounded end poses, and clean return to normal gameplay. Test across applicable archetypes and camera angles, including tight spaces and uneven terrain.
+- Integrate only through the authoritative 021A player foundation. Preserve stealth detection, active camouflage, Specter, inventory and ammunition, controls, camera, body interactions, progression/save-load, and Legion combat.
+- Make a recoverable pre-work checkpoint and incremental checkpoints. Supply one written after-action report with changed files, rendered and gameplay checks, regressions, remaining defects, and recovery locations. Preserve local review evidence; no extra video-delivery troubleshooting.
+- No enemy AI expansion, balance pass, environment work, or ultimate redesign. Skippy remains stood down; no new Skippy assignment.
