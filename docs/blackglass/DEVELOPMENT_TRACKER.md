@@ -1023,3 +1023,29 @@ Equipment feedback for a future, separate tuning pass (not an implementation aut
 Defer equipment tuning to further Captain playtests and dedicated later orders; Riggs 021A/B remains its own assignment.
 
 **Captain's overarching equipment and ultimate progression principle:** Every ability/equipment item/ultimate should feel strong, satisfying and worthwhile at its base unlocked state, and become meaningfully stronger through upgrades. Do not deliberately cripple the base ability to manufacture upgrade value. Upgrades should reinforce distinct roles and improve capability in perceptible ways while preserving viable build choices; final tuning and numbers follow comparative gameplay testing and Captain approval. Applies across Warpath, Ghost and Legion.
+
+## December 18, 2026 — Riggs 4 Assignment 021A/B after-action report
+
+Source: consolidated AAR supplied by Captain from Riggs 4. Reported production work and check counts have not been independently inspected by HQ. **021A implementation reported complete; Captain visual acceptance pending (review video failed delivery). 021B incomplete; overall assignment remains open.** Riggs 4 is actual executing thread, superseding the earlier proposed Riggs 2 routing.
+
+Production root: `/Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/Godot/modular-sci-fi-megakit`.
+Assignment workspace: `/Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/BLACKGLASS_021`.
+
+### 021A — Universal Nova integration
+- One authoritative player/animation implementation inherited through `Nova_Player.tscn`, including Level One; existing scene UID retained. Approved animation runtime and rifle handling corrections integrated with newer shared gameplay controller; approved character/animation binaries unchanged.
+- Reported production changes: `Nova_Player.tscn`, `scenes/player/Nova_Player_Base.tscn`, `scripts/player/nova_player.gd`, `scripts/player/nova_procedural_aim.gd`, `Nova/nova_player.gd`, `Nova/animation/runtime/` (contact/posture/bindings/transitions/correctives), `blackglass_cargo_bay_opening.tscn` (player resource reference).
+- 215 checks reported passed, zero failed: 89 campaign/player (M1–M3, original Rapscallion stage variants, Developer Playtest), 88 equipment/ultimate/HUD, 38 navigation/map/save-load. Rifle jumps, reload ammunition transfer, locomotion, crouch and switching checked; final checked engine console zero errors; original Captain saves/settings reportedly hash-identical. Not a full campaign playthrough or balance assessment.
+- Review video encoded/locally decoded by Riggs, but Captain reports broken playback. Delivery unresolved; troubleshooting stopped at Captain's direction. Do not count video or owner visual approval as complete.
+
+### 021B — Legion (partial production implementation)
+- Phase 1 installed and compiling, not accepted: Operator Nova assault rifle; Bastion shotgun; Engineer revolver; Medic SMG; Wraith dual energy blades; Phantom sniper rifle; Overseer carbine; Revenant heavy machine gun. All are current candidates, not Captain-approved final loadouts.
+- Modified `scripts/legion/legion_unit.gd`, `scripts/legion/legion_arm_pose.gd`; added `scripts/legion/legion_weapon.gd`. Weapon placement, procedural grips, finite ammunition/reload, muzzle-origin firing and friendly firing-lane checks reportedly implemented. Eight frames deployed and seven firearm reloads exercised in construction inspection.
+- **Known defect:** Bastion shield crosses chest during reload. Correct, then complete all eight-frame grip, firing, locomotion, cover and clearance verification. All eight approved frames retained; animation/model binaries unchanged; Overseer corrected torso/back ring export preserved.
+- Phase 2 specialties and Phase 3 composition-aware coordination NOT implemented. Progression, mixed-composition combat verification and final Legion gameplay footage outstanding. Carry forward approved doctrine (four basic frames upon unlock, 1/2/3 capacity, strength/duration progression, Wraith blink/assassination replaces wall marking, Phantom multiple decoys + allied synergy, preserve Overseer/Revenant roles). No new scope or other developer editor access authorized by this report.
+
+### Connectivity and recovery
+Riggs reports importer token overwrite and deregistration as cause; Captain's built-in regeneration restored authentication on 6550 and succeeded again Dec 18. No authentication bypass, bridge modification/reinstall or replacement infrastructure reported. Preserve existing workflow and follow mandatory communication SOP.
+
+Recovery paths under assignment workspace `checkpoints/`: `00_Pre021_Production.zip`, `01_Post021A_Verified_Integration.zip`, `02_Pre021B_Legion.zip`, `00_Original_User_Data/`, `01A_Before_Apply_Files/`, `02B_Before_Files/`. Archive CRC/member hashes reportedly verified. Source checkpoints require existing binary assets; not standalone distributions. Continuity docs in workspace: `CONTINUITY.md`, `DIRECT_MCP.md`, `CURRENT_STATE.json`, `AFTER_ACTION_REPORT.md`.
+
+HQ recommendation: retain verified-integration checkpoint, resume uncompleted 021B scope with Riggs 4 under Captain's direction, phase-gate weapon clearance before specialties and squad coordination. Hold final acceptance until Captain review and required evidence; no further usage on broken video delivery unless requested. Existing 65 campaign QA findings and deferred tuning remain unchanged.
