@@ -949,3 +949,20 @@ M3 live QA total: 3. No new orders issued; continue Captain's playtest.
 - **M3-LIVE-04 (P1 cinematic blocking):** During Nova's cabin dialogue with Steward Imre Lund, the steward faces away and Nova speaks to the back of her head (photo supplied). Correct actor orientation, eyelines, dialogue blocking and shot framing throughout the cabin briefing; both characters should face one another naturally when conversing, with motivated turns if needed. Preserve the dialogue, scene progression and approved initial greeting. Verify the entire actual cinematic in gameplay, not merely transforms in the editor.
 
 M3 live QA total: 4. No new orders issued.
+
+### M3 live playtest — civilian interactions and atrium
+
+Captain likes conversation with NPCs and the small autonomous cleaning robots. Preserve both. Photos show bed placement, couch interaction, atrium fountain, reception lettering, glass enclosure and malformed pillar surfaces; head spinning and walking behavior are Captain-reported, not yet diagnosed.
+
+| QA ID | Priority | Captain observation / acceptance |
+|---|---|---|
+| M3-LIVE-05 | P1 NPC placement | Random NPC stands on/above the bed headboard in a cabin. Correct civilian spawn/activity anchors and floor contact; audit cabin furniture and NPC locations. |
+| M3-LIVE-06 | P1 civilian navigation | Female NPC repeatedly walks into a couch. Correct pathing, obstacle avoidance, furniture collision/navigation and stuck recovery. Test actual civilian routes across all decks. |
+| M3-LIVE-07 | P1 furniture interactions | Male NPC is seated inside the couch rather than on its cushion. Correct seat anchors, alignment, species/rig height differences and sit/stand transitions; visually inspect all seating types. |
+| M3-LIVE-08 | P1 animation | Multiple NPCs exhibit spinning heads, including the medic referenced by Captain. Reproduce during ambient activity and conversations; inspect look-at/head rotation/rig/controller logic and constrain to anatomically plausible behavior. Do not assume cause; preserve working conversations. |
+| M3-LIVE-09 | P1 environmental art | Atrium fountain has visibly incorrect/incomplete geometry (photo shows ring/basin and central portions apparently intersecting floor). Inspect actual surfaces, water/FX, floor intersections, collision and presentation from all angles; complete as a convincing fountain. |
+| M3-LIVE-10 | P2 world signage / dialogue presentation | Captain again objects to text appearing directly in scene/on screen; reception lettering visibly spans window area and ambient dialogue floats near characters. Review oversized/floating diegetic signage and ambient dialogue presentation separately; fit signs to believable physical surfaces and avoid arbitrary floating words while preserving necessary navigation, dialogue and subtitle accessibility. Exact ambient dialogue replacement pending Captain approval. |
+| M3-LIVE-11 | P1 NPC/environment staging | Two NPCs appear confined within a glass enclosure in atrium. Establish intended purpose of enclosure, correct access/pathing/staging if unintended, or clearly communicate legitimate use. No assumed reason for confinement. |
+| M3-LIVE-12 | P1 geometry/materials | Atrium pillars appear hollow/one-sided; inner surfaces visible, outer surfaces missing or malformed, with ragged lower edges in photo. Inspect mesh orientation, normals, face culling, material and actual construction; restore solid-looking finished pillars from all accessible views. |
+
+M3 live QA total: 12. No new implementation orders issued; Captain continuing playtest.
