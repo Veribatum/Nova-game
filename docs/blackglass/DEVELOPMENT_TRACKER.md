@@ -1009,3 +1009,15 @@ Applies to Riggs 2/3/4 and successors, not merely Assignment 021. HQ must includ
 - Send one consolidated after-action report with actual changes, validation evidence, remaining known defects and next steps. HQ must distinguish verified results from agent claims and retain these lessons in transfers and future orders.
 
 Captain expects proactive communication, not repeated hand-holding; HQ is accountable for including these requirements in every future Riggs handoff.
+
+### Captain playtest checkpoint and future equipment tuning — 2026-12-17
+
+Mission Three remains incomplete: Captain stopped before the auction; auction and subsequent mission content have not been playtested by Captain yet. Resume later. M3 remains at 17 recorded QA findings.
+
+Equipment feedback for a future, separate tuning pass (not an implementation authorization):
+- Active Camouflage: Captain is considering time/duration extension relative to the base ability as a tuning/progression direction. Preserve intended cloaked sprint behavior and separately correct its reported alert bug. No specific durations or upgrade numbers approved.
+- Aeris drone: Captain is considering improvements relative to base in range and ability to hunt down targets. Evaluate actual detection, engagement, pursuit and operating/tether constraints in gameplay before selecting tuning values. See M2-LIVE-20. No exact values or final pursuit behavior approved.
+- Thumper: Captain likes current gameplay, no mechanical adjustments requested. Materialization presentation should match the visual language of Devastator armor appearing; use the actual established effect as reference rather than inventing a replacement. Earlier partial reholster charge refund suggestion remains withdrawn.
+- Remaining equipment and ultimates have not yet been evaluated by Captain; Devastator was intended for testing, but no completed ultimate test/acceptance reported. Do not infer approval or rebalance untested abilities.
+
+Defer equipment tuning to further Captain playtests and dedicated later orders; Riggs 021A/B remains its own assignment.
