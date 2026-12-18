@@ -921,3 +921,13 @@ Captain reports first combat attempt ended in death; attempting again with diffe
 | M2-LIVE-23 | P1 navigation/exploration | Intel/data extremely difficult to find. Review actual pickup locations, navigable access, discovery cues and objective clarity. Retain exploration and undiscovered-objective rule; propose discoverable search leads/optional hints rather than automatically revealing secret locations. Captain to decide exact marker behavior. |
 
 M2 findings now 23 including prior intro; no new orders or final acceptance. Continue combat playtest. Existing drone radar range recorded historically as 25m, not confirmed current limiting value. 
+
+### M2 live playtest — completion and extraction presentation
+
+Captain completed Mission Two on the subsequent combat run and is proceeding to Mission Three, intending to try Devastator first. Successful completion establishes a playable combat route, not final QA acceptance.
+
+| QA ID | Priority | Captain observation / acceptance |
+|---|---|---|
+| M2-LIVE-24 | P1 cinematic / extraction polish | Fighter boarding uses an unattractive yellow doorway instead of a credible fighter hatch. Rework the actual extraction boarding presentation: an integrated hull hatch/canopy as appropriate to the fighter's design, believable open/close articulation, convincing approach and boarding animation, no placeholder yellow portal or visible clipping. Preserve completed extraction functionality and verify in gameplay. |
+
+Thumper feedback: Captain likes the equipment; briefly considered partial charge recovery upon reholstering, then explicitly withdrew the suggestion. No charge mechanic changes authorized. Rapscallion airlock departures remain disliked; defer fighter/hangar departure redesign to the planned Rapscallion renovation, as previously recorded. Mission Two live QA total: 24 findings. Standing by for Mission Three; no new orders issued.
