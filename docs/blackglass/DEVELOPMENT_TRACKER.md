@@ -1077,3 +1077,9 @@ Captain supplied final AAR. **021B production implementation and scoped verifica
 - Integrate only through the authoritative 021A player foundation. Preserve stealth detection, active camouflage, Specter, inventory and ammunition, controls, camera, body interactions, progression/save-load, and Legion combat.
 - Make a recoverable pre-work checkpoint and incremental checkpoints. Supply one written after-action report with changed files, rendered and gameplay checks, regressions, remaining defects, and recovery locations. Preserve local review evidence; no extra video-delivery troubleshooting.
 - No enemy AI expansion, balance pass, environment work, or ultimate redesign. Skippy remains stood down; no new Skippy assignment.
+
+### Interim implementation and verification — developer-reported, acceptance pending
+
+- The shared candidate passed 12 construction cases with swept clearance. Riggs visually inspected the corrected crouched holster, corner exit, and opposite-angle Heavy contact. Swept clearance exposed a wall intersection during the victim's settling animation; the wall-aligned resting direction correction still needs verification.
+- In live production checks, Riggs exercised five human variations in Level One, all three Soldier variations in Level Two, and the Heavy side strike. Movement and combat controls returned after those cases. The shared production integration reportedly leaves the authoritative Nova player foundation unchanged.
+- Open before acceptance: the Heavy fall has a sharp leg lift into Nova's space; first test positions for rear and low Heavy variants had no valid prompt, so further live-position checks are pending. Also verify that the candidate interruption handler lets an already-defeated enemy finish falling if Nova is interrupted. No final after-action, full regression, or Captain acceptance yet.
