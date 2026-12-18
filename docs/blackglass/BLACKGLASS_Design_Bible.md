@@ -6258,3 +6258,11 @@ Use Blender shape keys/blend shapes where the actual mesh permits, preserving No
 ### Skippy — reusable cinematic dialogue system
 
 Use the established Blender-to-GLB-to-Godot workflow; verify actual imported shape support. Provide expression blending/transitions, lip synchronization with recorded dialogue, natural blinking, eye contact, head movement, body gestures, cinematic cameras, subtitles and interactive dialogue choices. Reuse for High Society bidding and passenger interactions, Rapscallion crew, Port Fortuna merchants and syndicates, and future missions. Begin with an isolated Nova demonstration and evaluate at actual cinematic camera distance. No specific lip-sync technology, facial topology repairs, schedule or assignment number approved yet. Final implementation requires Captain acceptance.
+
+## December 18, 2026 — Nova stealth takedown animation standard
+
+**Approved design direction; production delivery and Captain acceptance pending.** Nova uses multiple paired takedown animation variants adapted to human and Kharuun models and their different proportions. The paired motion needs convincing timing, contact, alignment, weight, and a grounded finish. Transition naturally from armed or crouched movement and back into normal control without sliding, popping, or clipping.
+
+Use the shared Nova player foundation from Assignment 021A in all applicable levels, not per-level player forks. Retain existing detection, camouflage and Specter behavior, inventory, controls, camera, body interactions, progression and save/load, and the completed Legion systems. This is animation and integration polish, not a change to the stealth rules or ability balance.
+
+Acceptance requires inspecting rendered sequences from multiple gameplay viewpoints, including repeated use, uneven terrain and confined spaces. Keep implementation status, scope and verification evidence in the [development tracker](DEVELOPMENT_TRACKER.md).
