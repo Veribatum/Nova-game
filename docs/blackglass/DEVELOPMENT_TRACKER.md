@@ -1089,3 +1089,11 @@ Captain supplied final AAR. **021B production implementation and scoped verifica
 - **Captain live playthrough:** Completed Level Three (High Society) on the route played and reached the introductory Port Fortuna plaza. Supplied gameplay photo shows Nova facing the signed Port Fortuna entrance. This supersedes the earlier pre-auction stopping point.
 - **Captain assessment:** Skippy's level works end to end on this run; the number of moving parts impressed the Captain. Substantial polish is still needed. Keep the existing Level Three QA findings open unless individually resolved; this is not all-branch verification or final polish acceptance.
 - **Design direction confirmed:** Port Fortuna is the main recurring hub introduced at the end of Level Three. The intro is playable; full hub systems and repeat visits were not verified on this run. Rapscallion remains Nova's ship/home base. No new assignment issued.
+
+## 2026-12-18 — Buffy assigned 022 staging follow-through; post-integration cleanup required
+
+- Captain confirmed Buffy received the 022 order and can access the project volume. Captain reports Blender and Godot connectivity, plus Unreal access for future asset conversion; no conversion work is authorized by this assignment. Buffy may recover, edit and test 022 in its isolated staging copy; no live project writes or production installation without Captain approval. Results are pending.
+
+### Standing closeout rule for future production integrations
+
+After Captain acceptance and a production smoke test, include a cleanup pass in the closeout. Record the changed-file manifest and after-action notes, and verify a recoverable, documented rollback and preservation of unique source assets or approved milestones before removing anything. Check that production and other active workspaces do not reference the proposed cleanup files. Inventory old preview videos, exports, temporary checks/caches, duplicate staging copies and duplicate delivery bundles with paths and sizes. Remove only confirmed disposable copies within approved scope; flag uncertain files, unique evidence and recovery archives for Captain review. Report what was retained, what was removed and how much space was reclaimed. Do not interrupt active assignments to perform cleanup or apply blanket deletions to old delivery folders.
