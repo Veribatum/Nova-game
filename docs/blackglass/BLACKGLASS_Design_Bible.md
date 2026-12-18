@@ -6197,6 +6197,10 @@ The client, rival bidder, artifact provenance, exact win/loss complications and 
 
 Captain selects **Port Fortuna** as the official name of the permanent market city introduced at the conclusion of Mission Three — High Society. Its public identity is a prosperous, respectable, multicultural commercial destination for travelers, merchants, families and businesses. The black market and criminal syndicates operate beneath this legitimate identity; most visitors are unaware of their presence. The proposed public slogan, “Where opportunity awaits,” remains optional. Preserve the luxury cruiser arrival, Broker invitation, persistent commerce and freely explorable city direction. An orbital freeport remains the favored setting; exact location, architecture and district names remain open. No production implementation authorized.
 
+### Campaign role and current introduction
+
+Port Fortuna is the main recurring campaign hub, first introduced at the end of Level Three (High Society). Rapscallion remains Nova's ship and home base. The Captain has played through to the Port Fortuna introduction; that milestone does not establish that repeat visits or the full hub systems are implemented. See the [development tracker](DEVELOPMENT_TRACKER.md) for playtest and polish status.
+
 ## December 15, 2026 — Port Fortuna: districts and attractions
 
 Captain approves the six-district design direction for Port Fortuna. The city is a beautiful, interconnected, multicultural destination worth exploring between contracts, not merely a vendor menu. Rapscallion remains Nova's home. Preserve the respectable public identity and concealed criminal underworld; avoid unnecessary loading screens and mandatory transport between districts.
