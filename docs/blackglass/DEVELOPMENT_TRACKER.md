@@ -980,3 +980,15 @@ Captain likes the gaming-room assistance mini-game; preserve its functionality a
 | M3-LIVE-17 | P2 dialogue variety | Numerous NPCs repeat the same warning about not buying the soup. Audit dialogue distribution and repetition; add appropriate varied lines by character/species/location while preserving intentional recurring jokes and existing interactive conversation system. |
 
 M3 live QA total: 17. No new orders issued; Captain continuing playtest.
+
+### 2026-12-17 — Riggs 4 / Assignment 021A/B: Godot MCP troubleshooting corrective action
+
+**Status: OPEN — connectivity not yet confirmed restored.** Captain directed HQ to document the troubleshooting failure.
+
+- Riggs reported direct connection `AUTH_FAILED` and an empty Godot project registry. Captain restarted ChatGPT Desktop; the failure persisted. Riggs prematurely requested reopening Godot/restarting the existing MCP bridge without first establishing whether the bridge was stopped.
+- On rechecking, Riggs reported that expected editor bridge port 6550 was listening despite the empty registry. He acknowledged that his earlier check had not established the bridge was stopped and began examining client/bridge protocol and authentication. A listening port alone does not establish correct process identity, valid authorization or successful project registration.
+- **Process failure:** unnecessary restart request before checking endpoint/process identity, known-good connection procedure and client authentication. Avoid transferring speculative troubleshooting to the Captain, wasting time and usage. Do not attribute the failure to prior Claude access without evidence.
+- **Corrective directive issued to Riggs 4:** verify the existing client, endpoint, protocol, authentication configuration, owner of port 6550 and exact production root `/Volumes/BLACKGLASS/Nova Game/Test/Engine Projects/Godot/modular-sci-fi-megakit`; use the previously successful connection procedure. Do not disable authentication, modify/reinstall the bridge or invent replacement infrastructure. Preserve checkpoint and staged work. Resume 021A/B only after connectivity is confirmed; report exact failed check and evidence if blocked, or verified root cause and resolution.
+- Riggs reported checkpoint/staged changes intact and production files unchanged; HQ has not independently verified that assertion. No confirmed root cause or resolution yet.
+
+**Standing SOP lesson:** verify before escalating; an empty discovery registry is a symptom, not proof of a stopped service. Check endpoint/process, client/authentication and actual registered project before asking Captain to restart anything.
