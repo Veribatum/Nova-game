@@ -943,3 +943,9 @@ Captain reports initial gameplay positive; steward greeting upon boarding looks 
 | M3-LIVE-03 | P1 character presentation | Facial animations require substantial work. Review dialogue/close-up sequences, expressions, speaking animation and eye/head behavior; preserve successful greeting staging and each character's identity. Broader facial animation work may apply across campaign; no exact implementation chosen yet. |
 
 M3 live QA total: 3. No new orders issued; continue Captain's playtest.
+
+### M3 live playtest — cabin briefing
+
+- **M3-LIVE-04 (P1 cinematic blocking):** During Nova's cabin dialogue with Steward Imre Lund, the steward faces away and Nova speaks to the back of her head (photo supplied). Correct actor orientation, eyelines, dialogue blocking and shot framing throughout the cabin briefing; both characters should face one another naturally when conversing, with motivated turns if needed. Preserve the dialogue, scene progression and approved initial greeting. Verify the entire actual cinematic in gameplay, not merely transforms in the editor.
+
+M3 live QA total: 4. No new orders issued.
