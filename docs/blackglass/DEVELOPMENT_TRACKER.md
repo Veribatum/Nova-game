@@ -1,5 +1,15 @@
 # BLACKGLASS — Development tracker
-Updated 2026-12-17. Owner direction supersedes prior plans. This is a living production record, not the canonical story Bible. No proprietary asset binaries or confidential story reveals included.
+Updated 2026-12-18. Owner direction supersedes prior plans. This is a living production record, not the canonical story Bible. No proprietary asset binaries or confidential story reveals included.
+
+## Current developer roster
+
+| Developer | Role | Current assignment and authority |
+|---|---|---|
+| Skippy | Godot gameplay, systems and level construction | Standing down; no new assignment. |
+| Riggs | Technical art, rigging, animation and production polish | Previously handled 022 in production; work paused before a final report. |
+| Buffy | Developer, currently assigned animation correction and gameplay verification | **022 active in isolated staging:** recover and finish Nova's stealth takedowns, starting from the latest usable work. Verify and fix the Heavy fall, rear and low variants, corner clearance, and interrupted target recovery in rendered gameplay. Deliver a playable candidate and written report. No live project writes or production installation without Captain approval. |
+
+The Captain retains final acceptance. HQ maintains assignments, continuity and verification records. See [Buffy’s current assignment and the closeout rule](#2026-12-18--buffy-assigned-022-staging-follow-through-post-integration-cleanup-required).
  
 | ID | Priority | Work | Status | Acceptance |
 |---|---|---|---|---|
