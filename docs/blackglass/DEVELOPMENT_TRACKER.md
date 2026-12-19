@@ -7,7 +7,7 @@ Updated 2026-12-19. Owner direction supersedes prior plans. This is a living pro
 |---|---|---|
 | Skippy | Godot gameplay, systems and level construction | Standing down; no new assignment. |
 | Riggs | Technical art, rigging, animation and production polish | Previously handled 022 in production; work paused before a final report. |
-| Buffy | Animation correction and gameplay verification | **023 armor candidate ready for Captain review; staging only.** 022 Heavy fix remains installed per report; Captain’s live check remains open. |
+| Buffy | Animation correction and gameplay verification | **023 armor candidate not accepted; Huntress corrections required. Staging only.** 022 Heavy fix remains installed per report; Captain’s live check remains open. |
 
 The Captain retains final acceptance. HQ maintains assignments, continuity and verification records. See [Buffy’s original assignment and the closeout rule](#2026-12-18--buffy-assigned-022-staging-follow-through-post-integration-cleanup-required).
  
@@ -1131,3 +1131,15 @@ Captain requested Buffy’s next order without waiting for tonight’s 022 live 
 - **Files and rebuild limitation:** Staging runtime changes are `assets/ghost/armor.res`, `assets/ravager/armor.res` and `assets/devastator/armor.res`. The shared Python generator was changed and syntax-checked but not run end to end because dependencies were unavailable. Before relying on a future rebuild, compare its shoulder weights and renders with this candidate. No automated tear test was added.
 - **Evidence and cleanup:** In `BLACKGLASS_023_BUFFY`, preserve `ASSIGNMENT_023_REPORT.md`, `REVIEW/`, and the 8.3 MB `checkpoints/00_PreEdit/` rollback during acceptance. Buffy reported reclaiming about 942 MiB of temporary outputs (~0.99 GB). No cleanup of 022 or production was reported.
 - **Review focus:** Prioritize Huntress and uncloaked Specter from behind with the arm raised or torso twisted. Do not install without Captain approval. 022’s live Heavy side-strike check is separate and unchanged.
+
+### 2026-12-19 — Captain’s Huntress review: not accepted
+
+The Captain identified five visible defects in the 023 Huntress clip and supplied reference stills. These findings supersede the candidate’s reported pass for Huntress; do not install the candidate. The other forms’ staging results remain developer-reported, not Captain-approved.
+
+1. Both legs appear bowed. Compare base Nova and Huntress in the same idle, movement and bow-draw poses to isolate mesh/skinning versus pose or animation.
+2. Left-side view with the bow held under Nova’s left arm: triangular see-through opening below the arm.
+3. Front view: rear bunny insignia is visible through the front just left of the chest. It should remain visible from the rear only.
+4. Bow draw: major spike-like deformation under the arm. Check through the full draw and release, not just at rest.
+5. Rear view: visible opening beside the quiver. Verify the area with the quiver equipped; do not treat the quiver hiding it as a fix.
+
+Reproduce the supplied angles and poses in rendered staging gameplay and retain matched before/after evidence. Do not assume these all share the original shoulder-weight cause; recheck the other forms if shared assets change. Production and 022 remain untouched by this review.
