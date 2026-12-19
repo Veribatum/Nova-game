@@ -1,5 +1,5 @@
 # BLACKGLASS — Development tracker
-Updated 2026-12-18. Owner direction supersedes prior plans. This is a living production record, not the canonical story Bible. No proprietary asset binaries or confidential story reveals included.
+Updated 2026-12-19. Owner direction supersedes prior plans. This is a living production record, not the canonical story Bible. No proprietary asset binaries or confidential story reveals included.
 
 ## Current developer roster
 
@@ -7,7 +7,7 @@ Updated 2026-12-18. Owner direction supersedes prior plans. This is a living pro
 |---|---|---|
 | Skippy | Godot gameplay, systems and level construction | Standing down; no new assignment. |
 | Riggs | Technical art, rigging, animation and production polish | Previously handled 022 in production; work paused before a final report. |
-| Buffy | Animation correction and gameplay verification | **022 Heavy fix installed in production per after-action report; verified in staging.** Captain’s live check pending. No new assignment. |
+| Buffy | Animation correction and gameplay verification | **023 armor candidate ready for Captain review; staging only.** 022 Heavy fix remains installed per report; Captain’s live check remains open. |
 
 The Captain retains final acceptance. HQ maintains assignments, continuity and verification records. See [Buffy’s original assignment and the closeout rule](#2026-12-18--buffy-assigned-022-staging-follow-through-post-integration-cleanup-required).
  
@@ -1120,4 +1120,14 @@ After Captain acceptance and a production smoke test, include a cleanup pass in 
 
 ## 2026-12-18 — Buffy Assignment 023 prepared: ultimate armor geometry
 
-Captain requested Buffy’s next order without waiting for tonight’s 022 live check. **Order prepared for Captain to relay; receipt and start unconfirmed.** Fix ULT-ARMOR-01 across Huntress, Specter, Ravager and Devastator: reproduce the rear shoulder/torso openings in rendered gameplay, correct the underlying defect, preserve approved visuals and Specter’s intentional camouflage, and verify all four forms. Reuse current playable staging if suitable; no full project clone, live writes or installation. Keep 022’s changes, evidence and rollback intact. Deliver a staged candidate, matched local evidence and written results. The 022 live check remains open.
+Captain requested Buffy’s next order without waiting for tonight’s 022 live check. **Historical order prepared for Captain to relay; superseded by the Dec 19 after-action below.** Fix ULT-ARMOR-01 across Huntress, Specter, Ravager and Devastator: reproduce the rear shoulder/torso openings in rendered gameplay, correct the underlying defect, preserve approved visuals and Specter’s intentional camouflage, and verify all four forms. Reuse current playable staging if suitable; no full project clone, live writes or installation. Keep 022’s changes, evidence and rollback intact. Deliver a staged candidate, matched local evidence and written results. The 022 live check remains open.
+
+## 2026-12-19 — Buffy Assignment 023 after-action: candidate ready, no live install
+
+**ULT-ARMOR-01 remains open for Captain acceptance.** Buffy delivered a playable 023 candidate and reported that production armor hashes were unchanged and the 022 workspace was read-only. This is developer-reported staging verification, not independent HQ inspection or production acceptance.
+
+- **Root cause and fix:** Rigid, mismatched skin weights on separate torso and arm shells pulled apart at the shoulders in raised-arm and twisted poses. Matching the shoulder weight blend across both shells corrected the seam without changing topology, materials, rig, animation, attachments or intentional Specter camouflage.
+- **Render coverage:** Matched before/after views plus Mission Two Dev Mode clips for Huntress, Specter (solid and cloaked), Ravager and Devastator through activation, orbit, movement, combat and deactivation. A representative 022 Heavy silent execution completed and restored control; the 022 animation directory matched its reference byte for byte per report.
+- **Files and rebuild limitation:** Staging runtime changes are `assets/ghost/armor.res`, `assets/ravager/armor.res` and `assets/devastator/armor.res`. The shared Python generator was changed and syntax-checked but not run end to end because dependencies were unavailable. Before relying on a future rebuild, compare its shoulder weights and renders with this candidate. No automated tear test was added.
+- **Evidence and cleanup:** In `BLACKGLASS_023_BUFFY`, preserve `ASSIGNMENT_023_REPORT.md`, `REVIEW/`, and the 8.3 MB `checkpoints/00_PreEdit/` rollback during acceptance. Buffy reported reclaiming about 942 MiB of temporary outputs (~0.99 GB). No cleanup of 022 or production was reported.
+- **Review focus:** Prioritize Huntress and uncloaked Specter from behind with the arm raised or torso twisted. Do not install without Captain approval. 022’s live Heavy side-strike check is separate and unchanged.
