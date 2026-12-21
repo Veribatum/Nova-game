@@ -1166,10 +1166,10 @@ Two Captain-approved visual shot sheets (Undercroft and Waterfront/Fish Market) 
 
 ## 2026-12-21 — Captain-uploaded authoritative concept sheets
 
-The Captain uploaded the three approved visual references (Port Fortuna waterfront/fish market, Undercroft, Rapscallion B+C redesign) in commit [a92e529](https://github.com/Veribatum/Nova-game/commit/a92e529628bb02de70da3be500e7df8555054dda). All three are archived in this documentation directory. Original filenames retained to avoid breaking references; individual subject-to-filename mapping could not be verified because binary retrieval failed. Open the sheets to identify their titles.
+The Captain uploaded the three approved visual references (Port Fortuna waterfront/fish market, Undercroft, Rapscallion B+C redesign) in commit [a92e529](https://github.com/Veribatum/Nova-game/commit/a92e529628bb02de70da3be500e7df8555054dda). All three images have been visually inspected and organized in the concepts directory under their respective locations. Original image bytes are preserved.
 
-- [Captain-uploaded concept sheet 1](./26EBF968-9657-4CFE-A6BD-4B9374E8DC50.png)
-- [Captain-uploaded concept sheet 2](./42B35355-034B-4CEF-A73B-858BDBAE0782.png)
-- [Captain-uploaded concept sheet 3](./58E3CA1F-DA24-40AF-8B08-47716E1812B9.png)
+- [Port Fortuna — Waterfront and Fish Market](./concepts/port-fortuna/waterfront-fish-market.png)
+- [Port Fortuna — Undercroft](./concepts/port-fortuna/undercroft.png)
+- [Rapscallion — Hybrid B+C](./concepts/rapscallion/hybrid-b-c.png)
 
 The waterfront and Undercroft sheets govern Skippy 035D artistic direction, subject to the documented corrections. The Rapscallion sheet governs the later ship renovation, not current construction. These are the Captain's accepted references; no replacement generations required. Existing production assets and established canon take precedence over incidental concept details.
