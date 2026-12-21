@@ -6270,3 +6270,7 @@ Use the established Blender-to-GLB-to-Godot workflow; verify actual imported sha
 Use the shared Nova player foundation from Assignment 021A in all applicable levels, not per-level player forks. Retain existing detection, camouflage and Specter behavior, inventory, controls, camera, body interactions, progression and save/load, and the completed Legion systems. This is animation and integration polish, not a change to the stealth rules or ability balance.
 
 Acceptance requires inspecting rendered sequences from multiple gameplay viewpoints, including repeated use, uneven terrain and confined spaces. Keep implementation status, scope and verification evidence in the [development tracker](DEVELOPMENT_TRACKER.md).
+
+
+## December 21 — Asset visual continuity and Rapscallion art
+Consult [Asset Visual Reference](ASSET_VISUAL_REFERENCE.md), [Fab inventory](FAB_INVENTORY.csv) and [historical asset map](BLACKGLASS_Asset_Map_2026-09-28.txt) before environment concept work. HQ owns visual catalog maintenance; Captain is not responsible for reconstructing previous acquisitions. The reference register indexes all 87 Fab records, identifies the likely Laya Design 60-kit Massive Unreal Engine Bundle, and links verified primary ship galleries. Screenshot binaries remain outstanding. Asset acquisition closed. Captain prefers Rapscallion concepts B and C; black/crimson operational identity with warmer domestic areas is HQ's proposed synthesis, not final approval. Preserve existing production vessel; no construction authorization.
