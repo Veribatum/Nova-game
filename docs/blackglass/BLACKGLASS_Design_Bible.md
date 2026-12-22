@@ -6292,3 +6292,12 @@ The Captain uploaded the three approved visual references (Port Fortuna waterfro
 - [Rapscallion — Hybrid B+C](./concepts/rapscallion/hybrid-b-c.png)
 
 The waterfront and Undercroft sheets govern Skippy 035D artistic direction, subject to the documented corrections. The Rapscallion sheet governs the later ship renovation, not current construction. These are the Captain's accepted references; no replacement generations required. Existing production assets and established canon take precedence over incidental concept details.
+
+## 2026-12-22 — Rapscallion rebuild: diegetic equipment and ultimate introductions
+
+Captain-approved hybrid direction for the future Rapscallion overhaul, retaining the approved B+C artistic reference. Replace generic progression tutorial pop-ups with in-world crew dialogue and interactions. Sparks is male (he/him), the ship's engineer.
+
+- First return after Level One: Sparks greets Nova and directs her to the briefing room because her client is on comms. Nova turns in the mission and receives a short after-action debrief. Sparks also tells her that the console in her quarters is now working: she no longer needs to carry all her equipment at once; the ship can send it to her. Convey equipment materialization naturally through dialogue and use, not a technical exposition dump. Existing basic equipment technology can be restored or improved rather than requiring a newly stolen device.
+- Preferred narrative proposal for later design: add a second mandatory Level One objective alongside the data packet, recovering a simple nanotech or related experimental component from a hidden facility wing. This should provide an early BLACKGLASS breadcrumb without explaining the conspiracy. Sparks examines the recovered item and says he will see what he can do with it. Exact item, wing, dialogue and objective implementation remain undecided.
+- After Level Two: following recovery of the Kharuun facility core, Sparks may reference matter conversion or successful integration of the earlier component. At this return, introduce/unlock ultimate armor abilities for purchase with earned progression points. The exact relationship between the core, nanotech and matter conversion remains a design question; do not establish new technology canon prematurely.
+- Keep existing gameplay and unlock implementation unchanged for now. Schedule these revisions with the Rapscallion rebuild, including any required earlier-level narrative retrofit. No immediate Level One redesign or new developer assignment authorized.
