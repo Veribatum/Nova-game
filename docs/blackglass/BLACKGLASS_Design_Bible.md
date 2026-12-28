@@ -6353,3 +6353,7 @@ After L3 artifact delivery, female Broker refers Nova to a recurring employer at
 
 ### 2026-12-27 — Elias Voss character direction
 Captain approves Elias Voss name and independent contractor profession (navigation/survey/salvage brokerage and sensitive contract intermediary). Captain proposes introducing him as early as the first contract, appearing via hologram during the post-Level One Rapscallion turn-in. HQ recommends intermediary rather than necessarily funding client, first face-to-face meeting at upper-city shop after Broker referral, L4/L5 contracts and L5 cafe erasure. Human male early fifties is HQ's recommended species/appearance, not yet Captain-approved. Earlier introduction and exact L1 client relationship remain proposed; preserve existing mission canon until finalized.
+
+
+## 2026-12-28 — Level Five transition clarification
+Captain directs that Nova reports back after Level Four at Elias Voss's shop. The subsequent post-Level-Five meeting is at a surface bar or cafe on Port Fortuna, where the previously established Voss disappearance occurs. Exact venue and dialogue remain open. HQ proposes Level Five contract briefing at the shop following L4 debrief, subject to Captain approval; tropical expedition with exploration/combat, coastal settlement, jungle ruins and possible lost spacecraft/submerged discovery remain design discussion, not construction authorization. Existing converted Tropical Science Fiction City, Jungle Ruins and Fantasy Forest Village are available candidates; actual individual asset fit requires catalog review.
