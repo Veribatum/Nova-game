@@ -376,3 +376,89 @@ Captain confirms ownership/entitlement for the pictured listings in Epic/Fab and
 | Alien Plant Set — Stylized Sci-Fi Flora (3 Mod… | FX Substrate | Alien vegetation; Unreal, Blender, +4; 3 models advertised | Distinct listing from other flora |
 
 Partial banner: VLGS Sidescroller Framework visible at bottom of first batch, but full listing card/title, publisher and formats clipped. Keep as partial screenshot reference rather than confirmed separately counted product. No new developer assignments; Captain indicated additional screenshots forthcoming.
+
+### Acquisition catalog continuation — IMG_0670–IMG_0709 (40 additional screenshots)
+80 additional fully visible listing cards in the four batches; running screenshot catalog count 120 cards, not verified unique marketplace IDs or new local assets. Same acquisition-only status and provenance rules apply. Repeated partial thumbnails excluded. A cropped additional spaceship image in IMG_0700 lacks title/publisher and is not separately counted.
+
+| Listing (visible title) | Publisher | Category / advertised formats or features |
+|---|---|---|
+| Space Game Starter kit | Galactica Studio | Game template; Unreal |
+| TEUTHISAN – Alien Predator (FREE) | Aaron Sims Creative | Alien creature; Unreal; similar to ASC Teuthisan, reconcile distribution/licensing separately |
+| Vehicle | JuanG3D | Futuristic flying vehicle; Blender, glTF, +2 |
+| Stylized Mushroom | WorldKit-Studio | Flora; FBX, OBJ |
+| Concept Aircraft | Helindu.Art | Flying vehicle; FBX, glTF, +2 |
+| Creature Box Squid | NatalieDesign | Creature; multiple sculpt/3D formats |
+| ASC Teuthisan | Epic Games | Alien creature; Unreal; earlier ASCTeuthisan conversion reported; check license separately from Aaron Sims Creative listing |
+| Insectoid Monster Rig | DM-913 | Rigged creature; Blender, glTF, +2 |
+| Hoplomantis Purpureus | DarkPaperVerse | Insectoid humanoid; Blender, FBX, +4 |
+| Deep Hunter | Crownest Games | Alien ocean ecosystem creature; Unreal |
+| Free Monster Horde – 5 Rigged & Animated 3D… | VaeINTN | 5 rigged animated monsters and 45 arena pieces advertised; Blender, FBX, GLB |
+| Tabecervus Cruentus | DarkPaperVerse | Antlered creature; Blender, FBX, +4 |
+| Free Birds Sampler | mykytasch | Owl, pelican, red wading bird; FBX, 3 models, PBR/1K advertised |
+| Free Horror Monster – Skinwalker – Rigged 3D… | VaeINTN | Rigged monster; walk animation advertised; FBX, GLB |
+| Modular Spaceship Interior — Free Sci-Fi Corr… | TheJRWeb | Interior kit, GLB, FBX, OBJ, Blend advertised; AI disclosure |
+| Aero Test Sensor Rake — Wind Tunnel Instru… | IAMPOPO Studio | Industrial instrumentation; 28 modular props/parts advertised; Unreal, Blender, FBX, GLB |
+| CNC Tech Chassis Extrusion, Heatsink & Blow… | IAMPOPO Studio | Industrial hardware; 26 modular meshes and 28 parts advertised; Unreal, Unity, Blender, FBX, GLB |
+| Free Neon Emissive Materials Pack – 24 Glow … | Qavex Studio | Emissive spheres/tiles; 24 pieces; FBX, GLB, Blend advertised |
+| Free Space Nebula Skybox – 8K Seamless Cop… | shanshuyao | Copper Rose nebula HDRI; 8K panorama, Unity |
+| Free Sci Fi Interceptor Fighter | Blendscapes3D | Spacecraft; Blender, FBX, +3 |
+| Interactive Blue Particle Field & Moving Spher… | vinit | Particle VFX; Maya, Cinema 4D, Blender |
+| Glowing Purple Nebula & Cosmic Voxel Wave … | vinit | Space VFX; Blender, 3ds Max, +2 |
+| Maglev Z+24m Sky-Ring Guideway Viaduct & … | IAMPOPO Studio | Transit infrastructure; 28 modular maglev/seawall meshes, 28 parts; Unreal, Unity, Blender, FBX, GLB |
+| FREE Glamorous Rigged Waitress, Sci-Fi Diner… (Moira) | Belladonna Dream | NPC; 5 animations advertised; Blend, Unreal, GLB, FBX |
+| FREE Essentials — Ventilation | Cycle's Studios | Ventilation props; Blender, FBX, +3 |
+| FREE Glamorous Rigged Waitress, Sci-Fi Diner… (Svetlana) | Belladonna Dream | NPC; 3 animations advertised; Blend, Unreal, GLB, FBX; separate thumbnail/name from Moira |
+| FREE 3 Modular Sci-Fi Holograms & 4K 64-Fra… | GridForge Materials | Three holograms, 4K 64-frame VFX; Blender |
+| FREE 20 Seamless VFX Noise, Dissolve & Eros… | GridForge Materials | 20 seamless 2K noise/dissolve/erosion masks advertised; Blender |
+| FREE 3 Modular Magic Circles & 4K 64-Frame … | GridForge Materials | Three circles and VFX flipbooks; Blender; tech VFX candidate, not magic canon |
+| Solarpunk Glulam Skywalk, Bioswale Boulevar… | IAMPOPO Studio | Raised urban infrastructure; 27 modular meshes, 28 parts; Unreal, Unity, Blender, FBX, GLB |
+| 2T Glitch Zone: Broken Space Post Process | 2taek | Post-processing VFX; Unreal |
+| 20 Free Sci-Fi Panel Decals | Cobalt Game Assets / Marcel Iulian Serban | Materials/decals; Unreal, Unity |
+| Observatory Terminal & Warp Pad | Visitor Pass | Sci-fi props; Unreal |
+| Megawatt Transit Charging Pylon, Vertiport B… | IAMPOPO Studio | Urban mobility props; 6 parts; Unreal, Unity, Blender, FBX, GLB |
+| Sci-Fi Spaceship Interior Kit | ReadyMadeModels | Modular interior; GLB, FBX, OBJ |
+| Vibrant 3D Fractal Landscape & Psychedelic … | vinit | Abstract terrain/VFX; Blender, OBJ, +3 |
+| Futuristic Neon Data Matrix & Glowing Light B… | vinit | Data VFX; Blender, OBJ, +3 |
+| Sci-fi Pistol – High Poly | Stein Games | Fictional weapon art; FBX, high-poly |
+| Orbital Grocery Store — Stained Glass (2 Ass… | R3PROD | Sci-fi shop; 2 assets, 1 animated part advertised; Unreal, Unity, +2 |
+| Free Game Sound Effects – 300 SFX Sampler: … | Willosuna | Audio; Unreal, Unity, Godot/WAV/OGG advertised |
+| Free Blood VFX | Vefects | VFX; Unreal |
+| Third-Person Survival Horror Template (Unity … | Yury Misiyuk | Game template; Unity HDRP, Unity 6 advertised |
+| Meridian Observatory — Sci-Fi Observation D… | High AIQ | Observation interior; Unreal |
+| EVA Hardsuit Ready Room — Sci-Fi Airlock Bay | High AIQ | Airlock/crew equipment interior; Unreal |
+| Free sample Sci-Fi Station: Cargo Terminal | Oleg Ushenok | Station kitbash; Unreal |
+| Hydroponics Deck — Sci-Fi Greenhouse Bay | High AIQ | Greenhouse interior; Unreal |
+| Magic VFX Sample Vol 2 | Mythforge Games | VFX sampler; Unreal |
+| CPU based Blood VFX | MUGI-hk | VFX; Unreal |
+| Metahuman Blood Overlays FREE SAMPLE | Revenor | Character overlays/materials; Unreal |
+| Horror Skins – 3 Free Seamless PBR Creature … | Weasel Whistle | Creature surface materials; 3 seamless 2K PBR skins; Unreal |
+| Free Surface Decals – 5 PBR Decals for Unity … | TaprootSolutions | Concrete crack, scorch, bullet hole, leak stain, paint splatter; Unity, Unreal |
+| Blood Decals – 3 Free Realistic PBR Decals (4… | Weasel Whistle | Materials/decals; Unreal, Unity |
+| Silver Spaceship Interior — Free Modular Sci-… | TheJRWeb | White modular ship interior; GLB, FBX, OBJ, Blend advertised; AI disclosure |
+| Dark Industrial Spaceship Interior — Free Mod… | TheJRWeb | Industrial ship modular kit; GLB, FBX, OBJ, Blend advertised; AI disclosure |
+| Cold Sleep: Cryo Bay, Intact & Derelict | High AIQ | Cryogenic interior variants; Unreal |
+| Stylized Cosmic Wireframe Core with Glowing… | vinit | Animation/VFX; Blender, FBX, +2 |
+| Sci-Fi Modular Outpost: Settlement – Free Pack | Astra Nova | Settlement environment; Unreal |
+| Realistic Modular Robot – Separate Parts | ticblaster | Robot, modular parts; FBX |
+| SKYLINE: Rooftop Utility Props | Voss Game | Rooftop infrastructure; Unreal |
+| Neon Sign Lite (Free) – Neon Text Generator, F… | KATSU UE Tools | Tools/plugins; Unreal; likely needs Godot equivalent |
+| Hologram & Dissolve (Free) – Hologram Shade… | KATSU UE Tools | Tools/plugins; Unreal; shader portability unverified |
+| Switchback Jetpack – Free | WonderFuel | Equipment prop; FBX, GLB |
+| 10 Visual Novel & RPG 4K UHD 2D Scene Back… | IAMPOPO Studio | 2D backgrounds, 10 images 3840×2160 advertised; Unity |
+| Office Desk – Table Furniture Dark Wood LED … | Wondie Alexio | Furniture; Blender, FBX, OBJ |
+| Sci-Fi Industrial Machinery Room & Props — I… | High AIQ | Industrial interior; Unreal |
+| Game Music Mega Pack | Wertandrew | Audio; Unreal, UEFN source; engine/license restrictions must be verified |
+| Procedural Space Lite | BeyondAllSpace | Tools/plugins; Unreal, Unity; celestial bodies |
+| Abyssal Empress – Free Rigged & Animated Fa… | PolyReady | Fantasy character; Blender, OBJ, FBX; 7 texture variants, 12 animations advertised |
+| Sci-Fi Tactical 02 – Parametric MetaHuman O… | Yasin ERHAN | Parametric outfit; MetaHuman badge |
+| Neon Terminal UI Sound Effects Lite – 30 Sci-… | Willosuna | Audio; Unreal, WAV/OGG, 30 sounds advertised |
+| Sci-Fi Cyber-Clinic Asset – Cyberpunk Medba… | SAMOOSAA | Medbay/lab props; GLB, glTF, USDZ |
+| Sci-Fi Space & Energy Tech Pack – Orbital Sat… | SAMOOSAA | Orbital satellite probe and fictional energy pistol art; GLB, glTF, USDZ |
+| Lumen City Sampler | RFKits | City architecture; Unreal, FBX, GLB; sampler, not full kit |
+| Cyberpunk Hyper-Vehicle & Futuristic Sports … | SAMOOSAA | Vehicle; GLB, glTF, USDZ |
+| Stylized Sci-Fi Planet Cosmic Particle Ring 3D… | vinit | Planet/space visuals; glTF, USDZ, +4 |
+| 500 Free Essential Game SFX Starter Pack | HomkaH | Audio; Unity, 500 SFX advertised |
+| Dark Sci-Fi Trim Sheet 02 | Mattia Tomasi | PBR environment trim sheet; Unreal, Unity |
+| Free Dissolve Shader Pack – URP | Eric VFX Studio | VFX; Unity URP, 3 shaders advertised |
+| Invisible VFX | Vefects | VFX; Unreal |
+| Underground Facility Props – Free Sample (5 …) | FanixStudio | Facility props, 5 free sample pieces; FBX, GLB, Blend advertised |
