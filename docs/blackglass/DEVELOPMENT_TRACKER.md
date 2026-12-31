@@ -1496,3 +1496,21 @@ Captain directs HQ to issue Riggs the shark order now. Assignment 046 issued to 
 
 ### Captain revised order — Riggs 045 R03 polish before production installation (2026-12-31)
 Captain clarifies that the proposed follow-on order was never delivered to Riggs. Do not reference that proposed assignment in Riggs's current instructions. 045 R03 is the only order to send: polish the existing aquatic animations first, especially climb-out weight transfer, planted hands, leg/foot clearance, landing and armed recovery; improve stiff sculling/treading, hover and low-air poses and blend transitions where needed without replacing otherwise successful clips. Preserve existing skeleton, controller, oxygen/damage/camera/equipment APIs and all previously accepted work. Verify the polished candidate in the isolated pool and actual Level Five cenote/air-pocket shelf, then install the eleven animations in the authoritative player foundation and seven existing researcher performances at their reserved 044H locations. Scoped pre-install recovery checkpoint, focused affected gameplay verification, concise production walkthrough and report. Preserve Skippy's world systems, mission and anomaly logic, original assets, accepted 039/040, 041 R08, R18/R19 and Level Four. No additional assignment, stand-down or handoff. This expressly supersedes earlier integration-without-polish instructions. Captain review of final production results remains pending.
+
+## 2026-12-31 — Additional Buffy asset conversions and Captain duty restriction
+
+Captain supplied Buffy's same-morning conversion report screenshot (IMG_0657.webp). In addition to the aquatic directory inventory, Buffy reports the following non-fish resources converted, including level scenes and merged animations as applicable. Counts and contents are developer-reported, not independent local QA. Preserve source and converted resources; these are availability records, not final art or production placement approvals.
+
+| Resource | Reported contents |
+|---|---|
+| Spiders | 3 rigged spiders, 114 animation clips |
+| SFB_Scorpion | Rigged scorpion, 15 animation clips |
+| LowP_AlienPlants | Alien plant meshes |
+| InfinityPBR_Creatures | Mushroom Monster and Plant Monster |
+| SciFi_Ambience_Vol1 | 20 background sound files |
+| Underwater_shipwreck | Underwater wreck level, landscape, lights and material overrides; already listed in aquatic directory inventory, do not double-count |
+| Animals pack land creatures | Already on the earlier list per Buffy; exact pack directory and species/count not established by this screenshot, do not double-count or assume identical to Animated_Creatures_18 without confirmation |
+
+Buffy reports no other packs outside the sea-life order were touched that day. No additional exact local paths or file-level QA inferred from screenshot.
+
+Captain explicitly rejected Buffy's alien shark model and removes Buffy from modeling duty effective immediately. This is a personnel scope decision: Buffy may continue authorized conversions, asset inventory and pipeline/performance tasks, but must not create or redesign character/creature meshes or undertake original modeling unless Captain reverses this restriction. Preserve the rejected adaptation separately, source conversion was not rejected. Riggs remains technical artist/modeling specialist, with current 045 R03 polish/integration priority; no new modeling assignment, stand-down, or editor handoff issued.
