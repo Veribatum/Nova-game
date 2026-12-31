@@ -1454,3 +1454,33 @@ R02 delivery: eleven reusable Nova aquatic clips (surface swimming, treading, en
 HQ independently inspected timestamped frames across all four silent final videos (Aquatic Normal Speed 25.27s, Climb Quarter Speed 28.87s, Level Five Aquatic Gameplay 13.23s, Researchers Level Five 36.20s), at roughly 1–2 fps, including all three quarter-speed climb angles and 2 fps actual shelf recovery. Sampled visual review, not continuous playback or independent gameplay tests. Forward/directional swimming serviceable; treading and low-air poses stiff; climb hang-to-stand weight transfer abrupt, but demonstrated ledge clearance and armed recovery. Collapsed scenes acceptable; fusion reads more like leaning/contact than integrated bodies; suspended and distorted researchers are a usable horror foundation. Defer ponytail/outfit water simulation, bespoke holster/retrieval, sculling/idle and climb polish, sculpted fusion surfaces. Other mission ledges need targeted validation in integration. Do not hold construction for these visual issues.
 
 R03 scope: install reusable aquatic animation adapter/resources into the authoritative Nova foundation using established world movement/oxygen/damage/camera/equipment APIs; install all seven researcher performances in the existing Level Five scene, retaining 044H anomaly escalation, gravity and mission logic. Scoped pre-install recovery checkpoint; merge only exact needed changes, preserve accepted work and original assets. Focused affected-system and actual mission ledge checks only; concise integrated production walkthrough, modified-file register/recovery instructions. No new story/AI, broad profiling, full backup, unrelated polish, stand-down or editor handoff. Production completion remains pending Riggs report and Captain review.
+
+## 2026-12-31 — Captain-confirmed converted aquatic inventory and alien adaptation status
+
+SUPERSEDES earlier aquatic acquisition/availability notes. Captain confirms Buffy has converted the following assets under `/Volumes/BLACKGLASS/Asset library/Converted Assets/`. Source: Captain-supplied directory inventory on December 31, 2026; actual local bytes, license records and full per-asset QA not independently verified by HQ. These are 19 directories, not 19 individual species. Do not confuse acquired/converted source assets with approved alien adaptations, production installation or gameplay readiness.
+
+| Converted directory (relative to root) | Contents / status |
+|---|---|
+| Shark/ | Shark |
+| Animated_Frilled_Shark/ | Frilled shark; meshes/Frilled_Shark.glb |
+| Bluegill/ | Bluegill |
+| Cichlid_SET/ | Cichlids |
+| Colorful_Fish/ | Colorful fish |
+| Fish_Simple/ | Simple fish |
+| Kawaii_Cartoon_Fish/ | Cartoon fish |
+| Free_Fish/ | Fish; explicitly un-QA'd |
+| Blue_Crab/ | Blue crab |
+| Low_Poly_Seahorse/ | Seahorse |
+| Jellyfish/ | Jellyfish |
+| Sperm_Whale/ | Sperm whale |
+| Stylized_Whales/ | Whales |
+| Animated_Creatures_18/ | 18 animated creatures; 23 GLBs |
+| SeaQuest_DSV/ | Submarine, not wildlife |
+| Arapaima_Gigas/ | Arapaima |
+| ASCTeuthisan/ | Alien squid humanoid |
+| FishMan/ | Fish humanoid |
+| Underwater_shipwreck/ | Wreck level, not wildlife |
+
+Captain previously authorized experimentation with turning existing aquatic anatomy/rigs/animations into original alien species. Captain was dissatisfied with the results of the earlier alien adaptation attempts and subsequently requested shark and jellyfish concept images. These concepts are visual direction, not evidence of accepted finished models. Neither the shark nor jellyfish nor any other aquatic animal has Captain-approved alien art or production placement. Preserve the converted originals, reusable rig/animation foundations and separate adapted candidates; do not claim assets are ready, discard them, reconvert them, or place them in Level Five merely because they appear in this list. The submarine, wreck and humanoids are separate asset categories; no blanket approval for their use.
+
+HQ correction: previous statements that only the shark was acquired/available, that aquatic animals were ready for placement, or that only the shark was approved were erroneous or stale. Captain directed HQ to stand by and then explicitly ordered this documentation correction. No new Buffy work order, editor handoff or wildlife production integration authorized by this update. Riggs 045 aquatic animation and researcher work is separate from wildlife preparation.
