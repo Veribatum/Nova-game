@@ -1523,3 +1523,6 @@ Captain supplied 20 Fab library screenshots, 40 identifiable listing cards (incl
 
 ### Fab catalog continuation IMG_0670–IMG_0709
 80 additional cards indexed in Asset and World Plan and Bible (running 120 cards across 60 screenshots; marketplace IDs/overlaps not verified). Acquisition only, separate prior conversion reports preserved; no new developer assignment. More batches expected.
+
+### Fab acquisition catalog completed — IMG_0658–IMG_0669
+Captain supplied final 12 screenshots: 22 new catalog rows plus one repeat Sandstorm FX confirmation explicitly saved in library. Complete scope: 72 screenshots, 142 catalog rows, 143 fully visible listing sightings; exact unique marketplace IDs/overlaps not verified. Sandstorm FX not double-counted. Full listings in Asset and World Plan and Design Bible; interactive Bible card updated. Captain-confirmed acquisition only; previous local conversion reports retained separately and require reconciliation before duplicate download/conversion. No new work order, installation, or canon assignment authorized.
