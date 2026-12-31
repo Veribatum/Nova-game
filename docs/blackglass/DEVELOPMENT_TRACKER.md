@@ -1526,3 +1526,6 @@ Captain supplied 20 Fab library screenshots, 40 identifiable listing cards (incl
 
 ### Fab acquisition catalog completed — IMG_0658–IMG_0669
 Captain supplied final 12 screenshots: 22 new catalog rows plus one repeat Sandstorm FX confirmation explicitly saved in library. Complete scope: 72 screenshots, 142 catalog rows, 143 fully visible listing sightings; exact unique marketplace IDs/overlaps not verified. Sandstorm FX not double-counted. Full listings in Asset and World Plan and Design Bible; interactive Bible card updated. Captain-confirmed acquisition only; previous local conversion reports retained separately and require reconciliation before duplicate download/conversion. No new work order, installation, or canon assignment authorized.
+
+### Captain standing guidance — Fab-first asset sourcing (2026-12-31)
+Captain directs proactive Fab checks at future asset-sourcing and level-planning reviews, especially free/limited-time offers and eligible Personal-tier listings. Prioritize existing inventory, visual fit, Godot portability, rights, runtime budgets and conversion/storage costs. Policy recorded in Asset and World Plan and Design Bible; no automatic monitoring, purchases, downloads or new conversion assignments authorized.
