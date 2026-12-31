@@ -39,3 +39,6 @@ Automated traversal or a report asserting success does not replace manual visual
 
 ## Documentation and succession
 Document reasoning-relevant decisions, exact verified paths, unfinished issues, open assignments and mistakes as permanent GitHub records. Every HQ successor must consult this SOP, tracker, Bible and asset index before directing developers. Never claim memory or a saved file substitutes for verifying source.
+
+## 2026-12-31 — Buffy modeling duty restriction (Captain directive)
+Captain rejected Buffy's alien shark adaptation and removed Buffy from modeling duty. Buffy remains eligible for authorized conversion, inventory, asset pipeline and performance investigations, but no original modeling or character/creature mesh redesign unless Captain explicitly reverses restriction. Riggs remains technical art specialist; no new assignment, stand-down or editor handoff implied. Preserve converted source assets and rejected adaptation for traceability. See Asset and World Plan and development tracker for same-morning conversion report.
