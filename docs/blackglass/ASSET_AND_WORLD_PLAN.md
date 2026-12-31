@@ -265,3 +265,33 @@ Captain supplied six screenshots of Fab results demonstrating that HQ failed to 
 - [Fish](https://www.fab.com/listings/fed5a7d0-426f-47b1-a3a3-863fddff0d3e), Youssef Hamdan: free textured-looking FBX, rig/animation unverified. 
 - Other screenshot discoveries: LapaModels Free Stylized Whales and Free Fish, Kamilla Kraus Colorful Fish, Anees Animates Animated Mutadon, Sindre rigged T-Rex, Kultasusi Low poly fish. Catalog as Captain discoveries only; stylized/prehistoric/fantastical assets not automatically approved for ordinary Level Five wildlife.
 Use free credible candidates first; price/format/animation/actual license and suitability to be confirmed before installation. Species placement and any alien adaptation remain design decisions. No editor work or developer assignment authorized by this note.
+
+## 2026-12-31 — Captain-confirmed converted aquatic inventory and alien adaptation status
+
+SUPERSEDES earlier aquatic acquisition/availability notes. Captain confirms Buffy has converted the following assets under `/Volumes/BLACKGLASS/Asset library/Converted Assets/`. Source: Captain-supplied directory inventory on December 31, 2026; actual local bytes, license records and full per-asset QA not independently verified by HQ. These are 19 directories, not 19 individual species. Do not confuse acquired/converted source assets with approved alien adaptations, production installation or gameplay readiness.
+
+| Converted directory (relative to root) | Contents / status |
+|---|---|
+| Shark/ | Shark |
+| Animated_Frilled_Shark/ | Frilled shark; meshes/Frilled_Shark.glb |
+| Bluegill/ | Bluegill |
+| Cichlid_SET/ | Cichlids |
+| Colorful_Fish/ | Colorful fish |
+| Fish_Simple/ | Simple fish |
+| Kawaii_Cartoon_Fish/ | Cartoon fish |
+| Free_Fish/ | Fish; explicitly un-QA'd |
+| Blue_Crab/ | Blue crab |
+| Low_Poly_Seahorse/ | Seahorse |
+| Jellyfish/ | Jellyfish |
+| Sperm_Whale/ | Sperm whale |
+| Stylized_Whales/ | Whales |
+| Animated_Creatures_18/ | 18 animated creatures; 23 GLBs |
+| SeaQuest_DSV/ | Submarine, not wildlife |
+| Arapaima_Gigas/ | Arapaima |
+| ASCTeuthisan/ | Alien squid humanoid |
+| FishMan/ | Fish humanoid |
+| Underwater_shipwreck/ | Wreck level, not wildlife |
+
+Captain previously authorized experimentation with turning existing aquatic anatomy/rigs/animations into original alien species. Captain was dissatisfied with the results of the earlier alien adaptation attempts and subsequently requested shark and jellyfish concept images. These concepts are visual direction, not evidence of accepted finished models. Neither the shark nor jellyfish nor any other aquatic animal has Captain-approved alien art or production placement. Preserve the converted originals, reusable rig/animation foundations and separate adapted candidates; do not claim assets are ready, discard them, reconvert them, or place them in Level Five merely because they appear in this list. The submarine, wreck and humanoids are separate asset categories; no blanket approval for their use.
+
+HQ correction: previous statements that only the shark was acquired/available, that aquatic animals were ready for placement, or that only the shark was approved were erroneous or stale. Captain directed HQ to stand by and then explicitly ordered this documentation correction. No new Buffy work order, editor handoff or wildlife production integration authorized by this update. Riggs 045 aquatic animation and researcher work is separate from wildlife preparation.
