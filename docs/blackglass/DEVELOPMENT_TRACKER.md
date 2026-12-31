@@ -5,7 +5,7 @@ Updated 2026-12-30. Owner direction supersedes prior plans. This is a living pro
 
 | Developer | Role | Current assignment and authority |
 |---|---|---|
-| Skippy | Godot gameplay, systems and level construction | 044H reported; Level Five open, construction-only. No stand-down or handoff authorized. |
+| Skippy | Godot gameplay, systems and level construction | 044H reported; weekly usage exhausted (Captain confirmed); Level Five open, Sunday resumption. Editor handoff pending Captain authorization. |
 | Riggs | Technical art, rigging, animation and production polish | 043 storage recovery and historical staging assessment tracked below; seven L5 researchers and swim set reserved. No new assignment authorized. |
 | Buffy | Asset conversion, inventory, optimization and separately assigned staging | Converted inventory reported; full installed inventory and CPU/GPU/asset optimization queued after Skippy's weekly usage expires, subject to Captain coordination. No editor handoff authorized. Historical 023/022 records retained below. |
 
@@ -1438,3 +1438,6 @@ Level-local cosmetic escalation implemented along vessel route; intensity zero i
 
 ### 044H continuation — latest developer report
 Apparition now uses both head/camera LOS and appears ahead or behind, red rim lighting, confirmed visible in walked test; live mirroring near approach at 10 updates/s. Delayed spatial footsteps start control room, intensify and continue briefly after Nova stops. Containment rings/wreckage accelerate with proximity. Cosmetic false lab door changes open/closed only off-gaze; works but cabinets obscure it, move to clear wall. Remaining: false door placement; temple passage and bush camera clipping; broader early-level escalation and any outstanding full gantry/platform coverage not explicitly confirmed. `levels/tropical/l5_anomaly.gd` TODO; tests `anom2` and `fdoor`. Developer report only, no new footage or checkpoint reported. Usage last confirmed 99%; continue construction until exhausted as Captain directs; no stand-down/handoff authorized.
+
+### Captain confirmed usage exhaustion — 2026-12-30
+Captain confirms Skippy reached 100% usage. Stop further requests to Skippy until Sunday January 3, 2027 reset (per Captain's planned resumption). Latest reported work is 044H continuation; exact worktree state after that report unverified. Resume at levels/tropical/l5_anomaly.gd TODO, preserve completed apparition/live pose/footsteps/ring acceleration and false-door prototype; open defects and broader escalation remain. No final acceptance. Editor handoff and Riggs/Buffy assignments require Captain authorization. HQ recommendation: Riggs swimming animation and researcher technical art; Buffy asset pipeline/performance only as authorized. No new orders to Skippy.
