@@ -462,3 +462,39 @@ Partial banner: VLGS Sidescroller Framework visible at bottom of first batch, bu
 | Free Dissolve Shader Pack – URP | Eric VFX Studio | VFX; Unity URP, 3 shaders advertised |
 | Invisible VFX | Vefects | VFX; Unreal |
 | Underground Facility Props – Free Sample (5 …) | FanixStudio | Facility props, 5 free sample pieces; FBX, GLB, Blend advertised |
+
+### Acquisition catalog completion — IMG_0658–IMG_0669 (final 12 screenshots)
+
+Captain supplied the final screenshots: IMG_0660–IMG_0669 and IMG_0659 plus IMG_0658(1). Twenty-two additional full library listing cards and one additional repeat confirmation of Sandstorm FX. The latter explicitly says “Saved in My Library” and is already represented in the first catalog table; no second entry or entitlement is counted. Featured seller/partial product imagery is excluded. 
+
+| Listing (visible title) | Publisher | Category / advertised formats or features |
+|---|---|---|
+| Light Autonomous Tank | Lagst | Fictional vehicle; FBX |
+| Neon Light Strips – Lighting – Game Ready – PBR | PropHaus | Lighting props; UEFN, Unreal, +4 |
+| Free Vesper Planet Sample | Arnav Salkade | Planet; GLB; marketplace name only, not BLACKGLASS canon |
+| Powerful Punchy Gun Shots | Erwin's Studio | Sound effects; Unity |
+| SUBMERGE – Underwater Music – FREE | Magnality | Audio; Unity, Unreal |
+| Stylized Laser Beam VFX – Free | QP Phantom | VFX; Unreal |
+| Retro Futuristic Soldier | Red Mallet Studio | Armored humanoid; Unreal; Manny 5 rig advertised |
+| Free Game Sound Effects Sampler – 33 Sound… | Outta This World Audio | 33 sound effects advertised; Unity, Unreal |
+| Military Weapon Module Pack Free Kitbash 3d… | Khadija3d | Fictional military kitbash art; Blender, FBX, GLB |
+| Sci-Fi Round Container | J-M-Muzio | Props; Unreal, FBX |
+| Scifi tower | EnnuiShao | Tower; Blender, FBX, +4 |
+| Horizontal Following Camera – Automatic Cam… | Raul Jaramillo | Game systems; Unreal |
+| Cyberpunk Sci-Fi Vol. 1 Synthwave Exploratio… | Jonathan-Simmons | Audio; Unreal |
+| Free Sci-Fi VTOL Dust & Engine Vapor FX | FJX Visuals | Vehicle/spacecraft dust and vapor VFX; Unreal |
+| Wormhole Portal | Team Beaver | Tools/plugins; Unreal |
+| Sci-Fi Mercenary | MESHCORP | Armored character Grave Mercer; Unreal |
+| Character – Nini – Free | CocainClub | Character; Unreal |
+| G4A Gaming Labs – A Rifle | G4A Gaming Labs | Fictional weapon art; FBX |
+| Character – Rohan – Free | CocainClub | Character; Unreal |
+| FREE Sci-Fi Signal Tower | LapaModels | Tower; GLB, FBX |
+| 3d Spaceship Model | Deepak Kushwaha | Spacecraft; Blender |
+| NEON WEX – Free Muzzle Flash FX | Night447 Studios | Fictional game VFX; Unreal |
+
+### Catalog closeout and next-use notes
+
+- **Complete screenshot inventory: 72 screenshots; 142 catalog rows; 143 fully visible card sightings including the repeated Sandstorm FX confirmation.** Rows are screenshot-identifiable listings, not a verified count of distinct marketplace IDs; potential same-title or cross-publisher overlaps remain unresolved. Repeated cropped thumbnails are excluded.
+- Acquisition/entitlement is Captain-confirmed. Download, local presence, conversion, export quality, license/engine eligibility, production installation and final art approval are distinct statuses; no new conversion or installation established by these screenshots. Preserve existing historical conversion reports, reconcile matching names with local manifests before re-downloading or converting, and retain the original architecture allocations.
+- Potential reuse (planning candidates only, no approval or orders): Level Five atmosphere/audio and anomaly effects (SUBMERGE, cosmic/portal/laser VFX, medical and research assets); space travel and vistas (planet/spacecraft/VTOL entries); Port Fortuna and future settlements (city, signs, transit, rooftop, industrial and outpost props); future encounter variety (character, robot and fictional vehicle art). Preserve faction/location visual identity; do not substitute marketplace character or planet names into canon.
+- Direct interchange assets (GLB/glTF/FBX/Blend) should be checked for materials, scale, rig, LOD, texture size, rights and runtime performance. Unreal/Unity/UEFN-only systems, shaders and effects are reference/portability candidates, not drop-in Godot assets. Audio files require verified access and applicable licensing before use. No additional developer work orders issued.
