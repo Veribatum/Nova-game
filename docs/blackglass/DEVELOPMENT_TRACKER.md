@@ -1520,3 +1520,6 @@ Captain confirms Sandstorm FX (VFX4GAME) is now in his Epic/Fab library; screens
 
 ## 2026-12-31 — Fab acquisition catalog batches IMG_0710–IMG_0729
 Captain supplied 20 Fab library screenshots, 40 identifiable listing cards (including two same-title/publisher character sets with different thumbnails; exact IDs pending), plus a partial framework banner. Full titles/publishers, visible formats, categories and conversion reconciliation are indexed in ASSET_AND_WORLD_PLAN.md under the matching date and heading. Captain states acquired, not downloaded or converted; prior reported local conversions for matching names retained separately and not double-counted. New candidates include coral/reef, alien flora, biome generator, sci-fi atrium, creatures, planet visuals, props and audio. No new conversion, art approval, mission assignment or installation authorized. Additional screenshot batches expected.
+
+### Fab catalog continuation IMG_0670–IMG_0709
+80 additional cards indexed in Asset and World Plan and Bible (running 120 cards across 60 screenshots; marketplace IDs/overlaps not verified). Acquisition only, separate prior conversion reports preserved; no new developer assignment. More batches expected.
