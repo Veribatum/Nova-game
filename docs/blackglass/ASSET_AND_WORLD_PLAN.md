@@ -328,3 +328,51 @@ Captain explicitly rejected Buffy's alien shark model and removes Buffy from mod
 
 ## 2026-12-31 — Sandstorm FX acquired and desert exploration proposal
 Captain confirms Sandstorm FX (VFX4GAME) is now in his Epic/Fab library; screenshot IMG_0658.webp shows Saved in My Library, Unreal VFX product marketed for storms and tornadoes. This is an acquired entitlement, not evidence of local download, successful Godot conversion, verified license terms or production readiness. Exact listing URL, installed paths and source formats not confirmed. Future asset-pipeline candidate: Buffy can assess and convert reusable textures/meshes/audio if present and document any Unreal/Niagara-specific effects that need a native Godot implementation; no new work order authorized. Captain suggests possible desert exploration area. HQ design proposals only: approaching wall of dust, visibility changes, wind/ambient response, sheltered ruins and navigation by landmarks; optional exploration and environmental hazard rather than constant impairment. No level assignment, story setting, weather mechanic or asset installation approved. Preserve current priorities and place this in future exploration/environmental VFX backlog.
+
+## 2026-12-31 — Captain's Fab library screenshot acquisition catalog (batches IMG_0710–IMG_0729)
+Captain confirms ownership/entitlement for the pictured listings in Epic/Fab and states they are not downloaded or converted. This catalog records acquisition and screenshot-visible facts, not installed or production-ready assets. Some names match earlier independently reported converted directories; retain those prior reports as separate historical evidence, mark the discrepancy for local reconciliation before any duplicate conversion, and do not count them as new converted packs. The latest screenshot batch itself establishes no new downloads/conversions. Formats below are visible badges or promotional text only, not verified file contents. Titles with ellipses are truncated in the screenshots. No exact local paths, animation/rig counts, licenses, or final art approvals inferred. Source: Captain-supplied screenshots IMG_0710.webp through IMG_0729.webp; 40 identifiable listing cards, two same-title sets distinguished by thumbnail; one additional partial framework banner has no fully visible listing card. Repeated partial thumbnails excluded.
+
+| Listing | Publisher | Category / visible formats or features | Reconciliation notes |
+|---|---|---|---|
+| Low Poly Seahorse – Animated & Substance P… | glow.mov_kr | Aquatic fauna; FBX | Earlier Low_Poly_Seahorse directory reported |
+| 18 Animated 3D Creatures – Free Pack (FBX / …) | 782581371 | Wildlife; FBX, GLB | Earlier Animated_Creatures_18 directory reported |
+| Sperm Whale 7 | 5puj47980xk | Aquatic megafauna; Blender, FBX | Earlier Sperm_Whale directory reported |
+| Arapaima Gigas – Free Animated Amazon Fish | AndryV | Aquatic fauna; Unreal; advertises 25 animations, rig, LODs, PBR | Earlier Arapaima_Gigas directory reported |
+| Bluegill | AndyToss | Aquatic fauna; FBX, glTF, +2 | Earlier Bluegill directory reported |
+| T-Rex Dinosaur – Rigged Tyrannosaurus Rex f… | Sindre | Terrestrial creature; Blender, rig advertised | Not previously confirmed converted |
+| Animated Mutadon | Anees Animates | Creature; animated, FBX | Not previously confirmed converted; check original design and rights before reuse |
+| Low poly fish | Kultasusi | Aquatic fauna; FBX | Exact mapping to earlier directories unverified |
+| Animated Frilled Shark | Anees Animates | Aquatic fauna; animated, FBX | Earlier Animated_Frilled_Shark reported |
+| Fish | Youssef Hamdan | Aquatic fauna; FBX | Exact mapping to Fish_Simple directory unverified |
+| Colorful Fish | Kamilla Kraus | Stylized aquatic fauna; FBX | Earlier Colorful_Fish directory reported |
+| Free Fish | LapaModels | Stylized aquatic fauna; Blender | Earlier Free_Fish un-QA'd directory reported; publisher mapping to verify |
+| Blue Crab Rig | Kirene | Aquatic crustacean; Blender, FBX, GLB | Earlier Blue_Crab reported |
+| Free Stylized Whales | LapaModels | Stylized aquatic megafauna; GLB | Earlier Stylized_Whales reported |
+| Cichlid SET | Evsed | Aquatic fauna; GLB, glTF, USDZ visible | Earlier Cichlid_SET reported |
+| jellyfish | Solcito3d | Aquatic fauna; FBX | Earlier Jellyfish reported |
+| Forest Strip – PCG Biome Generator | EzBiomes | Forest environment; Unreal PCG | New catalog entry; engine-native generator portability unverified |
+| Animals – Low Poly Animated Pack | ithappy | Stylized multispecies wildlife; Unreal, Unity, +8 | Earlier Animals land creatures report may correspond; do not double-count |
+| Free Reef Sampler | mykytasch | Coral, lionfish, pufferfish; FBX, 3 models, PBR/1K advertised | New catalog entry |
+| Sandstorm FX \| Storms, Tornadoes & Sand Eff… | VFX4GAME | VFX; Unreal | Already acquired/recorded; not duplicate |
+| Bottled Wonders | Surprise Development | Props; GLB, promotional FBX/GLB/BLEND, 30 fantasy worlds, 3 LODs, up to 4K textures | New catalog entry |
+| Coral Collection – 6 Reef Models for Unreal En… | SEJUSTUDIO | Coral scenery; Unreal, six models advertised | New catalog entry |
+| Alien Flora – 3 Stylized Fantasy 3d Plants (Fre… | OlegVerenko | Alien vegetation; Unreal, Unity, +8, three plants | Compare LowP_AlienPlants conversion, exact identity not established |
+| Free Fantasy Ruins | LapaModels | Stylized flooded ruins environment; FBX | New catalog entry |
+| Kawaii Cartoon Fish – Model FBX + Textures | Solcito3d | Stylized aquatic fauna; FBX | Earlier Kawaii_Cartoon_Fish reported |
+| Coast African Coral Set 01 | Quixel Megascans | Scanned coral scenery; FBX, GLB, +2 | New catalog entry; verify license applicable to Godot |
+| SeaQuest DSV | Mo Hussien | Submarine vehicle; FBX, glTF, +2, 8K PBR advertised | Earlier SeaQuest_DSV reported; potential third-party franchise design, hold pending rights verification |
+| Marmoris X-Suit Pubg 3D lobby | BilloXD | Submerged environment; OBJ, glTF, +2 | Apparent third-party game-related asset; reference/catalog only until rights verified; no recreation or direct use approval |
+| Spinal Gallery — Sci-Fi Observation Atrium | High AIQ | Sci-fi interior; Unreal | New catalog entry |
+| Shark | Optic Idealist | Aquatic fauna; Blender, glTF, +2 | Earlier Shark original converted directory reported; rejected alien adaptation remains separate |
+| Mushroom Creature Rigged Animated | PeakForge Studio | Creature; Blender, FBX, +3, rig/animation advertised | Distinct listing from InfinityPBR_Creatures unless proven otherwise |
+| Free – Galactic Gray Alien (UE5 Rig + Basic Fa… | paverd | Humanoid alien; Blender, FBX, UE5 rig advertised | New catalog entry; no species/canon mapping assigned |
+| Iron Stalker – Six-Legged Biomechanical Spid… | Sindre | Biomechanical creature; Blender, FBX | New catalog entry; not the earlier Spiders pack unless proven |
+| Stylized Alien planet | Deepak Kushwaha | Planetary visuals; Blender/Eevee, procedural advertised | New catalog entry; shader portability unverified |
+| Core Sci Fi Sounds | Neon Audio | Audio; Unity badge | New catalog entry; contents/license unverified |
+| Alien Flora | zhudaoxuan Studio | Alien vegetation; FBX | Separate publisher/listing from OlegVerenko flora |
+| free characters and creatures set (thumbnail A) | Z-TR-ZTR | Mixed fantasy/creature/character pack; FBX; thumbnail dragons, sheep, green small figure, armored figure, rock creature, woman | Same displayed title/publisher as B; preserve separate thumbnail references, exact listing IDs and overlap pending |
+| free characters and creatures set (thumbnail B) | Z-TR-ZTR | Mixed humanoid/creature pack; FBX; thumbnail flower-headed creature, soldiers and armored characters | Same displayed title/publisher as A; actual distinct product identity pending |
+| EFM Sci-Fi Ambient Music Loop VOL.1 | Effrata Faith | Audio; Unreal badge | Possible mapping to SciFi_Ambience_Vol1 not confirmed; no audio content fetched |
+| Alien Plant Set — Stylized Sci-Fi Flora (3 Mod… | FX Substrate | Alien vegetation; Unreal, Blender, +4; 3 models advertised | Distinct listing from other flora |
+
+Partial banner: VLGS Sidescroller Framework visible at bottom of first batch, but full listing card/title, publisher and formats clipped. Keep as partial screenshot reference rather than confirmed separately counted product. No new developer assignments; Captain indicated additional screenshots forthcoming.
