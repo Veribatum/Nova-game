@@ -1,12 +1,12 @@
 # BLACKGLASS — Development tracker
-Updated 2026-12-30. Owner direction supersedes prior plans. This is a living production record, not the canonical story Bible. No proprietary asset binaries or confidential story reveals included.
+Updated 2026-12-31. Owner direction supersedes prior plans. This is a living production record, not the canonical story Bible. No proprietary asset binaries or confidential story reveals included.
 
 ## Current developer roster
 
 | Developer | Role | Current assignment and authority |
 |---|---|---|
 | Skippy | Godot gameplay, systems and level construction | 044H reported; weekly usage exhausted (Captain confirmed); Level Five open, Sunday resumption. Editor handoff pending Captain authorization. |
-| Riggs | Technical art, rigging, animation and production polish | 043 storage recovery and historical staging assessment tracked below; seven L5 researchers and swim set reserved. No new assignment authorized. |
+| Riggs | Technical art, rigging, animation and production polish | 045 R04 production integration reported complete and Captain accepted; 046 alien shark recommended next, pending Captain authorization. No editor handoff authorized. |
 | Buffy | Asset conversion, inventory, optimization and separately assigned staging | Converted inventory reported; full installed inventory and CPU/GPU/asset optimization queued after Skippy's weekly usage expires, subject to Captain coordination. No editor handoff authorized. Historical 023/022 records retained below. |
 
 The Captain retains final acceptance. HQ maintains assignments, continuity and verification records. See [Buffy’s original assignment and the closeout rule](#2026-12-18--buffy-assigned-022-staging-follow-through-post-integration-cleanup-required).
@@ -1529,3 +1529,7 @@ Captain supplied final 12 screenshots: 22 new catalog rows plus one repeat Sands
 
 ### Captain standing guidance — Fab-first asset sourcing (2026-12-31)
 Captain directs proactive Fab checks at future asset-sourcing and level-planning reviews, especially free/limited-time offers and eligible Personal-tier listings. Prioritize existing inventory, visual fit, Godot portability, rights, runtime budgets and conversion/storage costs. Policy recorded in Asset and World Plan and Design Bible; no automatic monitoring, purchases, downloads or new conversion assignments authorized.
+
+
+## 2026-12-31 — Riggs 045 R04 production closeout and Captain acceptance
+Riggs reports 045 R03 integrated eleven aquatic clips/adapter and seven Level Five researcher encounters; Captain rejected the R03 mantle because a leg crossed Nova's torso/head. R04 installed in production, changing only `scripts/player/nova_aquatic.gd` function `_contact_climb`; protected resources and other accepted work unchanged per report. Focused final tests reported 25/25 component and 16/16 actual production Level Five; 75 protected resources checked. HQ independently inspected 94 sampled frame observations spanning the 34.17-second R04 submission, all six views, with targeted denser inspection; not continuous playback, local source inspection or independent test execution. HQ noted apparent ledge clipping and stiff unsupported upward transfer; Captain judged the corrected climb good enough, no strange foot clipping apparent to him, and explicitly accepted it. Captain noted possible pre-existing unnatural rear-leg idle pose and stiff hoisting; defer both to later animation polish, no R05 now. All other aquatic animations and seven researcher encounters remain accepted. 045 closed on Captain's visual acceptance and developer-reported production installation; local source not independently verified by HQ. 046 alien shark is the designated next recommendation following 045, pending Captain direction to issue orders; preserve source and stage separately, no production placement until approved. No editor handoff or stand-down authorized.
